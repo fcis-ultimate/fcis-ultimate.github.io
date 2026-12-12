@@ -79,7 +79,7 @@
           <li>Requires $f$ continuous on $[a, b]$ and differentiable on $(a, b)$. Geometrically: at some interior point $c$, the tangent line is parallel to the secant line connecting $(a, f(a))$ and $(b, f(b))$.</li>
         </ul>
       </div>
-      <figure><div data-anim="mvtParallel" data-title="Mean Value Theorem: tangent parallel to secant" data-what="On y = x² over [1, 3], the white dashed secant has slope 4. Watch the parallel red line slide down until it touches the curve tangentially at c = 2."></div><figcaption>white dashed = secant line · red = parallel tangent at c = 2</figcaption></figure>
+      <figure><div data-anim="mvtParallel" data-title="Mean Value Theorem: tangent parallel to secant" data-what="Watch a red line slide until it touches the curve with the same slope as the white one."></div><figcaption>white dashed = secant line · red = parallel tangent at c = 2</figcaption></figure>
     </div>
 
     <details class="ex"><summary><span class="ex-n">Slide 13</span>Example 3: verify MVT for $f(x) = 2x^3 - 3x + 1$ on $[-2, 2]$</summary><div class="ex-body">
@@ -129,10 +129,10 @@
             $f''(c) = 0 \implies$ <b>inconclusive</b> (use the First Derivative Test).</li>
         </ul>
       </div>
-      <figure><div data-anim="concavityInflect" data-title="Max, inflection point &amp; min on f(x) = x³/3 − x" data-what="Watch the red tangent ride along the cubic: horizontal on a cap (∩, local max) at x = −1, crossing the curve at the inflection point x = 0, and horizontal in a cup (∪, local min) at x = 1."></div><figcaption>white = cubic · red = moving tangent &amp; active concavity side</figcaption></figure>
+      <figure><div data-anim="concavityInflect" data-title="Max, inflection point &amp; min on f(x) = x³/3 − x" data-what="Watch the red tangent pass a max, an inflection point, then a min."></div><figcaption>white = cubic · red = moving tangent &amp; active concavity side</figcaption></figure>
     </div>
 
-    <div data-lab="curveSignTest" data-num="1" data-title="First &amp; Second Derivative Sign Explorer" data-what="Pick a curve from Section 8 and drag x to read f′(x) (increasing vs decreasing) and f″(x) (concave up vs concave down) live." data-predict="On f(x) = 2x³ − 3x² + 12 (Section 8 p. 12), at what x-value does concavity switch from concave down to concave up?" data-reveal="f″(x) = 12x − 6 = 0 at x = 0.5 (inflection point (0.5, 11.5))." data-opts="{}"></div>
+    <div data-lab="curveSignTest" data-num="1" data-title="First &amp; Second Derivative Sign Explorer" data-what="Drag x and read the signs of f′ and f″." data-predict="On f(x) = 2x³ − 3x² + 12 (Section 8 p. 12), at what x-value does concavity switch from concave down to concave up?" data-reveal="f″(x) = 12x − 6 = 0 at x = 0.5 (inflection point (0.5, 11.5))." data-opts="{}"></div>
 
     <div class="qc" data-title="Topic 4">
       <div class="qc-q"><p>Suppose $f'(c) = 0$ and $f''(c) = -4 &lt; 0$. What does the Second Derivative Test say?</p><ol>
@@ -147,39 +147,75 @@
     <h2><span class="tn">05</span>Section 8 · step by step</h2>
     <span class="src">Section 8 · 4 problem sets (pages 2–12)</span>
 
+    <div class="tip">On a closed interval, test the critical points <b>and</b> both ends. A critical point is where $f'=0$ or does not exist.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S8.1</span><div>
       <p><b>[1] Absolute extrema on closed intervals (p. 2–4):</b> (1) $x^2-10$ on $[-2,3]$; (2) $\frac{x^3}{3}-9x$ on $[-7,7]$; (3) $1-x^{2/3}$ on $[-1,8]$; (4) $x^2\sqrt{x+1}$ on $[-1,1]$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> CP $x=0$; $f(-2)=-6,\; f(0)=-10,\; f(3)=-1 \implies$ <span class="ans">Max −1, Min −10</span></li>
-        <li><b>(2)</b> CPs $x=\pm 3$; $f(\pm 7)=\pm 51\frac{1}{3},\; f(\pm 3)=\mp 18 \implies$ <span class="ans">Max 51⅓, Min −51⅓</span></li>
-        <li><b>(3)</b> CP $x=0$ ($f'$ DNE); $f(-1)=0,\; f(0)=1,\; f(8)=-3 \implies$ <span class="ans">Max 1, Min −3</span></li>
-        <li><b>(4)</b> $f'(x)=\frac{5x^2+4x}{2\sqrt{x+1}}$, CPs $x=0, -\frac{4}{5}$; $f(-1)=0,\; f(-\frac{4}{5})=0.286,\; f(0)=0,\; f(1)=\sqrt{2} \implies$ <span class="ans">Max √2 ≈ 1.414, Min 0</span></li>
+        <li><b>(1)</b> $f'(x)=2x=0$ gives $x=0$.</li>
+        <li>Test $-2, 0, 3$: $f=-6,\,-10,\,-1$.</li>
+        <li><span class="ans">max −1, min −10</span></li>
+        <li><b>(2)</b> $f'(x)=x^2-9=(x-3)(x+3)=0$ gives $x=\pm3$.</li>
+        <li>$f(-7)=-51\frac13,\ f(-3)=18,\ f(3)=-18,\ f(7)=51\frac13$.</li>
+        <li><span class="ans">max 51⅓, min −51⅓</span></li>
+        <li><b>(3)</b> $f'(x)=-\dfrac{2}{3\sqrt[3]{x}}$ is never 0, but it does not exist at $x=0$.</li>
+        <li>$f(-1)=0,\ f(0)=1,\ f(8)=-3$: <span class="ans">max 1, min −3</span></li>
+        <li><b>(4)</b> Product rule: $f'(x)=2x\sqrt{x+1}+\dfrac{x^2}{2\sqrt{x+1}}=\dfrac{5x^2+4x}{2\sqrt{x+1}}$.</li>
+        <li>Top is $x(5x+4)=0$: $x=0$ or $x=-\frac45$.</li>
+        <li>$f(-1)=0,\ f(-\frac45)\approx0.286,\ f(0)=0,\ f(1)=\sqrt2$.</li>
+        <li><span class="ans">max √2 ≈ 1.414, min 0</span></li>
       </ol></details>
     </div></div></div>
+
+    <div class="tip ai">For a sign chart, pick one easy number inside each interval and only look at the sign of $f'$.</div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S8.2</span><div>
       <p><b>[2] Increasing/decreasing intervals (p. 6):</b> (1) $f(x) = x^2 - 16$; (2) $f(x) = 12 - x - x^2$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $f'(x) = 2x = 0 \implies x = 0$: dec $(-\infty, 0)$, inc $(0, \infty)$, <span class="ans">local min at x = 0</span></li>
-        <li><b>(2)</b> $f'(x) = -1 - 2x = 0 \implies x = -\frac{1}{2}$: inc $(-\infty, -\frac{1}{2})$, dec $(-\frac{1}{2}, \infty)$, <span class="ans">local max at x = −1/2</span></li>
-      </ol></details>
+        <li><b>(1)</b> $f'(x)=2x=0$ gives $x=0$.</li>
+        <li>$f'(-1)=-2&lt;0$ and $f'(1)=2&gt;0$.</li>
+        <li>So <span class="ans">decreasing (−∞, 0), increasing (0, ∞)</span></li>
+        <li>Down then up: <span class="ans">local min at x = 0</span>, value $f(0)=-16$.</li>
+        <li><b>(2)</b> $f'(x)=-1-2x=0$ gives $x=-\frac12$.</li>
+        <li>$f'(-1)=1&gt;0$ and $f'(0)=-1&lt;0$.</li>
+        <li>So <span class="ans">increasing (−∞, −½), decreasing (−½, ∞)</span></li>
+        <li>Up then down: <span class="ans">local max at x = −½</span>, value $f(-\frac12)=\frac{49}{4}$.</li>
+      </ol>
+      <div class="note fix" data-kind="Possible error in source" data-where="Section 8 · p. 6">The sheet writes “local min = 0” and “local max = −½”. These are the $x$ positions, not the values. The values are $-16$ and $\frac{49}{4}$.</div>
+      </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S8.3</span><div>
       <p><b>[3] First Derivative Test + abs extrema (p. 8–9):</b> (1) $x^2 + 3$ on $[-3, 2]$; (2) $x^{2/3}(x - 5)$ on $[-5, 5]$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $f'(x) = 2x$, CP $x = 0$: <b>decreasing</b> on $(-3, 0)$, <b>increasing</b> on $(0, 2)$; local min at $x = 0$; $f(-3)=12,\; f(0)=3,\; f(2)=7 \implies$ <span class="ans">Abs max 12, Abs min 3</span></li>
-        <li><b>(2)</b> $f'(x) = \frac{5x-10}{3\sqrt[3]{x}}$, CPs $x=0, 2$: inc $(-5,0)\cup(2,5)$, dec $(0,2)$; local max at $x=0$, local min at $x=2$; <span class="ans">Abs max 0, Abs min −29.24</span></li>
+        <li><b>(1)</b> $f'(x)=2x=0$ gives $x=0$.</li>
+        <li>$f'&lt;0$ before 0 and $f'&gt;0$ after: <span class="ans">decreasing (−3, 0), increasing (0, 2)</span></li>
+        <li>So there is a local min at $x=0$.</li>
+        <li>$f(-3)=12,\ f(0)=3,\ f(2)=7$: <span class="ans">abs max 12, abs min 3</span></li>
+        <li><b>(2)</b> Product rule: $f'(x)=\frac23x^{-1/3}(x-5)+x^{2/3}=\dfrac{5x-10}{3\sqrt[3]{x}}$.</li>
+        <li>$f'=0$ at $x=2$, and $f'$ does not exist at $x=0$.</li>
+        <li>Signs: $f'(-1)=5$, $f'(1)=-\frac53$, $f'(3)\approx1.155$.</li>
+        <li>So <span class="ans">increasing (−5, 0) ∪ (2, 5), decreasing (0, 2)</span></li>
+        <li>Local max at $x=0$, local min at $x=2$.</li>
+        <li>$f(-5)\approx-29.24,\ f(0)=0,\ f(2)\approx-4.76,\ f(5)=0$.</li>
+        <li><span class="ans">abs max 0, abs min −29.24</span></li>
       </ol>
-      <div class="note fix" data-kind="Error in source" data-where="Section 8 · p. 8 item (1)">For $f(x) = x^2 + 3$ on $[-3, 2]$, the sign chart on p. 8 rightly shows decreasing on $(-3, 0)$ and increasing on $(0, 2)$, but the two summary lines underneath accidentally swap them (writing increase $[-3, 0]$ and decrease $[0, 2]$).</div>
+      <div class="note fix" data-kind="Possible error in source" data-where="Section 8 · p. 8 item (1)">The sign chart on p. 8 rightly shows decreasing on $(-3, 0)$ and increasing on $(0, 2)$, but the two summary lines under it swap them.</div>
       </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S8.4</span><div>
       <p><b>[4] Concavity &amp; inflection points (p. 11–12):</b> (1) $f(x) = x^4 - 2x^3 + 1$; (2) $f(x) = 2x^3 - 3x^2 + 12$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $f''(x) = 12x(x-1) = 0 \implies x = 0, 1$: CU $(-\infty,0)\cup(1,\infty)$, CD $(0,1)$, inflection points <span class="ans">(0, 1) and (1, 0)</span></li>
-        <li><b>(2)</b> $f''(x) = 12x - 6 = 0 \implies x = \frac{1}{2}$: CD $(-\infty,\frac{1}{2})$, CU $(\frac{1}{2},\infty)$, inflection point <span class="ans">(1/2, 23/2)</span></li>
+        <li><b>The idea:</b> $f''&gt;0$ means concave up (∪), $f''&lt;0$ means concave down (∩).</li>
+        <li><b>(1)</b> $f'=4x^3-6x^2$, so $f''=12x^2-12x=12x(x-1)$.</li>
+        <li>$f''=0$ at $x=0$ and $x=1$.</li>
+        <li>Signs: $f''(-1)=24$, $f''(0.5)=-3$, $f''(2)=24$.</li>
+        <li><span class="ans">up (−∞, 0) ∪ (1, ∞), down (0, 1)</span></li>
+        <li>The sign changes at both, with $f(0)=1$ and $f(1)=0$: <span class="ans">inflection points (0, 1) and (1, 0)</span></li>
+        <li><b>(2)</b> $f''=12x-6=0$ gives $x=\frac12$.</li>
+        <li>$f''(0)=-6$ and $f''(1)=6$: <span class="ans">down (−∞, ½), up (½, ∞)</span></li>
+        <li>$f(\frac12)=\frac{23}{2}$: <span class="ans">inflection point (½, 23/2)</span></li>
       </ol></details>
     </div></div></div>
 
