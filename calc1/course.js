@@ -53,6 +53,5 @@ window.COURSE = {
                 ["t-lhop", "L'Hôpital's Rule: 0/0 and ∞/∞"], ["t-other", "Other indeterminate forms: 0·∞ and ∞−∞"], ["t-section", "Section 9 · step by step"] ] }
   ],
   pastExams: [ ["1T6Kcpl1N7uatP32ERxcvzgpexB2W49E_", "Midterm 2027 (no answers)"] ],
-  extrasTitle: "Assignment",
-  extras: [ ["1QNbQZOr4JB4VWFoCoXFOf7nAKRLLpej3", "Assignment 27"] ]
+  extras: []
 };

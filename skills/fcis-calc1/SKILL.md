@@ -21,7 +21,7 @@ Batch Drive → First Year 26-27 → First Semester → "calculus 1" (`1-UJJ1hVr
 - `Sections/` (`1X4aOGyvz-ZRIrPwqn0-8XUCsd2K0_Xeg`): Sections 1–2 have a subfolder with a typed **pptx** (the questions) + a **handwritten PDF** (the TA's worked solutions). Sections 3–9 are handwritten PDFs only. There are **no separate answer sheets**: the handwritten PDF is the official answer.
 - `Records/` (`1fZoo4IM1LcL6jOKNdMvaiQVIywowqWrh`): lecture recordings 1–9 (Lecture 4 in `Lec4/` as Part 1 + Part 2). File dates are 2023, so they are labelled **"Recording (earlier year)"**.
 - `Sec Records/` (`1b2JedoSLZJVSPFPhTwko2I69dhlAYRv5`): section recordings, only Sections 2 and 3. (Section 3's recording isn't linked yet: Lecture 3 already uses `video` and `video2`.)
-- `Midterm exam 27/`: one midterm PDF, **no answers** → `pastExams`. `Assignment/`: Assignment 27 → `extras`. `Book/`: "Math 2 book.pdf" + SOLUTIONS.pdf (not linked; unclear if they are this course's book).
+- `Midterm exam 27/`: one midterm PDF, **no answers** → `pastExams`. `Assignment/`: not linked on the site (user's decision, 2026-12-12). `Book/`: "Math 2 book.pdf" + SOLUTIONS.pdf (not linked; unclear if they are this course's book).
 - **`calc1/course.js` holds every file ID found so far (2026-12-09).** Update it as new files appear.
 - Download without sign-in: `https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t`. Extract with pypdf (`fcis-study-hub/.venv-manim/Scripts/python.exe -I`, `sys.stdout.reconfigure(encoding="utf-8")`). Slides with figures or worked examples are images: read those pages as images (Lecture 1: slides 4, 23, 25–26, 31–35).
 

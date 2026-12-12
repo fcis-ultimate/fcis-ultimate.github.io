@@ -2,6 +2,9 @@
 
 Every change is explained here (newest first), so everyone knows what happened.
 
+## `main` · Removed the Calculus Assignment 27 link (2026-12-12)
+- Not relevant for now. The file stays on Drive.
+
 ## 2026-12-12 · Physics and ICS: answers with no official source now say "solved by AI"
 The label is visible without Review mode. Answers from official sheets, slides or the doctor's notes are not labelled.
 - **Physics** L2 (slide 13, slide 41 θ), L3 (slides 8–9), L4 (slides 28, 29, 30, 38, 39), L5 (fence), L7 (Example 6), L8 (Tutorial 9 Q2(b)).
