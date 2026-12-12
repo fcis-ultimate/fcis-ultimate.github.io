@@ -112,7 +112,7 @@ for (int number = 1; number &lt; 20; number++)
    sum += number;
 }
 cout &lt;&lt; "The sum: " &lt;&lt; sum &lt;&lt; endl;</code></pre>
-<p>The <code>||</code> skips both numbers. The sum is 1 + … + 9 + 12 + … + 19 = <b>169</b>.</p>
+<p>The <code>||</code> skips both numbers. The sum is 1 + … + 9 + 12 + … + 19 = <b>169</b>. <span class="byai">🤖 solved by AI</span></p>
 <div class="note rev" data-kind="Answer missing steps" data-where="Slide 12">The slide prints no total. Ours: 1 to 19 add to 190, minus 10 and 11 gives 169.</div>
 </div></details>
 <div class="tip ai">In a <code>while</code> loop, an update written <b>after</b> <code>continue</code> gets skipped, so the loop may never end. Update before it.</div>
@@ -361,7 +361,7 @@ cout &lt;&lt; "The sum is " &lt;&lt; sum &lt;&lt; endl;</code></pre>
 }</code></pre>
 <details class="sol"><summary>Solution</summary><ol class="steps"><li>1 to 4 are printed: the <code>if</code> is false for them.</li><li>At 5 the <code>if</code> is true, so <code>continue</code> runs.</li><li>It skips the rest of this turn only, so 5 is not printed.</li><li>The update <code>counter++</code> still runs, so <code>counter</code> becomes 6.</li><li>6 to 10 are printed; at 11 the test <code>11 &lt;= 10</code> is false.</li><li>Output: <span class="ans">1 2 3 4 6 7 8 9 10</span>.</li></ol></details>
 </div></div></div>
-<div class="tq"><div class="tq-h"><span class="tq-n">Q5</span><div>
+<div class="tq ai-solved"><div class="tq-h"><span class="tq-n">Q5</span><div>
 <p>Show the sum of the integers below 20, leaving out 10 and 11 (slide 12).</p>
 <pre><code>int sum = 0;
 for (int number = 1; number &lt; 20; number++)
@@ -400,7 +400,7 @@ cout &lt;&lt; "Prime\n";          // always runs</code></pre>
 
 <details class="sol"><summary>Solution</summary><ol class="steps"><li>Start with <code>isPrime = true</code> for each run: assume prime.</li><li>4: 4 % 2 is 0, so <code>isPrime = false</code> and <code>break</code>. Output <span class="ans">Not Prime</span>.</li><li>100: 100 % 2 is 0 at once, so the same happens: <span class="ans">Not Prime</span>.</li><li>5: 5 % 2, 5 % 3 and 5 % 4 are all not 0.</li><li>The loop ends with <code>isPrime</code> still true.</li><li>Output <span class="ans">Prime Number</span> for 5.</li></ol></details>
 </div></div></div>
-<div class="tq"><div class="tq-h"><span class="tq-n">Q9</span><div>
+<div class="tq ai-solved"><div class="tq-h"><span class="tq-n">Q9</span><div>
 <p>In the first LCM program, how many iterations happen for 6 and 8 (slide 18)?</p>
 <pre><code>int num1, num2;
 cout &lt;&lt; " Enter two numbers:\n";

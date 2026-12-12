@@ -2,6 +2,14 @@
 
 Every change is explained here (newest first), so everyone knows what happened.
 
+## 2026-12-12 · Physics and ICS: answers with no official source now say "solved by AI"
+The label is visible without Review mode. Answers from official sheets, slides or the doctor's notes are not labelled.
+- **Physics** L2 (slide 13, slide 41 θ), L3 (slides 8–9), L4 (slides 28, 29, 30, 38, 39), L5 (fence), L7 (Example 6), L8 (Tutorial 9 Q2(b)).
+- **ICS** L1 (midterm Q1, questions 1–5), L7 (Q16, Q17), L8 (Q19), L9 (Q5, Q8, Q9), L10 (Q5, Q9, the slide-12 total).
+- New small label style `.byai` in `assets/lesson.css`; a single `.tq` can also take `.ai-solved`.
+
+**What to check:** the labelled questions; P&S needed no new label.
+
 ## 2026-12-12 · Calculus 1: step-by-step Section solutions (like Lecture 4)
 Section solutions rewritten in small steps with the reason, 1–2 tips, shorter text above the visuals. Answers unchanged and re-checked against the section sheets.
 - **Lecture 2** (Section 2). Added a review note: the sheet writes b = 8 in the givens of [2](b).
