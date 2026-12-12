@@ -58,7 +58,15 @@ window.COURSE = {
       page: "ics/lecture-10/",
       topics: [ ["t-break", "break"], ["t-continue", "continue"], ["t-prime", "Prime numbers"], ["t-lcm", "Least common multiple"], ["t-nested", "Nested loops"], ["t-tutorial", "Slide exercises · step by step"] ] }
   ],
-  pastExams: [ ["1ygjKrZb53KcYRDo4PircdeeDgfdQd3Gv", "Midterm 2024 (no answers)"] ],
+  pastExams: [
+    ["1gHRMndTvXMboryn1WGdKykGHAnqt_f9e", "Final · Jan 2025"],
+    ["1ygjKrZb53KcYRDo4PircdeeDgfdQd3Gv", "Midterm · Nov 2024 (no answers)"],
+    ["1-qr7MpnMjEVTSRsGkwXrvUqEWkvvtKCz", "Final · Jan 2024"],
+    ["1XGFPJLaUKTEyw5EkNLeDQsviHRDgfJbj", "Final · Jan 2023"],
+    ["1a5D1D9bBoXa_ItYLKhvXa_pm0ogAR-bH", "Final · Jan 2022"],
+    ["1n6eaYx0vPxnjY22WcZ3rtn9iJD-eUygc", "Final · Mar 2021"],
+    ["1ARe6gzPdxBhDkfY2qesq9OitTQbjSdhV", "Final · Jan 2020"]
+  ],
   extrasTitle: "Labs & sheets",
   extras: [
     ["1EvlCrooH6hbVXoiGKzXc8KDj3ksGnPMZ", "Lab 1 · Word, Drive & Gmail"],

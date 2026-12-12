@@ -52,6 +52,14 @@ window.COURSE = {
       topics: [ ["t-sym", "Symmetry: even & odd functions"], ["t-graph", "9-step curve sketching & slant asymptotes"],
                 ["t-lhop", "L'Hôpital's Rule: 0/0 and ∞/∞"], ["t-other", "Other indeterminate forms: 0·∞ and ∞−∞"], ["t-section", "Section 9 · step by step"] ] }
   ],
-  pastExams: [ ["1T6Kcpl1N7uatP32ERxcvzgpexB2W49E_", "Midterm 2027 (no answers)"] ],
+  pastExams: [
+    ["1T6Kcpl1N7uatP32ERxcvzgpexB2W49E_", "Midterm · Nov 2026"],
+    ["1g8iiGUo4HCUzNNWBJJrW1QZAsz-RYehw", "Final · Jan 2025"],
+    ["1hhnIKUPiijgnR3QA-qcUcX8Qy9udYaOt", "Final · Jan 2024"],
+    ["173JMCSI9KvhIoajdjyYDSlXPd3JBdFVj", "Final · Jan 2023"],
+    ["1wj303513bw_zHV-J64F8tDoZzwktzWgw", "Final · Feb 2022"],
+    ["1d3ujSK3zSySUO2rcoXbSo-FFwP03PTrk", "Final · Mar 2021"],
+    ["1MOx4aMdPj-HjE7ciRBGhqb1777MEfm7W", "Final · Jan 2020"]
+  ],
   extras: []
 };

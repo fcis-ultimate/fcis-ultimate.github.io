@@ -51,7 +51,24 @@ window.COURSE = {
       topics: [ ["t-joint", "Joint PMF & joint PDF"], ["t-marg", "Marginal distributions g(x) & h(y)"],
                 ["t-cond", "Conditional distributions f(y | x) & f(x | y)"], ["t-indep", "Statistical independence"] ] }
   ],
-  pastExams: [ ["1nuGeXH8NeUIoGYDdwDep5zcBA-UKwQFj", "Midterm · Fall 2024 (A)"], ["1nP_DHHicTPzT0XumBaXlTqEXN1py7mH-", "Midterm · Fall 2025"] ],   // no official answers in the Drive
+  pastExams: [
+    ["1nP_DHHicTPzT0XumBaXlTqEXN1py7mH-", "Midterm · Nov 2025"],
+    ["1rzTMTWkVZ4P5XNpGFWtN3cYTDDDfwzfd", "Final · Jan 2025"],
+    ["1F7BAejNQ2XvKtMJmAjOqZbP2B2tYEKc2", "Final · Jan 2025 · credit hours"],
+    ["1nuGeXH8NeUIoGYDdwDep5zcBA-UKwQFj", "Midterm · Nov 2024 (A)"],
+    ["1Nvqw_tA9yHz90kCytLCd-f0cUTEeI5OP", "Midterm · 2024 · with student answers"],
+    ["1lAFwZRcgDl02zKwrFclAvmqr5k9Z_Ct2", "Final · Jan 2024"],
+    ["1i8bePhXYWiI2DJXND87n7ubnRcWSuYjA", "Final · Jan 2024 · student answers"],
+    ["1W2hIgqv7ON9HX9u4b-n0u0trkQXMDJ_K", "Midterm · 2023"],
+    ["1kh3KbahqTnCSNwqDyB8iSPSIMQ9B9ZUZ", "Final · Jan 2023"],
+    ["134OtY3YzbBmvYEDjr6XaK49StDmDx9aC", "Finals 2023–2025 · student answers"],
+    ["112d-wKHVHxooPzsceqiQcvoWORjXXTdD", "Final · Jan 2022"],
+    ["1RKJwbt5RFXn7jddDQrwkIIEsnWBGW1cX", "Final · Mar 2021 · credit hours"],
+    ["1NuCM20xSun3XUfmRrtq_Ebm4QDltSbCW", "Final · Mar 2021 · student answers"],
+    ["1kFVZkDGGEZDLt6d83imzSMmbxIpThv2s", "Final · Jan 2020 (exam 1)"],
+    ["1Dywer6aaztZHGHy7BjCgSTe7G1YmE5TG", "Final · Jan 2020 (exam 2)"],
+    ["1RZCWege6_bjsHWNM8b8NsWUYoS39wz40", "Final · Jan 2020 (exam 2) · student answers"]
+  ],   // older exams: Drive links collected by the student site fcishub.wordpress.com; no official answers
   extrasTitle: "Assignment & textbook",
   extras: [ ["1NT4tFixUWH080w5olGNzfttzWwmJB5Ox", "Probability Assignment 1"],
             ["1_HKQwcsjrv7MP5JaC9I88K4uU0eg3LOA", "Textbook · Walpole, 9th ed."] ]

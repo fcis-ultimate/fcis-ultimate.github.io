@@ -2,6 +2,12 @@
 
 Every change is explained here (newest first), so everyone knows what happened.
 
+## 2026-12-12 · Past year exams (2020–2026) and the P&S midterm probability part
+- Each subject's "Past year exams" list now has finals from 2020 to 2025 and the midterms found, labelled by exam date: Physics 8, ICS 7, Calculus 7, P&S 16.
+- The new files are Drive links collected by the student site fcishub.wordpress.com, not the official course Drive. "Student answers" are students' own solutions, not checked. Physics finals 2022 and 2023 only have page 1 of 2.
+- Calculus: "Midterm 2027 (no answers)" is now "Midterm · Nov 2026", the date printed on the paper.
+- P&S Lecture 1: the Nov 2025 midterm Q2 now has its probability part (1/9 and 0), labelled "Solved by AI".
+
 ## `main` · Removed the Calculus Assignment 27 link (2026-12-12)
 - Not relevant for now. The file stays on Drive.
 

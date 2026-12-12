@@ -66,6 +66,15 @@ window.COURSE = {
                 ["t-iso-ex", "Isolated system examples"], ["t-fric", "Kinetic friction & internal energy"],
                 ["t-power", "Power: how fast energy is transferred"] ] }
   ],
-  pastExams: []    // none in the course Drive yet — add [id, label] when found
+  pastExams: [
+    ["1snbudgr3eGYkb2MIrOBA7pfBRKBkFzOh", "Final · Jan 2025"],
+    ["1xgNmx5X4Bj7cQNTb8ma4STZ-WgCHm05L", "Final · Dec 2023"],
+    ["1TrlV8yBdNHJjGVsDBD6EU2A4G80nU1kV", "Final · Jan 2023 (page 1 of 2 only)"],
+    ["1q9wyGUKA2pOuKrnyoWI9cuGu4dTtd25g", "Final · Jan 2022 (page 1 of 2 only)"],
+    ["1x7YPQDvIGHG6j_dbXvAXX4p13rQItKoG", "Final · Feb 2021"],
+    ["1_DoSsG9Dq6UgjxsFHfoS6o5QEinouQfG", "Final · Jan 2020"],
+    ["1DsCWJ3nf3iIHnF48gyGcynCABSw7PpZn", "Final · Jan 2020 · student answers"],
+    ["1rjCZE7hKOe4OoFw9ODL3ZnldXu7G-k0d", "Final · Jan 2020 · make-up exam"]
+  ]
   // Test banks (book MCQs, by chapter) sit inside their lecture as bank / bankAns.
 };
