@@ -18,6 +18,7 @@ Section solutions rewritten in small steps with the reason, 1–2 tips, shorter 
 - **Lecture 6** (Section 6). Review note: p. 3 writes f′(x) for f′(a). Two difficulty-badge reasons now match their questions.
 - **Lecture 7** (Section 7). Review notes on notation slips (p. 7–11).
 - **Lecture 8** (Section 8). Fix note: p. 6 writes “local min = 0 / local max = −½” — those are x positions, the values are −16 and 49/4.
+- **Lecture 9** (Section 9). Review note: small slips on p. 1, 2 and 7.
 
 **What to check:** the last topic of each lecture listed.
 

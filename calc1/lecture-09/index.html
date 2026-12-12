@@ -73,7 +73,7 @@
       <li><b>Slant (oblique) asymptote (slides 11, 23 · Section 9 p. 1, 7):</b> for a rational function where $\deg(\text{num}) = \deg(\text{den}) + 1$, divide numerator by denominator via <b>long division</b>: $f(x) = (mx + c) + \frac{r(x)}{q(x)} \implies$ slant asymptote is $y = mx + c$.</li>
     </ul>
 
-    <div data-lab="slantAsymptote" data-num="1" data-title="Slant Asymptotes &amp; Symmetry Explorer" data-what="Switch between Section 9's rational curves and slide x toward ±∞ to watch the vertical gap between the white curve and the red dashed asymptote shrink toward 0." data-predict="For f(x) = x² / (x + 1), what line does the curve hug as x → ±∞?" data-reveal="Long division gives x²/(x + 1) = (x − 1) + 1/(x + 1), so the slant asymptote is y = x − 1." data-opts="{}"></div>
+    <div data-lab="slantAsymptote" data-num="1" data-title="Slant Asymptotes &amp; Symmetry Explorer" data-what="Slide x far out and watch the curve hug the red dashed line." data-predict="For f(x) = x² / (x + 1), what line does the curve hug as x → ±∞?" data-reveal="Long division gives x²/(x + 1) = (x − 1) + 1/(x + 1), so the slant asymptote is y = x − 1." data-opts="{}"></div>
 
     <details class="ex"><summary><span class="ex-n">Slide 18–25</span>Example 3: $f(x) = \dfrac{10x^3}{x^2 - 1}$ — slant asymptote &amp; extrema</summary><div class="ex-body">
       <p>Odd function, domain $\mathbb{R}\setminus\{\pm 1\}$, VAs $x = \pm 1$. Long division gives $f(x) = 10x + \dfrac{10x}{x^2 - 1} \implies$ <b>slant asymptote $y = 10x$</b>.</p>
@@ -101,7 +101,7 @@
           <li>Differentiate top and bottom <b>separately</b> (NOT the quotient rule!). Always check that the form is still $0/0$ or $\infty/\infty$ before applying L'Hôpital's Rule a second time.</li>
         </ul>
       </div>
-      <figure><div data-anim="lhopitalZoom" data-title="Why L'Hôpital's Rule works: zooming into 0 / 0" data-what="Both f(x) = 3x − sin x and g(x) = x hit (0, 0). Watch the camera zoom in 12× until both curves look like straight lines, turning f(x)/g(x) into the slope ratio f′(0)/g′(0) = 2/1."></div><figcaption>white = f(x) · grey = g(x) · red dashed = tangent line y = 2x</figcaption></figure>
+      <figure><div data-anim="lhopitalZoom" data-title="Why L'Hôpital's Rule works: zooming into 0 / 0" data-what="Zoom in on 0/0 until both curves look like straight lines."></div><figcaption>white = f(x) · grey = g(x) · red dashed = tangent line y = 2x</figcaption></figure>
     </div>
 
     <details class="ex"><summary><span class="ex-n">Slide 30 &amp; 32</span>Examples 1 &amp; 3: single and repeated L'Hôpital's Rule</summary><div class="ex-body">
@@ -145,46 +145,87 @@
     <h2><span class="tn">05</span>Section 9 · step by step</h2>
     <span class="src">Section 9 · 5 problem sets (pages 2–12)</span>
 
+    <div class="tip">When sketching, draw the <b>asymptotes first</b>, then the extreme points, then follow the increasing/decreasing and concavity intervals (Section 9 p. 3).</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S9.1</span><div>
       <p><b>[1] Sketch $f(x) = \dfrac{2x^2}{x^2 - 1}$ (p. 2–3):</b> full 9-step analysis.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>Domain $\mathbb{R}\setminus\{\pm 1\}$ · Even ($y$-axis symmetry) · $f'(x) = \frac{-4x}{(x^2-1)^2}$, $f''(x) = \frac{12x^2+4}{(x^2-1)^3}$.</li>
-        <li>CP $x = 0$ (local max $(0, 0)$); no inflection points ($\pm 1 \notin D$).</li>
-        <li>VAs <span class="ans">x = ±1</span> · HA <span class="ans">y = 2</span> · intercept <span class="ans">(0, 0)</span></li>
+        <li><b>Domain:</b> the bottom is 0 at $x=\pm1$: <span class="ans">ℝ − {−1, 1}</span></li>
+        <li><b>Symmetry:</b> $f(-x)=f(x)$, so it is even (mirror in the $y$-axis).</li>
+        <li><b>First derivative:</b> quotient rule gives $f'(x)=\dfrac{-4x}{(x^2-1)^2}$.</li>
+        <li><b>Second derivative:</b> $f''(x)=\dfrac{12x^2+4}{(x^2-1)^3}$.</li>
+        <li><b>Critical points:</b> $f'=0$ at $x=0$. $f''$ is never 0.</li>
+        <li><b>Up/down:</b> $f'&gt;0$ for $x&lt;0$ and $f'&lt;0$ for $x&gt;0$: increasing on $(-\infty,-1)$ and $(-1,0)$, decreasing on $(0,1)$ and $(1,\infty)$.</li>
+        <li><b>Concavity:</b> up outside $(-1,1)$, down inside. No inflection points, since $\pm1$ are not in the domain.</li>
+        <li><b>Extreme:</b> <span class="ans">local max (0, 0)</span></li>
+        <li><b>Asymptotes:</b> <span class="ans">x = ±1 (vertical), y = 2 (horizontal)</span></li>
+        <li><b>Intercepts:</b> <span class="ans">(0, 0)</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S9.2</span><div>
       <p><b>[2] Sketch $f(x) = \dfrac{x^3}{3} - 400x$ (p. 4–5):</b> full 9-step analysis.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>Domain $\mathbb{R}$ · Odd (origin symmetry) · $f'(x) = x^2 - 400$, $f''(x) = 2x$ · No asymptotes.</li>
-        <li>Local max <span class="ans">(−20, 5333.3)</span> · Local min <span class="ans">(20, −5333.3)</span> · Inflection <span class="ans">(0, 0)</span> · $x$-intercepts $0, \pm 34.6$.</li>
+        <li><b>Domain:</b> a polynomial, so $\mathbb R$.</li>
+        <li><b>Symmetry:</b> $f(-x)=-f(x)$, so it is odd (symmetric about the origin).</li>
+        <li><b>Derivatives:</b> $f'=x^2-400$ and $f''=2x$.</li>
+        <li><b>Points:</b> $f'=0$ at $x=\pm20$; $f''=0$ at $x=0$.</li>
+        <li><b>Up/down:</b> increasing, then decreasing on $(-20,20)$, then increasing.</li>
+        <li><b>Concavity:</b> down for $x&lt;0$, up for $x&gt;0$.</li>
+        <li>$f(-20)=-\dfrac{8000}{3}+8000$: <span class="ans">local max (−20, 5333.3)</span></li>
+        <li>By symmetry: <span class="ans">local min (20, −5333.3)</span>, and <span class="ans">inflection point (0, 0)</span></li>
+        <li><b>Asymptotes:</b> none (polynomial).</li>
+        <li><b>Intercepts:</b> $x\left(\dfrac{x^2}{3}-400\right)=0$: <span class="ans">x = 0, ±34.6</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S9.3</span><div>
       <p><b>[3] Sketch $f(x) = \dfrac{x^2}{x + 1}$ (p. 6–7):</b> full 9-step analysis with slant asymptote.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>Domain $\mathbb{R}\setminus\{-1\}$ · No symmetry · $f'(x) = \frac{x(x+2)}{(x+1)^2}$, $f''(x) = \frac{2}{(x+1)^3}$.</li>
-        <li>Local max <span class="ans">(−2, −4)</span> · Local min <span class="ans">(0, 0)</span> · VA <span class="ans">x = −1</span></li>
-        <li>Long division $x^2 \div (x+1) = x - 1 + \frac{1}{x+1} \implies$ Slant asymptote <span class="ans">y = x − 1</span></li>
-      </ol></details>
+        <li><b>Domain:</b> <span class="ans">ℝ − {−1}</span>. No symmetry.</li>
+        <li><b>Derivatives:</b> $f'=\dfrac{x(x+2)}{(x+1)^2}$ and $f''=\dfrac{2}{(x+1)^3}$.</li>
+        <li><b>Critical points:</b> $f'=0$ at $x=0$ and $x=-2$.</li>
+        <li><b>Up/down:</b> increasing on $(-\infty,-2)$ and $(0,\infty)$; decreasing on $(-2,-1)$ and $(-1,0)$.</li>
+        <li><b>Concavity:</b> down for $x&lt;-1$, up for $x&gt;-1$.</li>
+        <li><b>Extremes:</b> <span class="ans">local max (−2, −4), local min (0, 0)</span></li>
+        <li><b>Vertical asymptote:</b> <span class="ans">x = −1</span></li>
+        <li><b>Horizontal:</b> none, the value goes to $\pm\infty$.</li>
+        <li><b>Slant:</b> top degree is one more than the bottom, so divide: $\dfrac{x^2}{x+1}=x-1+\dfrac{1}{x+1}$.</li>
+        <li>The remainder goes to 0, so <span class="ans">y = x − 1</span></li>
+        <li><b>Intercepts:</b> <span class="ans">(0, 0)</span></li>
+      </ol>
+      <div class="note rev" data-kind="Possible error in source" data-where="Section 9 · p. 1, 2, 7">Small slips in the sheet: “Slat” for “Slant” (p. 1), a power of $(x^2-1)$ miscopied in the middle of $f''$ (p. 2), and $x\to\infty^{\pm}$ written for $x\to\pm\infty$ (p. 7). The final answers are correct.</div>
+      </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S9.4</span><div>
       <p><b>[4] Mean Value Theorem review (p. 8):</b> verify MVT and find $c \in (0, 2)$ for $f(x) = x^3 - x$ on $[0, 2]$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>Polynomial $\implies$ continuous on $[0, 2]$ and differentiable on $(0, 2)$.</li>
-        <li>$f'(c) = 3c^2 - 1 = \frac{f(2)-f(0)}{2-0} = 3 \implies c^2 = \frac{4}{3} \implies$ <span class="ans">c = +√(4/3)</span> (reject $-\sqrt{4/3} \notin (0, 2)$).</li>
+        <li><b>Conditions:</b> a polynomial is continuous on $[0,2]$ and differentiable on $(0,2)$.</li>
+        <li><b>Average slope:</b> $\dfrac{f(2)-f(0)}{2-0}=\dfrac{6-0}{2}=3$.</li>
+        <li>Set $f'(c)=3c^2-1=3$.</li>
+        <li>So $3c^2=4$ and $c=\pm\sqrt{4/3}$.</li>
+        <li>Only the positive one is in $(0,2)$: <span class="ans">c = √(4/3)</span></li>
       </ol></details>
     </div></div></div>
 
+    <div class="tip">L'Hôpital: only for $\frac00$ or $\frac{\infty}{\infty}$. Differentiate the top and the bottom <b>separately</b>, and check the form again before doing it twice.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S9.5</span><div>
-      <p><b>[5] L'Hôpital's Rule (8 limits, p. 9–12):</b> (1) $\frac{3x-\sin x}{x}$, (2) $\frac{\sqrt{1+x}-1}{x}$, (3) $\frac{\sqrt{1+x}-1-x/2}{x^2}$, (4) $\frac{x-\sin x}{x^3}$, (5) $\lim_\infty\frac{x^3+1}{x^2-1}$, (6) $\lim_\infty x\sin\frac{1}{x}$, (7) $\lim_0(\frac{1}{\sin x}-\frac{1}{x})$, (8) $\lim_\infty(x-\sqrt{x^2-1})$.</p>
+      <p><b>[5] L'Hôpital's Rule (8 limits, p. 9–12):</b> (1) $\frac{3x-\sin x}{x}$, (2) $\frac{\sqrt{1+x}-1}{x}$, (3) $\frac{\sqrt{1+x}-1-x/2}{x^2}$, (4) $\frac{x-\sin x}{x^3}$, (5) $\lim_{x\to\infty}\frac{x^3+1}{x^2-1}$, (6) $\lim_{x\to\infty} x\sin\frac{1}{x}$, (7) $\lim_{x\to0}\left(\frac{1}{\sin x}-\frac{1}{x}\right)$, (8) $\lim_{x\to\infty}(x-\sqrt{x^2-1})$. Limits (1)–(4) are as $x\to0$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $3 - \cos 0 =$ <span class="ans">2</span> · <b>(2)</b> $\frac{1}{2\sqrt{1+0}} =$ <span class="ans">1/2</span> · <b>(3)</b> L.H. twice $\implies$ <span class="ans">−1/8</span></li>
-        <li><b>(4)</b> L.H. 3 times: $\frac{1-\cos x}{3x^2} \to \frac{\sin x}{6x} \to \frac{\cos x}{6} =$ <span class="ans">1/6</span> · <b>(5)</b> <span class="ans">+∞</span></li>
-        <li><b>(6)</b> Let $h = 1/x \to 0^+$: $\frac{\sin h}{h} \to$ <span class="ans">1</span> · <b>(7)</b> $\frac{x-\sin x}{x\sin x}$, L.H. twice $\implies$ <span class="ans">0</span> · <b>(8)</b> Factor $x$, L.H. $\implies$ <span class="ans">0</span></li>
+        <li><b>(1)</b> $\frac00$, so differentiate: $\dfrac{3-\cos x}{1}\to3-1=$ <span class="ans">2</span></li>
+        <li><b>(2)</b> $\dfrac{1}{2\sqrt{1+x}}\to$ <span class="ans">1/2</span></li>
+        <li><b>(3)</b> Once: $\dfrac{\frac12(1+x)^{-1/2}-\frac12}{2x}$, still $\frac00$.</li>
+        <li>Again: $\dfrac{-\frac14(1+x)^{-3/2}}{2}\to$ <span class="ans">−1/8</span></li>
+        <li><b>(4)</b> Three times: $\dfrac{1-\cos x}{3x^2}$, then $\dfrac{\sin x}{6x}$, then $\dfrac{\cos x}{6}\to$ <span class="ans">1/6</span></li>
+        <li><b>(5)</b> $\frac{\infty}{\infty}$: $\dfrac{3x^2}{2x}$, again $\dfrac{6x}{2}=3x\to$ <span class="ans">∞</span></li>
+        <li><b>(6)</b> This is $\infty\cdot0$. Let $h=\dfrac1x\to0^+$: $\dfrac{\sin h}{h}\to$ <span class="ans">1</span></li>
+        <li><b>(7)</b> This is $\infty-\infty$. One fraction: $\dfrac{x-\sin x}{x\sin x}$.</li>
+        <li>Once: $\dfrac{1-\cos x}{\sin x+x\cos x}$, still $\frac00$.</li>
+        <li>Again: $\dfrac{\sin x}{2\cos x-x\sin x}\to\dfrac02=$ <span class="ans">0</span></li>
+        <li><b>(8)</b> $\infty-\infty$. Take $x$ out: $x\left(1-\sqrt{1-\frac{1}{x^2}}\right)=\dfrac{1-\sqrt{1-1/x^2}}{1/x}$, now $\frac00$.</li>
+        <li>Differentiate and simplify: $\dfrac{1}{x\sqrt{1-1/x^2}}\to$ <span class="ans">0</span></li>
       </ol></details>
     </div></div></div>
 
