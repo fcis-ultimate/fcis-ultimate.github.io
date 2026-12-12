@@ -58,7 +58,7 @@
           <li><b>Multi-layer chain (slide 12):</b> differentiate outside-in, multiplying by each inner derivative: $(\tan^3(4x))' = 3\tan^2(4x)\cdot\sec^2(4x)\cdot 4 = 12\tan^2(4x)\sec^2(4x)$.</li>
         </ul>
       </div>
-      <figure><div data-anim="chainPeel" data-title="Peel the Chain Rule outside-in: tan³(4x)" data-what="Watch each nested layer light up in red from outer (·)³ to middle tan(·) to inner 4x, multiplying each derivative onto the running product."></div><figcaption>red = active layer being differentiated</figcaption></figure>
+      <figure><div data-anim="chainPeel" data-title="Peel the Chain Rule outside-in: tan³(4x)" data-what="Watch each layer light up, from the outside in."></div><figcaption>red = active layer being differentiated</figcaption></figure>
     </div>
 
     <div class="qc" data-title="Topic 1">
@@ -78,7 +78,7 @@
       <li>Collect all terms containing $y'$ on one side, factor out $y'$, and divide. For $y''$, differentiate again and substitute $y'$ (slides 20–21).</li>
     </ul>
 
-    <div data-lab="implicitCircle" data-num="1" data-title="Implicit Curves &amp; Tangent Slopes" data-what="Slide θ around the closed curve x² + y² = 1 (Slide 16) or x⁴ + y⁴ = 2 (Section 7) to watch y′ work seamlessly on both the top and bottom halves." data-predict="On x⁴ + y⁴ = 2 (Section 7 p. 4), what is the slope y′ at the point (1, −1)?" data-reveal="y′ = −x³/y³ = −(1)³/(−1)³ = +1 (slide θ to 315° to see the 45° red tangent line!)." data-opts="{}"></div>
+    <div data-lab="implicitCircle" data-num="1" data-title="Implicit Curves &amp; Tangent Slopes" data-what="Slide θ around the curve and watch the slope of the red tangent." data-predict="On x⁴ + y⁴ = 2 (Section 7 p. 4), what is the slope y′ at the point (1, −1)?" data-reveal="y′ = −x³/y³ = −(1)³/(−1)³ = +1 (slide θ to 315° to see the 45° red tangent line!)." data-opts="{}"></div>
 
     <details class="ex"><summary><span class="ex-n">Slide 17</span>$y^4 + 3y - 4x^3 = 5x + 1$ — find $y'$ and slope at $(1, -2)$</summary><div class="ex-body">
       $$4y^3 y' + 3y' - 12x^2 = 5 \implies y' = \frac{5 + 12x^2}{4y^3 + 3}$$
@@ -141,47 +141,95 @@
     <h2><span class="tn">05</span>Section 7 · step by step</h2>
     <span class="src">Section 7 · 5 problem sets (pages 2–12)</span>
 
+    <div class="tip">Chain Rule: differentiate the <b>outside</b>, keep the inside as it is, then <b>multiply by the derivative of the inside</b>.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S7.1</span><div>
       <p><b>[1] Chain Rule drills (p. 2–3):</b> (1) $(2x^6-3x^3+3)^{25}$, (2) $(\cos x+2\sin x)^8$, (3) $(x+2)(x^2+4)$, (4) $(7x+\sqrt{x^2+6})^4$, (5) $\sqrt{x^2+4}$, (6) $5(7x^3+1)^{-3}$, (7) $\sin(4x^3+3x+1)$, (8) $\sin^5 x$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $25(2x^6-3x^3+3)^{24}(12x^5-9x^2)$ · <b>(2)</b> $8(\cos x+2\sin x)^7(-\sin x+2\cos x)$ · <b>(3)</b> <span class="ans">3x² + 4x + 4</span></li>
-        <li><b>(4)</b> $4(7x+\sqrt{x^2+6})^3\left(7+\frac{x}{\sqrt{x^2+6}}\right)$ · <b>(5)</b> <span class="ans">x / √(x² + 4)</span> · <b>(6)</b> $-315x^2(7x^3+1)^{-4}$</li>
-        <li><b>(7)</b> $\cos(4x^3+3x+1)(12x^2+3)$ · <b>(8)</b> <span class="ans">5 sin⁴ x cos x</span></li>
+        <li><b>(1)</b> Outside is $(\;)^{25}$; inside derivative is $12x^5-9x^2$: <span class="ans">25(2x⁶ − 3x³ + 3)²⁴(12x⁵ − 9x²)</span></li>
+        <li><b>(2)</b> Inside derivative is $-\sin x+2\cos x$: <span class="ans">8(cos x + 2 sin x)⁷(−sin x + 2 cos x)</span></li>
+        <li><b>(3)</b> No chain here, use the product rule: $(1)(x^2+4)+(x+2)(2x)$.</li>
+        <li>Collect the terms: <span class="ans">3x² + 4x + 4</span></li>
+        <li><b>(4)</b> First the inside: $(\sqrt{x^2+6})'=\dfrac{2x}{2\sqrt{x^2+6}}=\dfrac{x}{\sqrt{x^2+6}}$.</li>
+        <li>So the answer is <span class="ans">4(7x + √(x² + 6))³ (7 + x/√(x² + 6))</span></li>
+        <li><b>(5)</b> $\sqrt u$ gives $\dfrac{1}{2\sqrt u}$, and $u'=2x$: <span class="ans">x / √(x² + 4)</span></li>
+        <li><b>(6)</b> $5\cdot(-3)(7x^3+1)^{-4}\cdot 21x^2$: <span class="ans">−315x²(7x³ + 1)⁻⁴</span></li>
+        <li><b>(7)</b> $\sin u$ gives $\cos u$, then $u'=12x^2+3$: <span class="ans">(12x² + 3) cos(4x³ + 3x + 1)</span></li>
+        <li><b>(8)</b> $\sin^5x=(\sin x)^5$, so power first, then $\cos x$: <span class="ans">5 sin⁴x cos x</span></li>
       </ol></details>
     </div></div></div>
+
+    <div class="tip ai">In implicit differentiation, every time you differentiate a term with $y$, write $y'$ next to it.</div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S7.2</span><div>
       <p><b>[2] Implicit differentiation (p. 4–5):</b> (1) $x^4+y^4=2$ at $(1,-1)$; (2) $\sin y = 5x^4-5$ at $(1,\pi)$; (3) $y^2+3x=2$ at $(-1,\sqrt{5})$; (4) $6x^3+7y^3=13xy$; (5) find $y''$ for $x^4+y^4=64$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $y' = -x^3/y^3$, $m =$ <span class="ans">1</span> · <b>(2)</b> $y' = 20x^3/\cos y$, $m =$ <span class="ans">−20</span> · <b>(3)</b> $y' = -3/(2y)$, $m =$ <span class="ans">−3/(2√5)</span></li>
-        <li><b>(4)</b> $18x^2+21y^2 y' = 13y+13xy' \implies$ <span class="ans">y' = (13y − 18x²)/(21y² − 13x)</span></li>
-        <li><b>(5)</b> $4x^3+4y^3y'=0 \implies 12x^2+12y^2(y')^2+4y^3y''=0 \implies$ <span class="ans">y'' = −[12x² + 12y²(y')²] / (4y³)</span></li>
+        <li><b>(1)</b> Differentiate both sides: $4x^3+4y^3y'=0$.</li>
+        <li>Get $y'$ alone: $y'=-\dfrac{x^3}{y^3}$.</li>
+        <li>At $(1,-1)$: $m=-\dfrac{1}{-1}=$ <span class="ans">1</span></li>
+        <li><b>(2)</b> $\cos y\cdot y'=20x^3$, so $y'=\dfrac{20x^3}{\cos y}$.</li>
+        <li>At $(1,\pi)$: $\cos\pi=-1$, so $m=$ <span class="ans">−20</span></li>
+        <li><b>(3)</b> $2y\,y'+3=0$, so $y'=-\dfrac{3}{2y}$.</li>
+        <li>At $y=\sqrt5$: <span class="ans">m = −3/(2√5)</span></li>
+        <li><b>(4)</b> $13xy$ is a product: $18x^2+21y^2y'=13y+13xy'$.</li>
+        <li>Put all $y'$ terms on one side: $y'(21y^2-13x)=13y-18x^2$.</li>
+        <li>Divide: <span class="ans">y′ = (13y − 18x²) / (21y² − 13x)</span></li>
+        <li><b>(5)</b> Differentiate once: $4x^3+4y^3y'=0$.</li>
+        <li>Differentiate again (product rule on $4y^3y'$): $12x^2+12y^2(y')^2+4y^3y''=0$.</li>
+        <li>Solve for $y''$: <span class="ans">y″ = −[12x² + 12y²(y′)²] / (4y³)</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S7.3</span><div>
       <p><b>[3] Trig limits review (p. 6):</b> (1) $\lim_{x\to 0}\frac{\sin 3x}{x}$, (2) $\lim_{x\to 0}\frac{\sin 4x}{3x}$, (3) $\lim_{x\to 0}\frac{\sin 3x}{\sin 4x}$, (4) $\lim_{x\to\pi}\frac{\sin(x-\pi)}{x-\pi}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>(1) <span class="ans">3</span> · (2) <span class="ans">4/3</span> · (3) <span class="ans">3/4</span> · (4) let $u = x - \pi \to 0 \implies$ <span class="ans">1</span></li>
+        <li><b>The key fact:</b> $\lim_{u\to0}\dfrac{\sin u}{u}=1$, when the same $u$ is inside the sin and below it.</li>
+        <li><b>(1)</b> Multiply top and bottom by 3: $3\cdot\dfrac{\sin 3x}{3x}\to$ <span class="ans">3</span></li>
+        <li><b>(2)</b> $\dfrac{4}{3}\cdot\dfrac{\sin 4x}{4x}\to$ <span class="ans">4/3</span></li>
+        <li><b>(3)</b> Split it: $\dfrac{3x}{4x}\cdot\dfrac{\sin 3x}{3x}\cdot\dfrac{4x}{\sin 4x}$.</li>
+        <li>Both sin parts go to 1, so it is <span class="ans">3/4</span></li>
+        <li><b>(4)</b> Let $u=x-\pi$. As $x\to\pi$, $u\to0$, so it is $\dfrac{\sin u}{u}\to$ <span class="ans">1</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S7.4</span><div>
       <p><b>[4] Exponential &amp; log derivatives (p. 8–9):</b> (1) $\ln 7x$, (2) $x^2\ln x$, (3) $\ln(x^4+1)$, (4) $\ln|x^2+1|$, (5) $\frac{\ln x}{\ln x+1}$, (6) $e^x x^e$, (7) $8^x$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> <span class="ans">1/x</span> · <b>(2)</b> <span class="ans">2x ln x + x</span> · <b>(3)</b> <span class="ans">4x³/(x⁴+1)</span> · <b>(4)</b> <span class="ans">2x/(x²+1)</span></li>
-        <li><b>(5)</b> <span class="ans">1 / [x(ln x + 1)²]</span> · <b>(6)</b> <span class="ans">eˣ(xᵉ + e xᵉ⁻¹)</span> · <b>(7)</b> <span class="ans">8ˣ ln 8</span></li>
-      </ol></details>
+        <li><b>The key fact:</b> $(\ln u)'=\dfrac{u'}{u}$.</li>
+        <li><b>(1)</b> $u=7x$, so $\dfrac{7}{7x}=$ <span class="ans">1/x</span></li>
+        <li><b>(2)</b> Product rule: $2x\ln x+x^2\cdot\dfrac1x$, so <span class="ans">2x ln x + x</span></li>
+        <li><b>(3)</b> $u'=4x^3$: <span class="ans">4x³ / (x⁴ + 1)</span></li>
+        <li><b>(4)</b> $u'=2x$: <span class="ans">2x / (x² + 1)</span></li>
+        <li><b>(5)</b> Quotient rule: $\dfrac{\frac1x(\ln x+1)-\frac1x\ln x}{(\ln x+1)^2}$.</li>
+        <li>The top simplifies to $\dfrac1x$: <span class="ans">1 / [x(ln x + 1)²]</span></li>
+        <li><b>(6)</b> Product rule, with $(x^e)'=ex^{e-1}$ because $e$ is a constant.</li>
+        <li><span class="ans">eˣ(xᵉ + e·xᵉ⁻¹)</span></li>
+        <li><b>(7)</b> $(b^x)'=b^x\ln b$: <span class="ans">8ˣ ln 8</span></li>
+      </ol>
+      <div class="note rev" data-kind="Possible error in source" data-where="Section 7 · p. 7–8">The sheet's table writes $\log_b x$'s derivative as $1/x\cdot\ln b$; it means $\dfrac{1}{x\ln b}$ (and $\dfrac{u'}{u\ln b}$ for $\log_b u$). In (1) it writes $\frac{dy}{dx}(\ln 7x)$ for $\frac{d}{dx}(\ln 7x)$.</div>
+      </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S7.5</span><div>
       <p><b>[5] Tower functions &amp; logarithmic differentiation (p. 9–12):</b> (a) $x^{\cos x}$ at $a=\pi/2$; (b) horizontal tangent of $x^{\sqrt{x}}$; (c) $4\log_3(x^2-1)$, $\log_{10} x$; (d) $x^{10x}$; (e) $\frac{\tan^{10} x}{(5x+3)^6}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(a)</b> $f'(x) = x^{\cos x}(\frac{\cos x}{x} - \sin x\ln x) \implies f'(\pi/2) =$ <span class="ans">−ln(π/2)</span></li>
-        <li><b>(b)</b> $y' = x^{\sqrt{x}}\frac{\ln x + 2}{2\sqrt{x}} = 0 \implies x = e^{-2} \implies$ <span class="ans">P(e⁻², e⁻²/ᵉ)</span></li>
-        <li><b>(c)</b> $\dfrac{8x}{(x^2-1)\ln 3}$ and $\dfrac{1}{x\ln 10}$ · <b>(d)</b> <span class="ans">10 x¹⁰ˣ(ln x + 1)</span></li>
-        <li><b>(e)</b> $\ln f = 10\ln(\tan x) - 6\ln(5x+3) \implies f'(x) = \dfrac{\tan^{10} x}{(5x+3)^6}\left[\dfrac{10\sec^2 x}{\tan x} - \dfrac{30}{5x+3}\right]$.</li>
-      </ol></details>
+        <li><b>The idea:</b> with $x$ in the base <b>and</b> the exponent, write it as $e^{(\text{exponent})\ln x}$, or take $\ln$ of both sides.</li>
+        <li><b>(a)</b> $x^{\cos x}=e^{\cos x\ln x}$.</li>
+        <li>Differentiate: $f'(x)=x^{\cos x}\left(\dfrac{\cos x}{x}-\sin x\ln x\right)$.</li>
+        <li>At $\frac\pi2$: $\cos=0$, $\sin=1$ and the power is $1$: <span class="ans">−ln(π/2)</span></li>
+        <li><b>(b)</b> $y'=x^{\sqrt x}\left(\dfrac{\ln x}{2\sqrt x}+\dfrac{1}{\sqrt x}\right)=x^{\sqrt x}\,\dfrac{\ln x+2}{2\sqrt x}$.</li>
+        <li>Horizontal means $y'=0$. For $x>0$ only $\ln x+2$ can be 0, so $x=e^{-2}$.</li>
+        <li>Then $y=(e^{-2})^{1/e}$: <span class="ans">P(e⁻², e^(−2/e))</span></li>
+        <li><b>(c)</b> $4\cdot\dfrac{2x}{(x^2-1)\ln 3}=$ <span class="ans">8x / [(x² − 1) ln 3]</span></li>
+        <li>And $(\log_{10}x)'=$ <span class="ans">1 / (x ln 10)</span></li>
+        <li><b>(d)</b> $\ln f=10x\ln x$, so $\dfrac{f'}{f}=10\ln x+10$.</li>
+        <li>Multiply by $f$: <span class="ans">10x¹⁰ˣ(ln x + 1)</span></li>
+        <li><b>(e)</b> Logs turn the quotient into a minus: $\ln f=10\ln(\tan x)-6\ln(5x+3)$.</li>
+        <li>Differentiate: $\dfrac{f'}{f}=\dfrac{10\sec^2x}{\tan x}-\dfrac{30}{5x+3}$.</li>
+        <li>Multiply by $f$: <span class="ans">[tan¹⁰x / (5x + 3)⁶] · [10 sec²x / tan x − 30/(5x + 3)]</span></li>
+      </ol>
+      <div class="note rev" data-kind="Possible error in source" data-where="Section 7 · p. 10–11">On p. 10 the sheet argues with $0^0$, which is not defined; $x^{\sqrt x}&gt;0$ simply because $x&gt;0$. On p. 11 it writes $\log_b u=\frac{u'}{u\ln b}$; it means the derivative $(\log_b u)'$.</div>
+      </details>
     </div></div></div>
 
   </section>
