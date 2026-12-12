@@ -59,11 +59,11 @@
           <li><b>Three ways $f'(a)$ fails to exist (slide 14):</b> (1) discontinuity, (2) sharp corner, (3) vertical tangent (e.g., $\sqrt[3]{x}$ at $0$).</li>
         </ul>
       </div>
-      <figure><div data-anim="secantToTangent" data-title="Secant line → tangent line as h → 0" data-what="On y = x², point Q(1+h, (1+h)²) slides toward P(1, 1). Watch the red secant line rotate smoothly into the tangent line with slope f′(1) = 2."></div><figcaption>white = y = x² · red = secant line becoming the tangent at P(1, 1)</figcaption></figure>
+      <figure><div data-anim="secantToTangent" data-title="Secant line → tangent line as h → 0" data-what="Watch the red line through two points turn into the tangent as the points meet."></div><figcaption>white = y = x² · red = secant line becoming the tangent at P(1, 1)</figcaption></figure>
     </div>
     <div class="note fix" data-kind="Error in source" data-where="Section 6 · p. 1">The handwritten summary on Section 6 p. 1 writes <code>Continuity ⇒ Differentiability</code>. As stated in Lecture 6 Slide 13 (Theorem 3.1), the true direction is <b>Differentiability $\implies$ Continuity</b> (not the converse).</div>
 
-    <div data-lab="derivativeExplorer" data-num="1" data-title="Tangent Line &amp; Differentiability Explorer" data-what="Pick a function from the slides or Section 6 and slide x along the curve to watch the red tangent line, its slope f′(x), and where |x| loses its tangent at the sharp corner." data-predict="For f(x) = 3x² − 12x + 8 (Slide 9), at what x-value is the tangent line completely horizontal?" data-reveal="f′(x) = 6x − 12 = 0 at x = 2 (the vertex (2, −4)), where the tangent slope hits 0.00." data-opts="{}"></div>
+    <div data-lab="derivativeExplorer" data-num="1" data-title="Tangent Line &amp; Differentiability Explorer" data-what="Slide x along the curve and watch the slope of the red tangent." data-predict="For f(x) = 3x² − 12x + 8 (Slide 9), at what x-value is the tangent line completely horizontal?" data-reveal="f′(x) = 6x − 12 = 0 at x = 2 (the vertex (2, −4)), where the tangent slope hits 0.00." data-opts="{}"></div>
 
     <details class="ex"><summary><span class="ex-n">Slide 9–12</span>$f(x) = 3x^2 - 12x + 8$ via limit definition — slope &amp; horizontal tangent</summary><div class="ex-body">
       $$f'(x) = \lim_{h\to 0}\frac{6xh + 3h^2 - 12h}{h} = 6x - 12$$
@@ -149,44 +149,80 @@
     <h2><span class="tn">05</span>Section 6 · step by step</h2>
     <span class="src">Section 6 · 5 problem sets (pages 3–9)</span>
 
+    <div class="tip">Quotient rule: the numerator is <b>top′ × bottom − top × bottom′</b>, in that order. Swapping the two gives the wrong sign.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S6.1</span><div>
       <p><b>[1] Limit definition &amp; tangent line (p. 3–4):</b> (a) $f(x) = x^2 - 5$ at $P(3, 4)$; (b) $f(x) = 2x + 1$ at $P(0, 1)$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(a)</b> $m = \lim_{x\to 3}\frac{x^2-9}{x-3} = \lim_{x\to 3}(x+3) =$ <span class="ans">6</span> · tangent: $y - 4 = 6(x - 3) \implies$ <span class="ans">y = 6x − 14</span></li>
-        <li><b>(b)</b> $m = \lim_{h\to 0}\frac{2(x+h)+1-(2x+1)}{h} =$ <span class="ans">2</span> · tangent: $y - 1 = 2(x - 0) \implies$ <span class="ans">y = 2x + 1</span></li>
-      </ol></details>
+        <li><b>The idea:</b> the slope of the tangent is the derivative at the point. Then use $y-y_1=m(x-x_1)$.</li>
+        <li><b>(a)</b> $m=\lim_{x\to3}\dfrac{f(x)-f(3)}{x-3}=\lim_{x\to3}\dfrac{x^2-9}{x-3}$.</li>
+        <li>Factorise $x^2-9=(x-3)(x+3)$ and cancel: the limit is $3+3=$ <span class="ans">6</span></li>
+        <li>Tangent: $y-4=6(x-3)$, so $y=6x-18+4$: <span class="ans">y = 6x − 14</span></li>
+        <li><b>(b)</b> $m=\lim_{h\to0}\dfrac{f(x+h)-f(x)}{h}=\lim_{h\to0}\dfrac{2(x+h)+1-(2x+1)}{h}$.</li>
+        <li>The top simplifies to $2h$, so $\dfrac{2h}{h}=2$: <span class="ans">m = 2</span></li>
+        <li>Tangent: $y-1=2(x-0)$: <span class="ans">y = 2x + 1</span></li>
+      </ol>
+      <div class="note rev" data-kind="Possible error in source" data-where="Section 6 · p. 3">The sheet writes $f'(x)$ on the left of the limit with $x\to a$; it means $f'(a)$.</div>
+      </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S6.2</span><div>
       <p><b>[2] Differentiability (p. 5–6):</b> (a) find where the graph of $g$ on $(0, 4)$ is not continuous / not differentiable; (b) test $f(x) = \sqrt[3]{x}$ at $x = 0$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(a)</b> Open circle at $x = 1 \implies$ not continuous at <span class="ans">x = 1</span>; sharp corner at $x = 2 \implies$ not differentiable at <span class="ans">x = 1, 2</span></li>
-        <li><b>(b)</b> $f'(0) = \lim_{x\to 0}\frac{x^{1/3}}{x} = \lim_{x\to 0}\frac{1}{x^{2/3}} = +\infty$ (vertical tangent) $\implies$ <span class="ans">not differentiable at x = 0</span></li>
+        <li><b>Not differentiable</b> happens at a break, a sharp corner, or a vertical tangent.</li>
+        <li><b>(a)</b> At $x=1$ there is an open circle, so $g$ is not continuous: <span class="ans">not continuous at x = 1</span></li>
+        <li>At $x=2$ there is a sharp corner, so no single tangent.</li>
+        <li>A break also means no derivative: <span class="ans">not differentiable at x = 1 and x = 2</span></li>
+        <li><b>(b)</b> $f'(0)=\lim_{x\to0}\dfrac{\sqrt[3]{x}-0}{x-0}=\lim_{x\to0}\dfrac{x^{1/3}}{x}$.</li>
+        <li>Subtract the powers: $x^{1/3-1}=x^{-2/3}=\dfrac{1}{x^{2/3}}$.</li>
+        <li>The bottom goes to 0 from above, so it grows to $+\infty$ (a vertical tangent).</li>
+        <li>So <span class="ans">not differentiable at x = 0</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S6.3</span><div>
       <p><b>[3] Product &amp; quotient rules (p. 6–7):</b> differentiate (1) $3x^4(2x^2-1)$, (2) $(x-1)(x^3+x^2+x)$, (3) $\frac{x}{x+1}$, (4) $(2\sqrt{x}-1)(4x+1)^{-1}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $12x^3(2x^2-1) + 3x^4(4x) =$ <span class="ans">36x⁵ − 12x³</span> · <b>(2)</b> $(x^3+x^2+x) + (x-1)(3x^2+2x+1) =$ <span class="ans">4x³ − 1</span></li>
-        <li><b>(3)</b> $\dfrac{(x+1) - x}{(x+1)^2} =$ <span class="ans">1 / (x + 1)²</span></li>
-        <li><b>(4)</b> Rewrite $\dfrac{2\sqrt{x}-1}{4x+1}$: <span class="ans">[(4x+1)/√x − 4(2√x−1)] / (4x + 1)²</span></li>
+        <li><b>(1)</b> Product rule: derivative of the first × second + first × derivative of the second.</li>
+        <li>$12x^3(2x^2-1)+3x^4(4x)=24x^5-12x^3+12x^5$.</li>
+        <li>Add the $x^5$ terms: <span class="ans">36x⁵ − 12x³</span></li>
+        <li><b>(2)</b> $(1)(x^3+x^2+x)+(x-1)(3x^2+2x+1)$.</li>
+        <li>Open the brackets and collect: <span class="ans">4x³ − 1</span></li>
+        <li><b>(3)</b> Quotient rule: $\dfrac{(1)(x+1)-(x)(1)}{(x+1)^2}$.</li>
+        <li>The top is $1$: <span class="ans">1 / (x + 1)²</span></li>
+        <li><b>(4)</b> A power $-1$ means divide: $y=\dfrac{2\sqrt x-1}{4x+1}$.</li>
+        <li>Top′ $=2\cdot\dfrac{1}{2\sqrt x}=\dfrac{1}{\sqrt x}$ and bottom′ $=4$.</li>
+        <li>So <span class="ans">[(4x+1)/√x − 4(2√x − 1)] / (4x + 1)²</span></li>
       </ol></details>
     </div></div></div>
+
+    <div class="tip ai">Rewrite roots and fractions as powers first, for example $\sqrt x = x^{1/2}$. Then the power rule is often enough.</div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S6.4</span><div>
       <p><b>[4] Power, constant &amp; mixed drills (p. 8):</b> (1) $3x^{-9}$, (2) $3x^5$, (3) $4/\pi^3$, (4) $\frac{(x-1)(2x^2-1)}{x^3-1}$, (5) $4x^2 - \frac{2x}{5x+1}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> <span class="ans">−27x⁻¹⁰</span> · <b>(2)</b> <span class="ans">15x⁴</span> · <b>(3)</b> <span class="ans">0</span> (constant!)</li>
-        <li><b>(4)</b> $\dfrac{[2x^2-1+4x(x-1)](x^3-1) - 3x^2(x-1)(2x^2-1)}{(x^3-1)^2}$ · <b>(5)</b> <span class="ans">8x − 2 / (5x + 1)²</span></li>
+        <li><b>(1)</b> Power comes down, then subtract 1: $3\cdot(-9)x^{-10}=$ <span class="ans">−27x⁻¹⁰</span></li>
+        <li><b>(2)</b> $3\cdot5x^4=$ <span class="ans">15x⁴</span></li>
+        <li><b>(3)</b> No $x$ here, so it is a constant: <span class="ans">0</span></li>
+        <li><b>(4)</b> Top $u=(x-1)(2x^2-1)$. Product rule: $u'=(2x^2-1)+(x-1)(4x)$.</li>
+        <li>Bottom $v=x^3-1$, so $v'=3x^2$.</li>
+        <li>Quotient rule $\dfrac{u'v-uv'}{v^2}$: <span class="ans">{[2x² − 1 + 4x(x − 1)](x³ − 1) − 3x²(x − 1)(2x² − 1)} / (x³ − 1)²</span></li>
+        <li><b>(5)</b> $(4x^2)'=8x$.</li>
+        <li>Quotient rule on $\dfrac{2x}{5x+1}$: $\dfrac{2(5x+1)-2x(5)}{(5x+1)^2}=\dfrac{2}{(5x+1)^2}$.</li>
+        <li>Subtract it: <span class="ans">8x − 2 / (5x + 1)²</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S6.5</span><div>
       <p><b>[5] Verify trig derivatives using the quotient rule (p. 9):</b> (1) $(\sec x)' = \sec x\tan x$ and (2) $(\cot x)' = -\csc^2 x$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $\left(\frac{1}{\cos x}\right)' = \frac{0 - (-\sin x)}{\cos^2 x} = \frac{1}{\cos x}\cdot\frac{\sin x}{\cos x} =$ <span class="ans">sec x tan x</span></li>
-        <li><b>(2)</b> $\left(\frac{\cos x}{\sin x}\right)' = \frac{-\sin^2 x - \cos^2 x}{\sin^2 x} = \frac{-1}{\sin^2 x} =$ <span class="ans">−csc² x</span></li>
+        <li><b>(1)</b> Write $\sec x=\dfrac{1}{\cos x}$.</li>
+        <li>Quotient rule: $\dfrac{0\cdot\cos x-1\cdot(-\sin x)}{\cos^2 x}=\dfrac{\sin x}{\cos^2 x}$.</li>
+        <li>Split it: $\dfrac{1}{\cos x}\cdot\dfrac{\sin x}{\cos x}=$ <span class="ans">sec x tan x</span></li>
+        <li><b>(2)</b> Write $\cot x=\dfrac{\cos x}{\sin x}$.</li>
+        <li>Quotient rule: $\dfrac{(-\sin x)(\sin x)-(\cos x)(\cos x)}{\sin^2 x}$.</li>
+        <li>Take out the minus and use $\sin^2x+\cos^2x=1$: $\dfrac{-1}{\sin^2 x}$.</li>
+        <li>That is <span class="ans">−csc² x</span></li>
       </ol></details>
     </div></div></div>
 

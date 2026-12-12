@@ -20,7 +20,7 @@
           parts: [ { label: 'm', unit: '', val: v => v.m }, { label: 'b', unit: '', val: v => v.b } ],
           hints: [ () => T`$f'(x) = 2x$, so $m = 2a$.`, v => T`Tangent line: $y - ${v.y1} = ${v.m}(x - ${v.a})$.`, v => T`$m = ${v.m}$, $b = ${v.b}$.` ]
         } },
-      'S6.2': { level: 1, why: 'horizontal tangent occurs where f\'(x) = 0', type: 'tanLine',
+      'S6.2': { level: 1, why: 'read open circles and sharp corners, then test the limit of the slope', type: 'tanLine',
         ar: T`حدد النقاط التي تكون عندها الدالة غير مستمرة أو غير قابلة للاشتقاق.`,
         practice: {
           gen: R => { const a = R.pick([2, 3, 4]), k = R.pick([2, 3, 4]); return { a, b: 2*a*k, c: R.int(1, 9), x0: k }; },
@@ -44,7 +44,7 @@
           parts: [ { label: "f'(1)", unit: '', val: v => v.ans } ],
           hints: [ () => T`Remember $(4/\pi^3)' = 0$ (constant).`, v => T`$f'(x) = ${v.a*v.n}x^{${v.n-1}} - ${v.b}$.`, v => T`$f'(1) = ${v.a*v.n} - ${v.b} = ${v.ans}$.` ]
         } },
-      'S6.5': { level: 2, why: 'lim_{x→0} sin(ax)/sin(bx) = a/b', type: 'trigLim',
+      'S6.5': { level: 2, why: 'rewrite with sin and cos, then use the quotient rule', type: 'trigLim',
         ar: T`أثبت مشتقات الدوال المثلثية واحسب النهايات المثلثية.`,
         practice: {
           gen: R => { const a = R.pick([2, 3, 4, 6, 8]), b = R.pick([2, 4, 5]); return { a, b, ans: a / b }; },

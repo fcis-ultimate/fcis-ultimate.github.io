@@ -7,6 +7,7 @@ Section solutions rewritten in small steps with the reason, 1–2 tips, shorter 
 - **Lecture 2** (Section 2). Added a review note: the sheet writes b = 8 in the givens of [2](b).
 - **Lecture 3** (Section 3). Fix note: [6](4) x/√(x²+16) holds only for x ≥ 0 (in general |x|/√(x²+16)). Thinking card for right triangles now uses one angle throughout.
 - **Lecture 5** (Section 5). Review notes: the p. 1 rules assume a positive leading coefficient; two small slips on p. 2 and p. 6.
+- **Lecture 6** (Section 6). Review note: p. 3 writes f′(x) for f′(a). Two difficulty-badge reasons now match their questions.
 
 **What to check:** the last topic of each lecture listed.
 
