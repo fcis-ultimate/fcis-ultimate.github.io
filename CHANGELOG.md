@@ -2,6 +2,11 @@
 
 Every change is explained here (newest first), so everyone knows what happened.
 
+## `main` · Physics Tutorials 6 and 7 labelled "Solved by AI" (2026-12-12)
+- No official answer sheet exists, so both tutorials on Physics Lecture 6 now say visibly that AI solved them, and each Solution button says "by AI". Remove the label once the official answers are checked.
+
+**What to check:** Physics Lecture 6, both tutorial topics.
+
 ## 2026-12-12 · Intro to CS Lecture 10: Loops (Part 2), the last ICS lecture
 - **New page** `ics/lecture-10/`: 5 topics (break, continue, prime test, least common multiple, nested loops) + 18 slide exercises step by step, with Arabic questions, 3 thinking cards and Your-turn generators.
 - **New visuals** in `assets/labs.js`: `Anim.nestedLoop` and `Lab.jumpCompare` (break against continue).

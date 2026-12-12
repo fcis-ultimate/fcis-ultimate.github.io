@@ -281,3 +281,8 @@ button.ghost.on{border-color:var(--red);color:var(--red)}
 .qfig{margin:6px 0 10px;color:#B0BAC6;max-width:340px}
 .qfig svg{display:block;width:100%;height:auto}
 .qfig figcaption{font:11px var(--mono);color:var(--muted);margin-top:2px}
+
+/* a sheet with no official answers: visible "solved by AI" label */
+.byai-note{margin:12px 0;padding:10px 14px;border:1px dashed var(--amber);border-left-style:solid;border-left-width:3px;font-size:14.5px;line-height:1.55}
+.byai-note b{color:var(--amber)}
+.ai-solved details.sol>summary::after{content:" · by AI";color:var(--amber)}
