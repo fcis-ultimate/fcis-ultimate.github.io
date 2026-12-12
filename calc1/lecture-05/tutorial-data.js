@@ -20,7 +20,7 @@
           parts: [ { label: 'limit', unit: '', val: v => v.ans } ],
           hints: [ () => T`Both numerator and denominator have degree 2.`, v => T`Divide top and bottom by $x^2$: leading ratio is $${v.a}/${v.b}$.`, v => T`Limit $= ${N(v.ans)}$.` ]
         } },
-      'S5.2': { level: 2, why: 'remember √(x²) = +x as x → +∞ and −x as x → −∞', type: 'infLim',
+      'S5.2': { level: 2, why: 'compare the degree of the top with the degree of the bottom', type: 'infLim',
         ar: T`أوجد خطوط التقارب الأفقية (Horizontal Asymptotes) للدوال المعطاة.`,
         practice: {
           gen: R => { const a = R.pick([6, 8, 10, 12]), r = R.pick([2, 3, 4, 5]); return { a, r, r2: r*r, pos: a/r, neg: -a/r }; },

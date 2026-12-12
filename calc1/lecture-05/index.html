@@ -59,7 +59,7 @@
           <li><b>Even-root trap as $x \to -\infty$ (slides 13–14):</b> $\sqrt{x^6} = |x^3|$, which equals $+x^3$ for $x &gt; 0$ and <b>$-x^3$</b> for $x &lt; 0$!</li>
         </ul>
       </div>
-      <figure><div data-anim="twoAsymptotes" data-title="How an even root creates TWO horizontal asymptotes" data-what="Watch the curve approach y = +2 as x → +∞, then flip sign to approach y = −2 as x → −∞ because √(x²) = |x| equals −x for negative x."></div><figcaption>white = curve · red dashed = horizontal asymptotes y = ±2</figcaption></figure>
+      <figure><div data-anim="twoAsymptotes" data-title="How an even root creates TWO horizontal asymptotes" data-what="Watch the curve settle at y = 2 on the right and at y = −2 on the left."></div><figcaption>white = curve · red dashed = horizontal asymptotes y = ±2</figcaption></figure>
     </div>
 
     <details class="ex"><summary><span class="ex-n">Slide 13–14</span>Example 5: two horizontal asymptotes for $\dfrac{10x^3 - 3x^2 + 8}{\sqrt{25x^6 + x^4 + 2}}$</summary><div class="ex-body">
@@ -89,7 +89,7 @@
       <li>Polynomials are continuous on $\mathbb{R}$; rational functions $p/q$ are continuous wherever $q(x) \ne 0$; trig functions are continuous on their domains; compositions of continuous functions are continuous (Theorems 2.9–2.11).</li>
     </ul>
 
-    <div data-lab="continuityCheck" data-num="1" data-title="Continuity Checklist: Removable, Jump, Infinite, or Continuous?" data-what="Switch between Section 5's functions and slide Δx = x − a across 0. Watch which of the 3 continuity conditions pass (✓) or fail (✗) in the readout." data-predict="For (x² − 1)/(x − 1) with f(1) = 3, which of the 3 continuity conditions fails at x = 1?" data-reveal="Condition (1) passes (f(1) = 3) and Condition (2) passes (lim = 2), so Condition (3) fails because 2 ≠ 3 → removable discontinuity." data-opts="{}"></div>
+    <div data-lab="continuityCheck" data-num="1" data-title="Continuity Checklist: Removable, Jump, Infinite, or Continuous?" data-what="Slide x toward a and see which of the 3 checks pass or fail." data-predict="For (x² − 1)/(x − 1) with f(1) = 3, which of the 3 continuity conditions fails at x = 1?" data-reveal="Condition (1) passes (f(1) = 3) and Condition (2) passes (lim = 2), so Condition (3) fails because 2 ≠ 3 → removable discontinuity." data-opts="{}"></div>
 
     <div class="qc" data-title="Topic 2">
       <div class="qc-q"><p>For $f(x) = \dfrac{x^2 - 1}{x - 1}$ ($x \ne 1$) with $f(1) = 3$ (Section 5 p. 4), what happens at $x = 1$?</p><ol>
@@ -127,7 +127,7 @@
           <li><b>Root-finding check:</b> if $f$ is continuous on $[a, b]$ and $f(a), f(b)$ have <b>opposite signs</b> ($0$ lies between them), then $f(x) = 0$ has at least one root in $(a, b)$.</li>
         </ul>
       </div>
-      <figure><div data-anim="ivtCrossing" data-title="Sign change + continuity guarantees a root" data-what="For f(x) = 2x³ + x − 2 on [−1, 1], f(−1) = −5 sits below the x-axis and f(1) = +1 sits above it. Watch the continuous curve cross y = 0 at c ≈ 0.84."></div><figcaption>white = continuous curve · red = guaranteed crossing c ∈ (−1, 1)</figcaption></figure>
+      <figure><div data-anim="ivtCrossing" data-title="Sign change + continuity guarantees a root" data-what="Watch a smooth curve go from below zero to above zero, so it must cross."></div><figcaption>white = continuous curve · red = guaranteed crossing c ∈ (−1, 1)</figcaption></figure>
     </div>
 
     <details class="ex"><summary><span class="ex-n">Slide 33</span>Show $f(x) = x^5 + 2x^4 - 6x^3 + 2x - 3$ has 3 zeros in $[-4, 2]$</summary><div class="ex-body">
@@ -148,46 +148,83 @@
     <h2><span class="tn">05</span>Section 5 · step by step</h2>
     <span class="src">Section 5 · 5 problem sets (pages 2–8)</span>
 
+    <div class="tip">At infinity only the <b>highest power</b> matters. Compare the top degree with the bottom degree first.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S5.1</span><div>
       <p><b>[1] Limits at infinity (p. 2):</b> (1) $\lim_{x\to\infty}\frac{4x^2+2x+3}{x^2+3}$, (2) $\lim_{x\to\infty}(5+\frac{1}{x}+\frac{10}{x^2})$, (3) $\lim_{x\to\infty}\frac{\cos x}{x^2}$, (4) $\lim_{x\to -\infty} 3x^{11}$, (5) $\lim_{x\to\infty}(3x^{12}-9x^7)$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> Leading ratio $4/1 =$ <span class="ans">4</span> · <b>(2)</b> $5 + 0 + 0 =$ <span class="ans">5</span></li>
-        <li><b>(3)</b> Squeeze: $-\frac{1}{x^2} \le \frac{\cos x}{x^2} \le \frac{1}{x^2} \implies$ <span class="ans">0</span></li>
-        <li><b>(4)</b> Odd power at $-\infty \implies$ <span class="ans">−∞</span> · <b>(5)</b> Leading term $3x^{12} \implies$ <span class="ans">+∞</span></li>
-      </ol></details>
+        <li><b>The key fact:</b> $\dfrac{c}{x^n}\to0$ when $x$ gets huge.</li>
+        <li><b>(1)</b> Divide top and bottom by $x^2$, the highest power: $\dfrac{4+\frac2x+\frac3{x^2}}{1+\frac3{x^2}}$.</li>
+        <li>The small fractions go to 0: $\dfrac{4}{1}=$ <span class="ans">4</span></li>
+        <li><b>(2)</b> $\frac1x\to0$ and $\frac{10}{x^2}\to0$, so it is $5+0+0=$ <span class="ans">5</span></li>
+        <li><b>(3)</b> $\cos x$ stays between $-1$ and $1$: $-\dfrac{1}{x^2}\le\dfrac{\cos x}{x^2}\le\dfrac{1}{x^2}$.</li>
+        <li>Both ends go to 0, so by the Squeeze Theorem the limit is <span class="ans">0</span></li>
+        <li><b>(4)</b> An odd power keeps the sign: a huge negative $x$ gives <span class="ans">−∞</span></li>
+        <li><b>(5)</b> The term $3x^{12}$ beats $-9x^7$, and it is positive: <span class="ans">+∞</span></li>
+      </ol>
+      <div class="note rev" data-kind="Possible error in source" data-where="Section 5 · p. 1–2">The rules on p. 1 (even power → +∞; odd power keeps the sign of x) hold only for a positive leading coefficient. In (3) on p. 2 the sheet writes $-1&lt;\cos x&lt;1$; it should be $\le$. The answers are correct.</div>
+      </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S5.2</span><div>
       <p><b>[2] Horizontal asymptotes (p. 3):</b> find the HA (if any) of (1) $f(x) = \dfrac{3x^2 - 7}{x^2 + 5x}$ and (2) $f(x) = \dfrac{40x^5 + x^2}{16x^4 + 2x}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> Equal degrees ($2 = 2$): $\lim_{x\to\pm\infty} f(x) = 3/1 = 3 \implies$ <span class="ans">HA: y = 3</span></li>
-        <li><b>(2)</b> $\deg(N)=5 &gt; \deg(D)=4$: $\lim_{x\to+\infty} = +\infty$, $\lim_{x\to-\infty} = -\infty \implies$ <span class="ans">No HA</span></li>
+        <li><b>The idea:</b> a horizontal asymptote $y=L$ is a finite limit as $x\to+\infty$ or $-\infty$. So check both.</li>
+        <li><b>(1)</b> Top and bottom both have degree 2.</li>
+        <li>Keep the leading terms: $\dfrac{3x^2}{x^2}=3$, the same at $+\infty$ and $-\infty$.</li>
+        <li>So <span class="ans">HA: y = 3</span></li>
+        <li><b>(2)</b> The top degree 5 is bigger than the bottom degree 4.</li>
+        <li>Divide by $x^4$: $\dfrac{40x+\frac{1}{x^2}}{16+\frac{2}{x^3}}$.</li>
+        <li>As $x\to+\infty$ it goes to $+\infty$; as $x\to-\infty$ it goes to $-\infty$.</li>
+        <li>Neither is a number, so <span class="ans">no horizontal asymptote</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S5.3</span><div>
       <p><b>[3] Continuity at a point (p. 4):</b> test (1) $\frac{2x^2+3x+1}{x^2+5x}$ at $a=5$; (2) $\frac{x^2-1}{x-1}$ ($x\ne 1$), $3$ ($x=1$) at $a=1$; (3) $\frac{x^2-x-2}{x-2}$ ($x\ne 2$), $3$ ($x=2$) at $a=2$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $f(5) = \lim_{x\to 5} f(x) = \frac{66}{50} \implies$ <span class="ans">continuous at x = 5</span></li>
-        <li><b>(2)</b> $f(1) = 3$ vs. $\lim_{x\to 1}(x+1) = 2 \implies 2 \ne 3 \implies$ <span class="ans">not continuous at x = 1</span></li>
-        <li><b>(3)</b> $f(2) = 3$ and $\lim_{x\to 2}\frac{(x-2)(x+1)}{x-2} = 3 \implies$ <span class="ans">continuous at x = 2</span></li>
+        <li><b>The 3 checks:</b> $f(a)$ exists, the limit exists, and the two are equal.</li>
+        <li><b>(1)</b> $f(5)=\dfrac{50+15+1}{25+25}=\dfrac{66}{50}$, so it exists.</li>
+        <li>The bottom is not 0 at 5, so the limit is the same $\dfrac{66}{50}$.</li>
+        <li>They match: <span class="ans">continuous at x = 5</span></li>
+        <li><b>(2)</b> $f(1)=3$ (given).</li>
+        <li>Factorise: $\dfrac{(x-1)(x+1)}{x-1}=x+1$, so the limit is $2$.</li>
+        <li>$2\ne3$: <span class="ans">not continuous at x = 1</span></li>
+        <li><b>(3)</b> $f(2)=3$ (given).</li>
+        <li>Factorise (multiply to $-2$, add to $-1$): $\dfrac{(x-2)(x+1)}{x-2}=x+1$, so the limit is $3$.</li>
+        <li>$3=3$: <span class="ans">continuous at x = 2</span></li>
       </ol></details>
     </div></div></div>
 
+    <div class="tip ai">For continuity, always write the three checks in order. The first one that fails is your answer.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S5.4</span><div>
-      <p><b>[4] Continuity intervals &amp; roots (p. 5–7):</b> (1) $4x^5-3x^2+1$; (2) $\frac{x^5+6x+17}{x^2-9}$; (3) $\lim_{x\to\pi/2}\frac{\sin x - 1}{\sqrt{\sin x}-1}$ &amp; interval; (4) $\sqrt{2x^2-16}$.</p>
+      <p><b>[4] Continuity intervals (p. 5–7):</b> (1) $4x^5-3x^2+1$; (2) $\frac{x^5+6x+17}{x^2-9}$; (3) $\lim_{x\to\pi/2}\frac{\sin x - 1}{\sqrt{\sin x}-1}$ and the continuity interval; (4) $\sqrt{2x^2-16}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> Polynomial $\implies$ <span class="ans">ℝ</span> · <b>(2)</b> $x^2-9 \ne 0 \implies$ <span class="ans">ℝ − {−3, 3}</span></li>
-        <li><b>(3)</b> Factor $\frac{(\sqrt{\sin x}-1)(\sqrt{\sin x}+1)}{\sqrt{\sin x}-1} \to \sqrt{1}+1 =$ <span class="ans">2</span>; continuous where $\sin x \ge 0$ and $\sin x \ne 1$: <span class="ans">[2kπ, π/2+2kπ) ∪ (π/2+2kπ, (2k+1)π]</span></li>
-        <li><b>(4)</b> $2x^2 - 16 \ge 0 \implies |x| \ge 2\sqrt{2}$ (plus one-sided checks at $\pm 2\sqrt{2}$) $\implies$ <span class="ans">(−∞, −2√2] ∪ [2√2, ∞)</span></li>
-      </ol></details>
+        <li><b>(1)</b> A polynomial is continuous everywhere: <span class="ans">ℝ</span></li>
+        <li><b>(2)</b> A fraction breaks only where the bottom is 0: $x^2-9=(x-3)(x+3)=0$.</li>
+        <li>So <span class="ans">ℝ − {−3, 3}</span></li>
+        <li><b>(3)</b> The top is a difference of squares: $\sin x-1=(\sqrt{\sin x}-1)(\sqrt{\sin x}+1)$.</li>
+        <li>Cancel: $\sqrt{\sin x}+1$, and at $\frac\pi2$ this is $\sqrt1+1=$ <span class="ans">2</span></li>
+        <li>The root needs $\sin x\ge0$: that is $[2k\pi,(2k+1)\pi]$.</li>
+        <li>The bottom must not be 0, so $\sin x\ne1$: remove $x=\frac\pi2+2k\pi$.</li>
+        <li>So <span class="ans">[2kπ, π/2+2kπ) ∪ (π/2+2kπ, (2k+1)π]</span></li>
+        <li><b>(4)</b> The root needs $2x^2-16\ge0$, so $x^2\ge8$.</li>
+        <li>That is $x\le-2\sqrt2$ or $x\ge2\sqrt2$.</li>
+        <li>At the ends the one-sided limit equals $f=0$, so they are included: <span class="ans">(−∞, −2√2] ∪ [2√2, ∞)</span></li>
+      </ol>
+      <div class="note rev" data-kind="Possible error in source" data-where="Section 5 · p. 6">The sheet writes $(2k\pi+1)\pi$ in one line; it means $(2k+1)\pi$, as its final line has.</div>
+      </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S5.5</span><div>
       <p><b>[5] Intermediate Value Theorem (p. 8):</b> show $2x^3 + x - 2 = 0$ has a solution in $(-1, 1)$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>Let $f(x) = 2x^3 + x - 2$ (polynomial $\implies$ continuous on $[-1, 1]$).</li>
-        <li>$f(-1) = -5 &lt; 0$ and $f(1) = 1 &gt; 0$. Since $0 \in (-5, 1)$, by IVT there is a root $c \in (-1, 1)$. <span class="ans">Proved by IVT</span></li>
+        <li><b>The idea:</b> a continuous graph that goes from below 0 to above 0 must cross 0.</li>
+        <li>Let $f(x)=2x^3+x-2$. It is a polynomial, so it is continuous on $[-1,1]$.</li>
+        <li>$f(-1)=-2-1-2=-5$, which is negative.</li>
+        <li>$f(1)=2+1-2=1$, which is positive.</li>
+        <li>0 is between $-5$ and $1$, so by the IVT there is a $c$ in $(-1,1)$ with $f(c)=0$. <span class="ans">Proved by IVT</span></li>
       </ol></details>
     </div></div></div>
 
