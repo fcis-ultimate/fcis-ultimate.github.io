@@ -71,12 +71,12 @@
     },
     cards: [
       { type: 'invTrig', attach: 'S3.6', title: 'Right-triangle method for trig(trig⁻¹)',
-        keywords: [ ['cos(sin⁻¹ x)', '\\text{let } \\theta = \\sin^{-1} x'], ['Pythagoras', '\\text{adj} = \\sqrt{\\text{hyp}^2 - \\text{opp}^2}'] ],
-        givens: [ ['\\sin\\theta', 'x / 1', '', 'opp = x, hyp = 1'], ['\\cos\\theta', '?', '', 'adj / hyp'] ],
+        keywords: [ ['sin(cos⁻¹(x/2))', '\\text{let } \\theta = \\cos^{-1}(x/2)'], ['Pythagoras', '\\text{adj} = \\sqrt{\\text{hyp}^2 - \\text{opp}^2}'] ],
+        givens: [ ['\\cos\\theta', 'x / 2', '', 'adj = x, hyp = 2'], ['\\sin\\theta', '?', '', 'opp / hyp'] ],
         diagram: '',
-        choose: { prompt: 'For θ = sin⁻¹(x/2), what is the adjacent side?', correct: 'A',
+        choose: { prompt: 'For θ = cos⁻¹(x/2), what is the opposite side?', correct: 'A',
                   options: [ ['A', '\\sqrt{4 - x^2}', ''], ['B', '\\sqrt{4 + x^2}', ''] ],
-                  why: 'hyp = 2 and opp = x, so adj = √(2² − x²) = √(4 − x²).' },
+                  why: 'hyp = 2 and adj = x, so opp = √(2² − x²) = √(4 − x²).' },
         steps: [
           ['Name the angle θ', '\\theta = \\cos^{-1}(x/2) \\implies \\cos\\theta = x/2'],
           ['Find the missing side', '\\text{opp} = \\sqrt{2^2 - x^2} = \\sqrt{4 - x^2}'],

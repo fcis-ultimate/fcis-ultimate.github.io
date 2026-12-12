@@ -52,7 +52,7 @@
       <li><b>Unit circle ($r = 1$, slides 5–7):</b> every angle $\theta$ lands at point $(x, y) = (\cos\theta, \sin\theta)$ with $\tan\theta = \frac{y}{x}$, $\cot\theta = \frac{x}{y}$, $\sec\theta = \frac{1}{x}$, $\csc\theta = \frac{1}{y}$.</li>
     </ul>
 
-    <div class="lab" data-lab="unitCircle" data-num="1" data-title="Unit Circle &amp; Sine Wave Explorer" data-what="Drag θ to watch (cos θ, sin θ) move around the unit circle and trace y = sin θ." data-predict="At θ = 120° (2π/3), what are the signs of cos θ and sin θ?" data-reveal="120° is in Quadrant II: cos(2π/3) = −0.5 (negative) and sin(2π/3) = +√3/2 ≈ +0.866 (positive)."></div>
+    <div class="lab" data-lab="unitCircle" data-num="1" data-title="Unit Circle &amp; Sine Wave Explorer" data-what="Drag θ and watch the point on the circle draw the sine wave." data-predict="At θ = 120° (2π/3), what are the signs of cos θ and sin θ?" data-reveal="120° is in Quadrant II: cos(2π/3) = −0.5 (negative) and sin(2π/3) = +√3/2 ≈ +0.866 (positive)."></div>
 
     <details class="ex"><summary><span class="ex-n">Slide 8</span>Example 1: evaluate $\sin\!\left(\frac{8\pi}{3}\right)$</summary><div class="ex-body">
       $$\frac{8\pi}{3} = 2\pi + \frac{2\pi}{3} \implies \sin\!\left(\frac{8\pi}{3}\right) = \sin\!\left(\frac{2\pi}{3}\right) = \frac{\sqrt{3}}{2}$$
@@ -117,7 +117,7 @@
           <li><b>Watch the range! (slide 19):</b> $\cos^{-1}(\cos 3\pi) \ne 3\pi$ because $3\pi \notin [0, \pi]$! Instead, $\cos 3\pi = -1 \implies \cos^{-1}(-1) = \pi$.</li>
         </ul>
       </div>
-      <figure><div data-anim="inverseTrigSlice" data-title="Why sin⁻¹ x is restricted to [−π/2, π/2]" data-what="First watch a horizontal line hit sin x three times (not one-to-one). Then watch the domain slice down to [−π/2, π/2] (red) so sin⁻¹ exists, and see why sin⁻¹(sin(3π/4)) lands on π/4."></div><figcaption>grey = trimmed wave · red = principal branch [−π/2, π/2]</figcaption></figure>
+      <figure><div data-anim="inverseTrigSlice" data-title="Why sin⁻¹ x is restricted to [−π/2, π/2]" data-what="Watch sin x get cut to one piece, so that it can have an inverse."></div><figcaption>grey = trimmed wave · red = principal branch [−π/2, π/2]</figcaption></figure>
     </div>
 
     <details class="ex"><summary><span class="ex-n">Slide 19 &amp; 25</span>Examples 3 &amp; 6: evaluating inverse trig expressions</summary><div class="ex-body">
@@ -143,7 +143,7 @@
           <li>To simplify $\text{trig}(\text{trig}^{-1}(u))$: <b>(1)</b> set $\theta = \text{trig}^{-1}(u)$, <b>(2)</b> draw a right triangle with angle $\theta$ and label the two sides from $\text{trig}\,\theta = u$, <b>(3)</b> find the third side with Pythagoras, and <b>(4)</b> read off the outer trig ratio.</li>
         </ul>
       </div>
-      <figure><div data-anim="rightTriangleTrig" data-title="Simplify sin(tan⁻¹ x) with a right triangle" data-what="Set θ = tan⁻¹ x so tan θ = x/1. Watch opposite = x and adjacent = 1 appear, Pythagoras compute hypotenuse = √(1 + x²), and sin θ = x / √(1 + x²) drop out."></div><figcaption>white = adj · red = opp &amp; final ratio sin θ = opp / hyp</figcaption></figure>
+      <figure><div data-anim="rightTriangleTrig" data-title="Simplify sin(tan⁻¹ x) with a right triangle" data-what="Watch a right triangle turn sin(tan⁻¹ x) into simple algebra."></div><figcaption>white = adj · red = opp &amp; final ratio sin θ = opp / hyp</figcaption></figure>
     </div>
 
     <details class="ex"><summary><span class="ex-n">Slide 20–22</span>Example 4: $\theta = \sin^{-1}(2/5)$ and $\cot(\cos^{-1}(x/4))$</summary><div class="ex-body">
@@ -169,56 +169,96 @@
     <h2><span class="tn">05</span>Section 3 · step by step</h2>
     <span class="src">Section 3 · 6 problem sets (pages 3–12)</span>
 
+    <div class="tip"><b>Outside</b> $f$ changes the graph up and down. <b>Inside</b> $f$ changes it left and right, and the shift goes the opposite way: $x+3$ moves left.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S3.1</span><div>
       <p><b>[1] Transform $f(x) = x^2$ (p. 3):</b> describe (a) $f(x-3)$, (b) $f(2x-4)$, and (c) $-3f(x-2)+3$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(a)</b> $(x-3)^2$: <span class="ans">shift right 3</span></li>
-        <li><b>(b)</b> $(2(x-2))^2$: <span class="ans">horiz compress ×½, shift right 2</span></li>
-        <li><b>(c)</b> $-3(x-2)^2 + 3$: <span class="ans">vert stretch ×3 &amp; reflect x-axis, right 2, up 3</span></li>
+        <li><b>(a)</b> $g(x)=(x-3)^2$. The $-3$ is inside, so it moves sideways: <span class="ans">shift right 3</span></li>
+        <li><b>(b)</b> $g(x)=(2x-4)^2$. Take out the 2 first, so the shift is easy to read: $(2(x-2))^2$.</li>
+        <li>The 2 inside makes the graph narrower, and $x-2$ moves it right: <span class="ans">horizontal compression by ½, shift right 2</span></li>
+        <li><b>(c)</b> $g(x)=-3(x-2)^2+3$. Read it from the inside out.</li>
+        <li>$x-2$ inside: shift right 2.</li>
+        <li>$\times 3$ outside: stretched up and down (narrower).</li>
+        <li>The minus sign: flipped over the $x$-axis.</li>
+        <li>$+3$ outside: up 3. So <span class="ans">stretch ×3, reflect in the x-axis, right 2, up 3</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S3.2</span><div>
-      <p><b>[2] Trig domain, range &amp; period (p. 5):</b> (1) $\cos\theta$, (2) $\tan\theta$, and (3) where is $f(x) = \sec(x/2)$ undefined?</p>
+      <p><b>[2] Trig domain, range &amp; period (p. 5):</b> (1) $\cos\theta$, (2) $\tan\theta$, and (3) where is $f(x) = \sec(x/2)$ undefined: (a) $x=\pm\pi$, (b) $x=0,\pm\frac{\pi}{2}$, (c) $x=0,\pm2\pi$?</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1) $\cos\theta$:</b> $D = \mathbb{R}$, $R = [-1, 1]$, period $= 2\pi$ · <b>(2) $\tan\theta$:</b> $D = \mathbb{R} - \{n\pi + \frac{\pi}{2}\}$, $R = \mathbb{R}$, period $= \pi$.</li>
-        <li><b>(3) $\sec(x/2) = 1/\cos(x/2)$:</b> undefined when $\cos(x/2) = 0 \implies \frac{x}{2} = \pm\frac{\pi}{2}, \pm\frac{3\pi}{2}, \dots \implies$ <span class="ans">x = ±π, ±3π, … (choice a)</span></li>
+        <li><b>(1)</b> $\cos\theta$ works for every angle: <span class="ans">D = ℝ</span></li>
+        <li>It only moves between $-1$ and $1$, and repeats every full turn: <span class="ans">range [−1, 1], period 2π</span></li>
+        <li><b>(2)</b> $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$, so we cannot have $\cos\theta=0$.</li>
+        <li>$\cos\theta=0$ at $\frac{\pi}{2}, -\frac{\pi}{2}, \frac{3\pi}{2},\dots$: <span class="ans">D = ℝ − {nπ + π/2}</span></li>
+        <li>$\tan$ takes every value and repeats every half turn: <span class="ans">range ℝ, period π</span></li>
+        <li><b>(3)</b> $\sec\frac x2=\dfrac{1}{\cos(x/2)}$, so it is undefined when $\cos\frac x2=0$.</li>
+        <li>That happens when $\frac x2=\pm\frac{\pi}{2}, \pm\frac{3\pi}{2},\dots$</li>
+        <li>Multiply by 2: $x=\pm\pi, \pm3\pi,\dots$, so <span class="ans">choice (a)</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S3.3</span><div>
       <p><b>[3] One-to-one &amp; inverse functions (p. 6–8):</b> find 3 one-to-one intervals on the p. 6 graph; find &amp; verify $f^{-1}(x)$ for (1) $f(x) = 6 - 4x$ and (2) $f(x) = \sqrt{x+2}$ ($x \ge -2$).</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>One-to-one intervals (p. 6):</b> <span class="ans">(−∞, −1], [−1, 1], [1, ∞)</span></li>
-        <li><b>(1)</b> $y = 6 - 4x \implies x = \frac{6-y}{4} \implies$ <span class="ans">f⁻¹(x) = (6 − x)/4</span> (verified: $f(f^{-1}(x)) = f^{-1}(f(x)) = x$).</li>
-        <li><b>(2)</b> $y = \sqrt{x+2}$ ($R = [0,\infty)$) $\implies x = y^2 - 2 \implies$ <span class="ans">f⁻¹(x) = x² − 2 (x ≥ 0)</span></li>
+        <li><b>The graph:</b> one-to-one means the graph only goes up or only goes down on the interval.</li>
+        <li>It turns at $x=-1$ and at $x=1$, so cut it there: <span class="ans">(−∞, −1], [−1, 1], [1, ∞)</span></li>
+        <li><b>(1)</b> Write $y=6-4x$ and get $x$ alone: $4x=6-y$, so $x=\dfrac{6-y}{4}$.</li>
+        <li>Swap $x$ and $y$: <span class="ans">f⁻¹(x) = (6 − x)/4</span></li>
+        <li>Check: $f(f^{-1}(x))=6-4\cdot\dfrac{6-x}{4}=6-6+x=x$ ✓</li>
+        <li>Check: $f^{-1}(f(x))=\dfrac{6-(6-4x)}{4}=\dfrac{4x}{4}=x$ ✓</li>
+        <li><b>(2)</b> Write $y=\sqrt{x+2}$. Here $y\ge0$.</li>
+        <li>Square both sides: $y^2=x+2$, so $x=y^2-2$.</li>
+        <li>Swap: <span class="ans">f⁻¹(x) = x² − 2, x ≥ 0</span>. The domain of $f^{-1}$ is the range of $f$.</li>
+        <li>Check: $f(f^{-1}(x))=\sqrt{x^2-2+2}=\sqrt{x^2}=x$ ✓ (because $x\ge0$)</li>
+        <li>Check: $f^{-1}(f(x))=(\sqrt{x+2})^2-2=x$ ✓</li>
       </ol></details>
     </div></div></div>
+
+    <div class="tip ai">After an inverse trig question, check that your angle is inside the allowed range of that inverse function.</div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S3.4</span><div>
       <p><b>[4] Evaluate without a calculator (p. 9):</b> (1) $x = \cos(\cos^{-1}(-1))$ and (2) $x = \sin^{-1}(\sqrt{3}/2)$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $\cos(\cos^{-1}(-1)) =$ <span class="ans">−1</span> (since $-1 \in [-1, 1]$).</li>
-        <li><b>(2)</b> $\sin x = \frac{\sqrt{3}}{2}$ with $x \in [-\frac{\pi}{2}, \frac{\pi}{2}] \implies$ <span class="ans">x = π/3</span></li>
+        <li><b>(1)</b> A function and its inverse cancel: $\cos(\cos^{-1}a)=a$ when $-1\le a\le1$.</li>
+        <li>$-1$ is allowed, so the answer is <span class="ans">−1</span></li>
+        <li><b>(2)</b> $x=\sin^{-1}\frac{\sqrt3}{2}$ means $\sin x=\frac{\sqrt3}{2}$, with $x$ in $[-\frac{\pi}{2},\frac{\pi}{2}]$.</li>
+        <li>From the table, $\sin\frac{\pi}{3}=\frac{\sqrt3}{2}$: <span class="ans">x = π/3</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S3.5</span><div>
       <p><b>[5] Evaluate inverse trig functions (p. 10):</b> (1) $\tan^{-1}(\sqrt{3})$, (2) $\sec^{-1}(2)$, (3) $\csc^{-1}(\sec 2)$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $\tan x = \sqrt{3} \implies$ <span class="ans">π/3</span> · <b>(2)</b> $\sec x = 2 \implies \cos x = \frac{1}{2} \implies$ <span class="ans">π/3</span></li>
-        <li><b>(3)</b> $\csc x = \sec 2 \implies \sin x = \cos 2 = \sin(\frac{\pi}{2} - 2) \implies$ <span class="ans">π/2 − 2</span></li>
+        <li><b>(1)</b> Call it $x$, so $\tan x=\sqrt3$.</li>
+        <li>$\tan\frac{\pi}{3}=\sqrt3$: <span class="ans">π/3</span></li>
+        <li><b>(2)</b> $\sec x=2$. Since $\sec x=\dfrac{1}{\cos x}$, we get $\cos x=\frac12$.</li>
+        <li>$\cos\frac{\pi}{3}=\frac12$: <span class="ans">π/3</span></li>
+        <li><b>(3)</b> $\csc x=\sec 2$, so $\dfrac{1}{\sin x}=\dfrac{1}{\cos 2}$.</li>
+        <li>So $\sin x=\cos 2$.</li>
+        <li>Use $\cos\theta=\sin(\frac{\pi}{2}-\theta)$: $\sin x=\sin(\frac{\pi}{2}-2)$.</li>
+        <li>$\frac{\pi}{2}-2\approx-0.43$ is inside the range, so <span class="ans">π/2 − 2</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S3.6</span><div>
-      <p><b>[6] Right-triangle simplifications (p. 11–12):</b> (1) $\cos(\sin^{-1} x)$, (2) $\sin(\cos^{-1}(x/2))$, (3) $\sin(2\cos^{-1} x)$, (4) $\sin(\sec^{-1}(\frac{\sqrt{x^2+16}}{4}))$, (5) $\cos(\tan^{-1} x)$.</p>
+      <p><b>[6] Right-triangle simplifications (p. 11–12):</b> (1) $\cos(\sin^{-1} x)$, (2) $\sin(\cos^{-1}(x/2))$, (3) $\sin(2\cos^{-1} x)$, (4) $\sin\!\left(\sec^{-1}\frac{\sqrt{x^2+16}}{4}\right)$, (5) $\cos(\tan^{-1} x)$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $\text{opp}=x,\; \text{hyp}=1 \implies \text{adj}=\sqrt{1-x^2} \implies$ <span class="ans">√(1 − x²)</span></li>
-        <li><b>(2)</b> $\text{adj}=x,\; \text{hyp}=2 \implies \text{opp}=\sqrt{4-x^2} \implies$ <span class="ans">√(4 − x²) / 2</span></li>
-        <li><b>(3)</b> $\sin(2\theta) = 2\sin\theta\cos\theta = 2(\sqrt{1-x^2})(x) =$ <span class="ans">2x √(1 − x²)</span></li>
-        <li><b>(4)</b> $\cos\theta = \frac{4}{\sqrt{x^2+16}} \implies \text{opp}=x \implies$ <span class="ans">x / √(x² + 16)</span> · <b>(5)</b> <span class="ans">1 / √(x² + 1)</span></li>
+        <li><b>The idea:</b> call the inside angle $\theta$, draw a right triangle, find the third side with Pythagoras.</li>
+        <li><b>(1)</b> $\sin\theta=\dfrac{x}{1}$: opposite $=x$, hypotenuse $=1$.</li>
+        <li>Adjacent $=\sqrt{1-x^2}$, so $\cos\theta=$ <span class="ans">√(1 − x²)</span></li>
+        <li><b>(2)</b> $\cos\theta=\dfrac{x}{2}$: adjacent $=x$, hypotenuse $=2$.</li>
+        <li>Opposite $=\sqrt{4-x^2}$, so $\sin\theta=$ <span class="ans">√(4 − x²) / 2</span></li>
+        <li><b>(3)</b> $\cos\theta=x$, so opposite $=\sqrt{1-x^2}$ (hypotenuse 1).</li>
+        <li>$\sin 2\theta=2\sin\theta\cos\theta=$ <span class="ans">2x√(1 − x²)</span></li>
+        <li><b>(4)</b> $\sec\theta=\dfrac{\sqrt{x^2+16}}{4}$, so $\cos\theta=\dfrac{4}{\sqrt{x^2+16}}$.</li>
+        <li>Adjacent $=4$, hypotenuse $=\sqrt{x^2+16}$, so opposite $=x$.</li>
+        <li>$\sin\theta=$ <span class="ans">x / √(x² + 16)</span></li>
+        <li><b>(5)</b> $\tan\theta=\dfrac{x}{1}$: opposite $=x$, adjacent $=1$, hypotenuse $=\sqrt{x^2+1}$.</li>
+        <li>$\cos\theta=$ <span class="ans">1 / √(x² + 1)</span></li>
       </ol>
+      <div class="note fix" data-kind="Possible error in source" data-where="Section 3 · p. 12 item (4)">The sheet's answer $\frac{x}{\sqrt{x^2+16}}$ is right only for $x\ge0$. $\sec^{-1}$ of a positive number is between $0$ and $\frac{\pi}{2}$, so its sine is never negative: for any $x$ the answer is $\frac{|x|}{\sqrt{x^2+16}}$.</div>
       <div class="note rev" data-kind="Possible error in source" data-where="Section 3 · p. 11 item (2)">The handwritten sheet writes $\sin(\cos^{-1}(\pi/2))$ on the final line (typo for $x/2$), while its answer $\frac{\sqrt{4-x^2}}{2}$ is right.</div>
       </details>
     </div></div></div>

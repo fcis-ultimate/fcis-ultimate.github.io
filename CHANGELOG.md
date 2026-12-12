@@ -5,6 +5,7 @@ Every change is explained here (newest first), so everyone knows what happened.
 ## 2026-12-12 · Calculus 1: step-by-step Section solutions (like Lecture 4)
 Section solutions rewritten in small steps with the reason, 1–2 tips, shorter text above the visuals. Answers unchanged and re-checked against the section sheets.
 - **Lecture 2** (Section 2). Added a review note: the sheet writes b = 8 in the givens of [2](b).
+- **Lecture 3** (Section 3). Fix note: [6](4) x/√(x²+16) holds only for x ≥ 0 (in general |x|/√(x²+16)). Thinking card for right triangles now uses one angle throughout.
 
 **What to check:** the last topic of each lecture listed.
 
