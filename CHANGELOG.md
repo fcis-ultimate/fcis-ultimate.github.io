@@ -2,6 +2,12 @@
 
 Every change is explained here (newest first), so everyone knows what happened.
 
+## 2026-12-12 · Calculus 1: step-by-step Section solutions (like Lecture 4)
+Section solutions rewritten in small steps with the reason, 1–2 tips, shorter text above the visuals. Answers unchanged and re-checked against the section sheets.
+- **Lecture 2** (Section 2). Added a review note: the sheet writes b = 8 in the givens of [2](b).
+
+**What to check:** the last topic of each lecture listed.
+
 ## `main` · Physics Tutorials 6 and 7 labelled "Solved by AI" (2026-12-12)
 - No official answer sheet exists, so both tutorials on Physics Lecture 6 now say visibly that AI solved them, and each Solution button says "by AI". Remove the label once the official answers are checked.
 

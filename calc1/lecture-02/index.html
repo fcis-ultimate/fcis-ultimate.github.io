@@ -118,7 +118,7 @@
           <li><b>Crucial trap (slides 40–41):</b> always find $D_{f \circ g}$ <b>before</b> cancelling roots! For $f(x)=x^2-16$ and $g(x)=\sqrt{x}$, $(f \circ g)(x) = (\sqrt{x})^2 - 16 = x - 16$, yet $D_{f \circ g} = [0, \infty)$ (not $\mathbb{R}$) because $D_g = [0, \infty)$.</li>
         </ul>
       </div>
-      <figure><div data-anim="compositePipe" data-title="Two-stage pipeline: why x must pass the inner gate first" data-what="Inputs x = 9 and x = 0 pass through inner g(x) = √x and outer f(u) = u² − 16. Input x = −4 is blocked at √x, so the domain stays [0, ∞) even after simplifying to x − 16."></div><figcaption>white = inner pass · red = outer output or blocked input</figcaption></figure>
+      <figure><div data-anim="compositePipe" data-title="Two-stage pipeline: why x must pass the inner gate first" data-what="Watch each x go through g first, then f: a blocked x never reaches the end."></div><figcaption>white = inner pass · red = outer output or blocked input</figcaption></figure>
     </div>
 
     <details class="ex"><summary><span class="ex-n">Slide 35–37</span>Example 4: $f(x) = 3x^2 - x$, $g(x) = 1/x$</summary><div class="ex-body">
@@ -153,10 +153,10 @@
             <b>4.</b> vertical shift by $d$ (up if $d &gt; 0$, down if $d &lt; 0$).</li>
         </ul>
       </div>
-      <figure><div data-anim="transformSteps" data-title="Build y = −(x − 2)² + 3 one move at a time" data-what="Starting from y = x² (dashed grey), watch the red parabola shift right 2 units, reflect across the x-axis, and shift up 3 units so its vertex lands at (2, 3)."></div><figcaption>dashed grey = base y = x² · red = transformed curve &amp; vertex</figcaption></figure>
+      <figure><div data-anim="transformSteps" data-title="Build y = −(x − 2)² + 3 one move at a time" data-what="Watch the parabola move one step at a time: right, flip, up."></div><figcaption>dashed grey = base y = x² · red = transformed curve &amp; vertex</figcaption></figure>
     </div>
 
-    <div class="lab" data-lab="transformGraph" data-num="1" data-title="Graph Transformations Explorer" data-what="Pick a base curve f(x) and slide a, b, c, d to see y = c f(a(x − b)) + d transform live." data-predict="Starting from y = x², where does the vertex land for y = −(x − 2)² + 3?" data-reveal="Right 2 (b = 2), flip down (c = −1), up 3 (d = 3) → vertex at (2, 3), opening downward."></div>
+    <div class="lab" data-lab="transformGraph" data-num="1" data-title="Graph Transformations Explorer" data-what="Slide a, b, c, d and see how each one moves the graph." data-predict="Starting from y = x², where does the vertex land for y = −(x − 2)² + 3?" data-reveal="Right 2 (b = 2), flip down (c = −1), up 3 (d = 3) → vertex at (2, 3), opening downward."></div>
 
     <div class="qc" data-title="Topic 4">
       <div class="qc-q"><p>How is the graph of $y = (x - 2)^2 - 4$ obtained from $y = x^2$ (slide 50)?</p><ol>
@@ -171,56 +171,108 @@
     <h2><span class="tn">05</span>Section 2 · step by step</h2>
     <span class="src">Section 2 · 6 problem sets (pages 2–9)</span>
 
+    <div class="tip">Simplify <b>after</b> finding the domain. A root or a fraction can vanish from the formula, but its condition stays.</div>
+
     <div class="tq"><div class="tq-h"><span class="tq-n">S2.1</span><div>
-      <p><b>[1] Identify the function type (13 items, p. 2):</b> classify polynomials, power, root, rational, algebraic, logarithmic, exponential, trigonometric, and piecewise functions.</p>
+      <p><b>[1] Identify the function type (13 items, p. 2):</b> (1) $-3x^2+4x+11$ · (2) $5x^3+2x-\sqrt{x}$ · (3) $x$ · (4) $x^3+2x^2+1$ · (5) $x^6$ · (6) $x^{1/3}$ · (7) $\frac{x+1}{x^3}$ · (8) $x^{2/3}+2$ · (9) $5+2\sqrt{x}$ · (10) $\log_3(x+2)$ · (11) $2^{x+2}$ · (12) $\cos(5x)$ · (13) a three-case $F(x)$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>Polynomial:</b> (1) $-3x^2+4x+11$, (3) $x$, (4) $x^3+2x^2+1$ · <b>Power:</b> (5) $x^6$ · <b>Root:</b> (6) $x^{1/3}$.</li>
-        <li><b>Rational:</b> (7) $\frac{x+1}{x^3}$ · <b>Algebraic:</b> (2) $5x^3+2x-\sqrt{x}$, (8) $x^{2/3}+2$, (9) $5+2\sqrt{x}$.</li>
-        <li><b>Logarithmic:</b> (10) $\log_3(x+2)$ · <b>Exponential:</b> (11) $2^{x+2}$ · <b>Trig:</b> (12) $\cos(5x)$ · <b>Piecewise:</b> (13) 3-case $F(x)$.</li>
+        <li><b>The idea:</b> look at where $x$ sits: its power, a root, the bottom of a fraction, the exponent, or inside a log or cos.</li>
+        <li><b>Polynomial</b> (all powers are whole numbers ≥ 0): <span class="ans">(1), (3), (4)</span></li>
+        <li><b>Power function</b> (just $x^n$): <span class="ans">(5)</span></li>
+        <li><b>Root function</b> (just $x^{1/n}$): <span class="ans">(6)</span>, since $x^{1/3}=\sqrt[3]{x}$.</li>
+        <li><b>Rational</b> (polynomial ÷ polynomial): <span class="ans">(7)</span></li>
+        <li><b>Algebraic</b> (roots or fraction powers mixed with other operations): <span class="ans">(2), (8), (9)</span></li>
+        <li><b>Logarithmic</b> ($x$ inside a log): <span class="ans">(10)</span></li>
+        <li><b>Exponential</b> ($x$ in the exponent): <span class="ans">(11)</span></li>
+        <li><b>Trigonometric</b> ($x$ inside cos): <span class="ans">(12)</span></li>
+        <li><b>Piecewise</b> (different rules on different parts): <span class="ans">(13)</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S2.2</span><div>
       <p><b>[2] Linear functions (p. 3):</b> (a) through $(1, 3)$ and $(2, 5)$; (b) through $(3, 2)$ and parallel to $y = 3x + 8$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(a)</b> $m = \dfrac{5 - 3}{2 - 1} = 2$; $3 = 2(1) + b \implies b = 1 \implies$ <span class="ans">F(x) = 2x + 1</span></li>
-        <li><b>(b)</b> Parallel $\implies m = 3$; $y - 2 = 3(x - 3) \implies y = 3x - 9 + 2 \implies$ <span class="ans">F(x) = 3x − 7</span></li>
-      </ol></details>
+        <li><b>The idea:</b> a line is $y=mx+b$, so find the slope $m$ first, then $b$.</li>
+        <li><b>(a)</b> Slope = change in $y$ ÷ change in $x$: $m=\dfrac{5-3}{2-1}=2$.</li>
+        <li>Put the point $(1,3)$ into $y=2x+b$: $3=2(1)+b$.</li>
+        <li>So $b=1$, and <span class="ans">F(x) = 2x + 1</span></li>
+        <li>Check with the other point: $2(2)+1=5$ ✓.</li>
+        <li><b>(b)</b> Parallel lines have the same slope, so $m=3$.</li>
+        <li>Put $(3,2)$ into $y=3x+b$: $2=3(3)+b$.</li>
+        <li>So $b=2-9=-7$, and <span class="ans">F(x) = 3x − 7</span></li>
+      </ol>
+      <div class="note rev" data-kind="Possible error in source" data-where="Section 2 · p. 3">The sheet writes “b = 8” in the givens of (b). 8 is the y-intercept of the given line, not of the new line. The final answer $3x-7$ is correct.</div>
+      </details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S2.3</span><div>
       <p><b>[3] Evaluate without a calculator (p. 5):</b> (1) $\log_{10} 1000$, (2) $\log_2 16$, (3) $\log_{10} 0.01$, (4) $\ln e^3$, (5) $\ln\sqrt{e}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>(1) $10^3 = 1000 \implies$ <span class="ans">3</span> · (2) $2^4 = 16 \implies$ <span class="ans">4</span> · (3) $10^{-2} = 0.01 \implies$ <span class="ans">−2</span></li>
-        <li>(4) $3\ln e =$ <span class="ans">3</span> · (5) $\frac{1}{2}\ln e =$ <span class="ans">1/2</span></li>
+        <li><b>The idea:</b> $\log_b a$ asks “$b$ to what power gives $a$?”</li>
+        <li><b>(1)</b> $10^3=1000$, so the answer is <span class="ans">3</span></li>
+        <li><b>(2)</b> $2^4=16$, so the answer is <span class="ans">4</span></li>
+        <li><b>(3)</b> $0.01=\dfrac{1}{100}=10^{-2}$, so the answer is <span class="ans">−2</span></li>
+        <li><b>(4)</b> $\ln$ means base $e$, and $\ln e^3$ asks “$e$ to what power gives $e^3$?”: <span class="ans">3</span></li>
+        <li><b>(5)</b> A square root is the power $\tfrac12$: $\sqrt e=e^{1/2}$, so the answer is <span class="ans">1/2</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S2.4</span><div>
       <p><b>[4] Log rules (p. 5):</b> given $\log_b x = 0.36,\; \log_b y = 0.56,\; \log_b z = 0.83$, evaluate (1) $\log_b(x/y)$, (2) $\log_b x^2$, (3) $\log_b(xz)$, (4) $\log_b(\sqrt{xy}/z)$, (5) $\log_b(\sqrt{x}/\sqrt{z})$, (6) $\log_b(b^2 x^{5/2}/\sqrt{y})$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>(1) $0.36 - 0.56 =$ <span class="ans">−0.2</span> · (2) $2(0.36) =$ <span class="ans">0.72</span> · (3) $0.36 + 0.83 =$ <span class="ans">1.19</span></li>
-        <li>(4) $\frac{1}{2}(0.36 + 0.56) - 0.83 =$ <span class="ans">−0.37</span> · (5) $\frac{1}{2}(0.36) - \frac{1}{2}(0.83) =$ <span class="ans">−0.235</span></li>
-        <li>(6) $2(1) + \frac{5}{2}(0.36) - \frac{1}{2}(0.56) = 2 + 0.9 - 0.28 =$ <span class="ans">2.62</span></li>
+        <li><b>The idea:</b> times becomes +, divide becomes −, a power comes to the front.</li>
+        <li><b>(1)</b> Divide becomes minus: $0.36-0.56=$ <span class="ans">−0.2</span></li>
+        <li><b>(2)</b> The power 2 comes to the front: $2(0.36)=$ <span class="ans">0.72</span></li>
+        <li><b>(3)</b> Times becomes plus: $0.36+0.83=$ <span class="ans">1.19</span></li>
+        <li><b>(4)</b> $\sqrt{xy}=(xy)^{1/2}$, so it is $\tfrac12(\log_b x+\log_b y)-\log_b z$.</li>
+        <li>$\tfrac12(0.36+0.56)-0.83=0.46-0.83=$ <span class="ans">−0.37</span></li>
+        <li><b>(5)</b> Each root gives a $\tfrac12$: $\tfrac12(0.36)-\tfrac12(0.83)$.</li>
+        <li>$0.18-0.415=$ <span class="ans">−0.235</span></li>
+        <li><b>(6)</b> Split it: $2\log_b b+\tfrac52\log_b x-\tfrac12\log_b y$, and $\log_b b=1$.</li>
+        <li>$2+0.9-0.28=$ <span class="ans">2.62</span></li>
       </ol></details>
     </div></div></div>
+
+    <div class="tip ai">To check a log equation, put your x back in and see that both sides match.</div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S2.5</span><div>
       <p><b>[5] Solve log &amp; exponential equations (p. 6):</b> (1) $\log_{10} x = 3$, (2) $\log_5 x = -1$, (3) $\log_8 x = \frac{1}{3}$, (4) $\log_b 125 = 3$, (5) $\ln x = -1$, (6) $\ln y = 3$, (7) $7^x = 21$, (8) $2^x = 55$, (9) $3^{3x-4} = 15$, (10) $5^{3x} = 29$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li>(1) $x =$ <span class="ans">1000</span> · (2) $x =$ <span class="ans">1/5</span> · (3) $x = 8^{1/3} =$ <span class="ans">2</span> · (4) $b^3 = 125 \implies b =$ <span class="ans">5</span> · (5) $x =$ <span class="ans">1/e</span> · (6) $y =$ <span class="ans">e³</span></li>
-        <li>(7) $x =$ <span class="ans">log 21 / log 7</span> · (8) $x =$ <span class="ans">log 55 / log 2</span> · (10) $x =$ <span class="ans">log 29 / (3 log 5)</span></li>
-        <li>(9) $(3x-4)\log 3 = \log 15 = \log 3 + \log 5 \implies x = \dfrac{\log 5 + 5\log 3}{3\log 3} =$ <span class="ans">log 5 / (3 log 3) + 5/3</span></li>
+        <li><b>The idea:</b> for (1)–(6) rewrite the log as a power. For (7)–(10) take the log of both sides.</li>
+        <li><b>(1)</b> $x=10^3=$ <span class="ans">1000</span></li>
+        <li><b>(2)</b> $x=5^{-1}=$ <span class="ans">1/5</span></li>
+        <li><b>(3)</b> $x=8^{1/3}=\sqrt[3]{8}=$ <span class="ans">2</span></li>
+        <li><b>(4)</b> $b^3=125=5^3$, so $b=$ <span class="ans">5</span></li>
+        <li><b>(5)</b> $\ln$ is base $e$: $x=e^{-1}=$ <span class="ans">1/e</span></li>
+        <li><b>(6)</b> $y=$ <span class="ans">e³</span></li>
+        <li><b>(7)</b> Take logs: the exponent comes to the front, $x\log 7=\log 21$.</li>
+        <li>Divide by $\log 7$: $x=$ <span class="ans">log 21 / log 7</span></li>
+        <li><b>(8)</b> Same steps: $x\log 2=\log 55$, so $x=$ <span class="ans">log 55 / log 2</span></li>
+        <li><b>(9)</b> Take logs: $(3x-4)\log 3=\log 15$.</li>
+        <li>Open the bracket and move: $3x\log 3=\log 15+4\log 3$.</li>
+        <li>Split $\log 15=\log 3+\log 5$: $3x\log 3=\log 5+5\log 3$.</li>
+        <li>Divide by $3\log 3$: $x=$ <span class="ans">log 5 / (3 log 3) + 5/3</span></li>
+        <li><b>(10)</b> $3x\log 5=\log 29$, so $x=$ <span class="ans">log 29 / (3 log 5)</span></li>
       </ol></details>
     </div></div></div>
 
     <div class="tq"><div class="tq-h"><span class="tq-n">S2.6</span><div>
-      <p><b>[6] Composite functions &amp; domains (p. 7–9):</b> find $f \circ g$, $g \circ f$, and domains for (1) $\sqrt{x},\; \frac{1}{x+1}$; (2) $x^3-x,\; x^{-2}$; (3) $\sqrt{x},\; 4-x^2$; and (4) decompose $h(x) = (x^3-5)^{10}$.</p>
+      <p><b>[6] Composite functions &amp; domains (p. 7–9):</b> find $f \circ g$, $g \circ f$, and their domains for (1) $f=\sqrt{x},\; g=\frac{1}{x+1}$; (2) $f=x^3-x,\; g=x^{-2}$; (3) $f=\sqrt{x},\; g=4-x^2$; and (4) decompose $h(x) = (x^3-5)^{10}$.</p>
       <details class="sol"><summary>Solution</summary><ol class="steps">
-        <li><b>(1)</b> $(f\circ g)(x) = \sqrt{\frac{1}{x+1}}$, $D =$ <span class="ans">(−1, ∞)</span> · $(g\circ f)(x) = \frac{1}{\sqrt{x}+1}$, $D =$ <span class="ans">[0, ∞)</span></li>
-        <li><b>(2)</b> $(f\circ g)(x) = x^{-6} - x^{-2}$, $D =$ <span class="ans">ℝ − {0}</span> · $(g\circ f)(x) = \frac{1}{(x^3-x)^2}$, $D =$ <span class="ans">ℝ − {−1, 0, 1}</span></li>
-        <li><b>(3)</b> $(f\circ g)(x) = \sqrt{4-x^2}$, $D =$ <span class="ans">[−2, 2]</span> · $(g\circ f)(x) = 4 - x$, $D =$ <span class="ans">[0, ∞)</span></li>
-        <li><b>(4)</b> Outer $f(x) = x^{10}$, inner $g(x) = x^3 - 5$, $D_{f\circ g} =$ <span class="ans">ℝ</span></li>
+        <li><b>The idea:</b> $f\circ g$ means put $g$ inside $f$. The domain must be allowed by the inside function <b>and</b> by the result.</li>
+        <li><b>(1) f∘g:</b> put $g$ inside the root: $\sqrt{\dfrac{1}{x+1}}$.</li>
+        <li>Under the root must be ≥ 0 and the bottom not 0, so $x+1&gt;0$: <span class="ans">D = (−1, ∞)</span></li>
+        <li><b>(1) g∘f:</b> put $\sqrt x$ into $g$: $\dfrac{1}{\sqrt x+1}$.</li>
+        <li>The root needs $x\ge0$ (the bottom is never 0): <span class="ans">D = [0, ∞)</span></li>
+        <li><b>(2) f∘g:</b> put $\dfrac1{x^2}$ into $x^3-x$: $\dfrac{1}{x^6}-\dfrac{1}{x^2}$.</li>
+        <li>Only $x=0$ is not allowed: <span class="ans">D = ℝ − {0}</span></li>
+        <li><b>(2) g∘f:</b> $g(f(x))=\dfrac{1}{(x^3-x)^2}$, so the bottom must not be 0.</li>
+        <li>Factorise: $x^3-x=x(x-1)(x+1)$, which is 0 at $x=0,1,-1$: <span class="ans">D = ℝ − {−1, 0, 1}</span></li>
+        <li><b>(3) f∘g:</b> $\sqrt{4-x^2}$ needs $4-x^2\ge0$, that is $x^2\le4$: <span class="ans">D = [−2, 2]</span></li>
+        <li><b>(3) g∘f:</b> $4-(\sqrt x)^2=4-x$.</li>
+        <li>$x$ had to go into $\sqrt x$ first, so $x\ge0$ stays: <span class="ans">D = [0, ∞)</span></li>
+        <li><b>(4)</b> Ask what you do last: you raise to the power 10. So the outer is $f(x)=x^{10}$ and the inner is $g(x)=x^3-5$.</li>
+        <li>Both are polynomials, so <span class="ans">D = ℝ</span></li>
       </ol></details>
     </div></div></div>
 
