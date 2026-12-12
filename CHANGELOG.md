@@ -2,6 +2,13 @@
 
 Every change is explained here (newest first), so everyone knows what happened.
 
+## 2026-12-12 · P&S: all past finals (2020–2025) solved step by step, labelled "Solved by AI"
+- **New page** `ps/past-exams/`: 8 finals, newest first (Jan 2025, Jan 2025 credit, Jan 2024, Jan 2023, Jan 2022, Mar 2021, Jan 2020 exams 1 and 2), 105 questions. Each question was checked against the exam scan, and the numbers were re-checked by computer. No official answers were found; students' handwritten answers were not used.
+- **Linked** from the sidebar of every P&S lecture ("Finals solved step by step"). `ps/course.js` has a new `solved` list; `assets/course.js` handles a page that is not a lecture (`data-lecture="0"`) and shows the exam papers in the viewer; small styles added to `assets/lesson.css`.
+- **Correction notes (always visible):** Jan 2025 credit Q1.9 (no option is right: 0.998), Jan 2023 Q4C ("number" should be "proportion"), Jan 2022 Problem 4 ("properties" = proportions), Jan 2020 exam 2 Q2 (e^(−t/5) should be e^(−2/5)).
+
+**What to check:** the review notes (🔍), especially the unclear questions: Jan 2025 Q1.4, Mar 2021 Q8, Jan 2020 exam 1 Q1a(iii), Jan 2020 exam 2 Q1f (1680 or 280).
+
 ## 2026-12-12 · Past year exams (2020–2026) and the P&S midterm probability part
 - Each subject's "Past year exams" list now has finals from 2020 to 2025 and the midterms found, labelled by exam date: Physics 8, ICS 7, Calculus 7, P&S 16.
 - The new files are Drive links collected by the student site fcishub.wordpress.com, not the official course Drive. "Student answers" are students' own solutions, not checked. Physics finals 2022 and 2023 only have page 1 of 2.

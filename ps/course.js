@@ -51,6 +51,17 @@ window.COURSE = {
       topics: [ ["t-joint", "Joint PMF & joint PDF"], ["t-marg", "Marginal distributions g(x) & h(y)"],
                 ["t-cond", "Conditional distributions f(y | x) & f(x | y)"], ["t-indep", "Statistical independence"] ] }
   ],
+  /* past finals solved step by step (by AI): [section id on the solutions page, label, exam paper on Drive] */
+  solved: { page: "ps/past-exams/", items: [
+      ["e-2025",  "Final · Jan 2025",          "1rzTMTWkVZ4P5XNpGFWtN3cYTDDDfwzfd"],
+      ["e-2025c", "Final · Jan 2025 · credit", "1F7BAejNQ2XvKtMJmAjOqZbP2B2tYEKc2"],
+      ["e-2024",  "Final · Jan 2024",          "1lAFwZRcgDl02zKwrFclAvmqr5k9Z_Ct2"],
+      ["e-2023",  "Final · Jan 2023",          "1kh3KbahqTnCSNwqDyB8iSPSIMQ9B9ZUZ"],
+      ["e-2022",  "Final · Jan 2022",          "112d-wKHVHxooPzsceqiQcvoWORjXXTdD"],
+      ["e-2021",  "Final · Mar 2021 · credit", "1RKJwbt5RFXn7jddDQrwkIIEsnWBGW1cX"],
+      ["e-2020a", "Final · Jan 2020 (exam 1)", "1kFVZkDGGEZDLt6d83imzSMmbxIpThv2s"],
+      ["e-2020b", "Final · Jan 2020 (exam 2)", "1Dywer6aaztZHGHy7BjCgSTe7G1YmE5TG"]
+  ] },
   pastExams: [
     ["1nP_DHHicTPzT0XumBaXlTqEXN1py7mH-", "Midterm · Nov 2025"],
     ["1rzTMTWkVZ4P5XNpGFWtN3cYTDDDfwzfd", "Final · Jan 2025"],

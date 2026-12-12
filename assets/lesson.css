@@ -286,5 +286,10 @@ button.ghost.on{border-color:var(--red);color:var(--red)}
 .byai-note{margin:12px 0;padding:10px 14px;border:1px dashed var(--amber);border-left-style:solid;border-left-width:3px;font-size:14.5px;line-height:1.55}
 .byai-note b{color:var(--amber)}
 .ai-solved details.sol>summary::after{content:" · by AI";color:var(--amber)}
+/* past-exam pages: answer options, bordered data tables, a short note under an exam title */
+.tq p.opts{display:flex;flex-wrap:wrap;gap:4px 22px;color:var(--muted)}
+table.cmp.grid{width:auto;min-width:200px;margin:8px 0}
+table.cmp.grid th,table.cmp.grid td{border:1px solid var(--rule);padding:5px 10px;text-align:center}
+.exam-about{font-size:14px;color:var(--muted)}
 /* one answer or question solved by AI (not the whole sheet); a single .tq can also take .ai-solved */
 .byai{display:inline-block;margin:0 4px;padding:0 6px;border:1px dashed var(--amber);color:var(--amber);font:11px/1.7 var(--mono);white-space:nowrap;vertical-align:middle}

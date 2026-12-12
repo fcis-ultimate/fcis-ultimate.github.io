@@ -35,7 +35,12 @@
     if (!items) items = `<li class="none">Nothing in the Drive yet</li>`;
     html += `<div class="lec ${isCur ? 'current open' : ''} ${empty ? 'empty' : ''}"><button><span class="ln">L${L.n}</span><span class="lt">${L.title}</span><span class="chev">▸</span></button><ul>${items}</ul></div>`;
   });
+  /* finals solved by AI: a link from the lecture pages; topic links on the solutions page itself (data-lecture="0") */
+  const S = C.solved, onSolved = !!S && !C.lectures.some(l => l.n === cur);
+  if (onSolved) html += `<div class="sgroup"><h4>Solved finals · by AI</h4><div class="lec current open"><ul>` +
+    S.items.map(([sec, label]) => `<li><a href="#${sec}"><span class="ic">§</span>${label}</a></li>`).join('') + `</ul></div></div>`;
   html += `<div class="sgroup"><h4>Past year exams</h4><div class="lec open"><ul>` +
+    (S && !onSolved ? `<li><a href="${root}${S.page}"><span class="ic">✓</span>Finals solved step by step (by AI)</a></li>` : '') +
     (C.pastExams.length ? C.pastExams.map(([id, label]) => `<li><button class="res" data-id="${id}" data-label="${label}"><span class="ic">▤</span>${label}</button></li>`).join('')
                         : `<li class="none" style="padding-left:18px">None in the course Drive yet</li>`) + `</ul></div></div>`;
   if (C.extras && C.extras.length) html += `<div class="sgroup"><h4>${C.extrasTitle || 'Test banks (book MCQs)'}</h4><div class="lec open"><ul>` +
@@ -44,8 +49,9 @@
   $$('.lec>button').forEach(b => b.onclick = () => b.parentElement.classList.toggle('open'));
 
   /* ---------- central viewer ---------- */
-  const stage = $('#stage'), L0 = C.lectures.find(l => l.n === cur), tabsKeys = ORDER.filter(k => L0.files[k]);
-  stage.innerHTML = `<div class="stage-tabs">${tabsKeys.map(k => `<button data-k="${k}">${KIND[k][0]} ${L0.files[k][1]}</button>`).join('')}<span class="sp"></span>
+  const stage = $('#stage'), L0 = C.lectures.find(l => l.n === cur) || { files:{} }, tabsKeys = ORDER.filter(k => L0.files[k]);
+  const papers = onSolved ? S.items.map(([, label, id]) => `<button data-id="${id}" data-label="${label}">▤ ${label.replace('Final · ', '')}</button>`).join('') : '';
+  stage.innerHTML = `<div class="stage-tabs">${papers}${tabsKeys.map(k => `<button data-k="${k}">${KIND[k][0]} ${L0.files[k][1]}</button>`).join('')}<span class="sp"></span>
       <button class="act" id="stExpand">⤢ Expand</button></div>
     <div class="stage-view"><iframe allow="autoplay; fullscreen" allowfullscreen title="Lecture viewer"></iframe></div>
     <div class="stage-cap"><span id="stLabel"></span><button id="stBright"></button><a id="stOpen" target="_blank" rel="noopener">Open in Google Drive ↗</a></div>`;
@@ -55,6 +61,7 @@
     const f = v.querySelector('iframe'); if (f.dataset.id !== id){ f.src = preview(id); f.dataset.id = id; }
     $('#stLabel').textContent = label; $('#stOpen').href = openUrl(id);
     stage.querySelectorAll('.stage-tabs [data-k]').forEach(b => b.classList.toggle('on', !!key && b.dataset.k === key && label.startsWith('Lecture ' + cur)));
+    stage.querySelectorAll('.stage-tabs [data-id]').forEach(b => b.classList.toggle('on', b.dataset.id === id));
     $$('.cside button.res').forEach(b => b.classList.toggle('playing', (b.dataset.id || (C.lectures.find(l => l.n === +b.dataset.l).files[b.dataset.k] || [])[0]) === id));
   }
   const showKey = (lec, key) => { const [id, label] = lec.files[key]; show(id, KIND[key][1], `Lecture ${lec.n} · ${label}`, key); };
@@ -72,7 +79,9 @@
   const ex = $('#stExpand');
   ex.onclick = () => { const on = stage.classList.toggle('full'); ex.textContent = on ? '✕ Close' : '⤢ Expand'; };
   addEventListener('keydown', e => { if (e.key === 'Escape' && stage.classList.contains('full')) ex.click(); });
-  if (tabsKeys.length) showKey(L0, tabsKeys[0]);
+  const paperTabs = [...stage.querySelectorAll('.stage-tabs [data-id]')];
+  paperTabs.forEach(b => b.onclick = () => show(b.dataset.id, 'pdf', b.dataset.label, null));
+  if (paperTabs.length) paperTabs[0].click(); else if (tabsKeys.length) showKey(L0, tabsKeys[0]);
 
   /* ---------- active topic while scrolling ---------- */
   const links = $$('.lec.current a[href^="#"]'), topics = links.map(a => $(a.getAttribute('href')));
