@@ -2,6 +2,14 @@
 
 Every change is explained here (newest first), so everyone knows what happened.
 
+## 2026-12-14 · ICS past finals (2020–2025) and P&S midterms solved step by step, labelled "Solved by AI"
+- **New page** `ics/past-exams/` + `ics/course.js` `solved` list: all 6 Intro to Computer Science finals, newest first (Jan 2025, Jan 2024, Jan 2023, Jan 2022, Mar 2021, Jan 2020), with hand-traced C++ solutions, numbering-system steps, and redrawn SVG flowcharts. No official answers; students' handwritten markings were not used.
+- **Updated** `ps/past-exams/` + `ps/course.js`: added Midterm · Nov 2025 (Q1 & Q3; Q2 links to Lecture 1), Midterm · 2024 (all 5 poker-hand parts), and Midterm · 2023 (all 3 marble-counting parts). Midterm · Nov 2024 (A) too (6912 and 0.04).
+- Solved by Antigravity from the transcriptions; Claude checked every answer, compiled the C++ programs, and added the Nov 2024 midterm.
+- **Correction note (always visible):** ICS Jan 2024 Page 3 prints “Question 3” twice (for Q4).
+
+**What to check:** the review notes (🔍), especially ICS Jan 2024 Q1.5 (`c || d && z` with `d` not given), Jan 2025 Q2.4 (`int f` vs `double f`), Jan 2022 Q1.1 (3 vs 4 machine-cycle steps) and Q2.8 (network vs NIC), Mar 2021 Q1.1 & Q2.1 (old textbook wording), and P&S Midterm 2024 (e) (5148 vs 5108).
+
 ## 2026-12-12 · P&S: all past finals (2020–2025) solved step by step, labelled "Solved by AI"
 - **New page** `ps/past-exams/`: 8 finals, newest first (Jan 2025, Jan 2025 credit, Jan 2024, Jan 2023, Jan 2022, Mar 2021, Jan 2020 exams 1 and 2), 105 questions. Each question was checked against the exam scan, and the numbers were re-checked by computer. No official answers were found; students' handwritten answers were not used.
 - **Linked** from the sidebar of every P&S lecture ("Finals solved step by step"). `ps/course.js` has a new `solved` list; `assets/course.js` handles a page that is not a lecture (`data-lecture="0"`) and shows the exam papers in the viewer; small styles added to `assets/lesson.css`.

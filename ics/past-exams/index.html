@@ -1,0 +1,1529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intro to Computer Science · Past finals, solved — FCIS Study Hub</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="../../assets/lesson.css">
+<link rel="stylesheet" href="../../assets/course.css">
+<style>
+.topic,.topic .in,.tq,.tq-h>div{min-width:0;max-width:100%}
+.topic pre{overflow-x:auto;max-width:100%;box-sizing:border-box;background:#13171D;border:1px solid var(--rule);padding:10px 12px;margin:8px 0;font:13.5px/1.5 var(--mono);color:#D4DBE3}
+.topic code{font-family:var(--mono);font-size:.92em}
+.topic pre code{font-size:1em;white-space:pre;background:none;border:0;padding:0}
+.topic p code,.topic li code{white-space:normal;word-break:break-word;background:#1F2630;padding:1px 5px;border:1px solid #2C3541}
+.tq-n{font-size:18px;min-width:38px}
+.ans{max-width:100%;word-break:break-word}
+</style>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script defer src="../course.js"></script>
+<script defer src="../../assets/mathbasics.js"></script>
+<script defer src="../../assets/lesson.js"></script>
+<script defer src="../../assets/course.js"></script>
+</head>
+<body data-lecture="0">
+
+<header class="top">
+  <a class="brand" href="../../" style="text-decoration:none">FCIS <b>/</b> Study Hub</a>
+  <div class="crumbs">Year 1 · <span>Intro to Computer Science</span> · Past finals</div>
+  <div class="ctools" style="margin-left:auto;display:flex;gap:8px"></div>
+</header>
+
+<div class="cwrap">
+<nav class="cside" aria-label="Course"></nav>
+
+<main class="cmain">
+
+  <div class="lhead">
+    <div><div class="kicker">Intro to Computer Science · finals 2020–2025</div><h1>Past finals, solved step by step</h1></div>
+  </div>
+
+  <div class="byai-note"><b>🤖 Solved by AI.</b> We have no official answer sheet for these finals, so AI worked out every solution here and traced every C++ snippet step by step. Students’ handwritten answers on the scans were not used. Try each question first, and tell us if you find a mistake.</div>
+
+  <div class="stage" id="stage"></div>
+
+  <!-- Jan 2025 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="e-2025">
+    <h2><span class="tn">01</span>Final · January 2025</h2>
+    <span class="src">Exam date 21/1/2025 · 2024–2025 (CIS 160) · 50 marks · <a href="https://drive.google.com/file/d/1gHRMndTvXMboryn1WGdKykGHAnqt_f9e/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · January 2025.</b> No official answers.</div>
+    <p class="exam-about">The scan has a student’s markings on it. They were <b>not</b> used.</p>
+
+    <h3>Question 1 · Choose the correct answer (12 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.1</span><div><p>Which of the following can <b>NOT</b> be used as an identifier?</p><p class="opts"><span><b>a)</b> <code>_myVar</code></span><span><b>b)</b> <code>Price10Products</code></span><span><b>c)</b> <code>3students</code></span><span><b>d)</b> <code>xYz</code></span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>A C++ identifier may contain letters, digits, and underscores (<code>_</code>), but it <b>cannot start with a digit</b>.</li>
+          <li><code>_myVar</code>, <code>Price10Products</code>, and <code>xYz</code> all start with a letter or <code>_</code>, so they are valid.</li>
+          <li><code>3students</code> starts with the digit <code>3</code>, which is not allowed.</li>
+          <li><span class="ans">c) 3students</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.2</span><div><pre><code>int x, y = 2, z = 5;
+x = ++y + z--;</code></pre><p>The value of <code>x</code> is…</p><p class="opts"><span><b>a)</b> 7</span><span><b>b)</b> 8</span><span><b>c)</b> 6</span><span><b>d)</b> 0</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>++y</code> is <b>prefix</b>: increment <code>y</code> first (<code>y</code> becomes 3), then use <b>3</b>.</li>
+          <li><code>z--</code> is <b>postfix</b>: use the current value <b>5</b> first, then decrement <code>z</code> to 4.</li>
+          <li><code>x = 3 + 5 = 8</code>.</li>
+          <li><span class="ans">b) 8</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.3</span><div><p>What is the output of this code?</p><pre><code>int z = 10;
+if ( !(z &gt; 5 &amp;&amp; z &lt; 9) )
+  cout &lt;&lt; "Welcome";
+else
+  cout &lt;&lt; "Bye" &lt;&lt; endl;</code></pre><p class="opts"><span><b>a)</b> no output</span><span><b>b)</b> Bye</span><span><b>c)</b> Welcome</span><span><b>d)</b> error</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Evaluate inside the parentheses with <code>z = 10</code>: <code>10 &gt; 5</code> is <b>true</b>, and <code>10 &lt; 9</code> is <b>false</b>.</li>
+          <li><code>true &amp;&amp; false</code> gives <b>false</b>.</li>
+          <li>The <code>!</code> (NOT) operator flips <b>false</b> to <b>true</b>.</li>
+          <li>Because the condition is true, the <code>if</code> branch runs and prints <code>Welcome</code>.</li>
+          <li><span class="ans">c) Welcome</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.4</span><div><p>In C++, testing using <code>=</code> instead of <code>==</code> is considered a…</p><p class="opts"><span><b>a)</b> syntax error</span><span><b>b)</b> logical error</span><span><b>c)</b> runtime error</span><span><b>d)</b> correct statement</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>=</code> is assignment, not comparison, but C++ still allows it inside an <code>if</code> condition, so the code compiles and runs without crashing.</li>
+          <li>Because it silently changes the variable and gives the wrong result, it is a <b>logical error</b>.</li>
+          <li><span class="ans">b) logical error</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.5</span><div><pre><code>int x = ( 2 &lt; y &lt; 6 ) ? 7 : 9;</code></pre><p>Assume <code>y = 10</code>. The value of <code>x</code> is…</p><p class="opts"><span><b>a)</b> 7</span><span><b>b)</b> 9</span><span><b>c)</b> 10</span><span><b>d)</b> syntax error</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>C++ does not read <code>2 &lt; y &lt; 6</code> as a math range. It groups left to right as <code>(2 &lt; y) &lt; 6</code>.</li>
+          <li>With <code>y = 10</code>, <code>2 &lt; 10</code> is <b>true</b>, which turns into the integer <b>1</b>.</li>
+          <li>Next, <code>1 &lt; 6</code> is <b>true</b>.</li>
+          <li>Because the condition is true, the ternary operator <code>? :</code> picks the first value, <code>7</code>.</li>
+          <li><span class="ans">a) 7</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.6</span><div><p>What is the output of this code?</p><pre><code>int i = 1, sum = 0;
+while (i &lt; 3)
+  sum = sum + i;
+cout &lt;&lt; sum;</code></pre><p class="opts"><span><b>a)</b> 1</span><span><b>b)</b> 2</span><span><b>c)</b> 3</span><span><b>d)</b> no output (infinite loop)</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>i</code> starts at 1, so <code>i &lt; 3</code> is true.</li>
+          <li>Inside the loop, <code>sum</code> increases, but <code>i</code> is <b>never updated</b>.</li>
+          <li>So <code>i</code> stays 1 forever, the loop never ends, and <code>cout &lt;&lt; sum;</code> is never reached.</li>
+          <li><span class="ans">d) no output (infinite loop)</span></li></ol></details></div></div></div>
+
+    <h3>Question 2 · Code fragments (11 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.1</span><div><p>Display the output [2 marks].</p><pre><code>int x = 7 % 3;
+switch (x)
+{
+  case 2:
+    cout &lt;&lt; "Sophomore \n"; break;
+  case 1:
+    cout &lt;&lt; "Freshman \n";
+  default:
+    cout &lt;&lt; "Good Luck \n";
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>7 % 3</code> is the remainder of $7 \div 3$, which is <b>1</b>, so <code>x = 1</code>.</li>
+          <li><code>switch (1)</code> jumps to <code>case 1:</code> and prints <code>Freshman </code> followed by a new line.</li>
+          <li>There is <b>no <code>break;</code></b> after <code>case 1:</code>, so execution falls straight through into <code>default:</code> and prints <code>Good Luck </code> followed by a new line.</li>
+          <li>Output:<pre><code>Freshman
+Good Luck</code></pre><span class="ans">Freshman (newline) Good Luck</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.2</span><div><p>Display the output [2 marks].</p><pre><code>for (int counter = 3; counter &lt;= 7; counter += 2)
+{
+  if (counter == 5)
+    continue;
+  cout &lt;&lt; counter &lt;&lt; endl;
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>counter = 3</code>: <code>3 &lt;= 7</code> is true, not 5 → prints <code>3</code>. Update: <code>counter = 5</code>.</li>
+          <li><code>counter = 5</code>: <code>5 &lt;= 7</code> is true, equals 5 → <code>continue;</code> skips <code>cout</code> and jumps to update: <code>counter = 7</code>.</li>
+          <li><code>counter = 7</code>: <code>7 &lt;= 7</code> is true, not 5 → prints <code>7</code>. Update: <code>counter = 9</code>.</li>
+          <li><code>counter = 9</code>: <code>9 &lt;= 7</code> is false → loop ends.</li>
+          <li>Output:<pre><code>3
+7</code></pre><span class="ans">3 (newline) 7</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.3</span><div><p>Display the output [3 marks].</p><pre><code>for (int r = 1; r &lt; 3; r++)
+{
+  for (int c = 1; c &lt;= r; c++)
+    cout &lt;&lt; c;
+  cout &lt;&lt; endl;
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The outer loop runs for <code>r = 1</code> and <code>r = 2</code> (stops when <code>r = 3</code> because <code>3 &lt; 3</code> is false).</li>
+          <li>When <code>r = 1</code>: inner loop runs <code>c = 1</code> → prints <code>1</code>, then a new line.</li>
+          <li>When <code>r = 2</code>: inner loop runs <code>c = 1, 2</code> → prints <code>12</code>, then a new line.</li>
+          <li>Output:<pre><code>1
+12</code></pre><span class="ans">1 (newline) 12</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.4</span><div><p>Correct the errors — write the line number and correction [2 marks].</p><pre><code>/*This program converts temperature from Celsius to Fahrenheit .*/
+1. int c = 40;
+2. int f = (9.0 / 5.0) * c + 32;
+3. cout &lt;&lt; Fahrenheit temp is &lt;&lt; f ;</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>Line 3 (syntax error):</b> text printed by <code>cout</code> must be inside double quotes <code>"..."</code>.<br>Correction: <code>cout &lt;&lt; "Fahrenheit temp is " &lt;&lt; f;</code></li>
+          <li><b>Line 2 (data type / precision):</b> <code>(9.0 / 5.0) * c + 32</code> is a decimal expression (<code>double</code>). Storing it in <code>int f</code> truncates any fractional part (e.g. for <code>c = 37</code>, 98.6 would become 98).<br>Correction: <code>double f = (9.0 / 5.0) * c + 32;</code> (or <code>float f</code>; and <code>double c</code> if Celsius can have decimals).</li>
+          <li><span class="ans">Line 2: double f = (9.0 / 5.0) * c + 32; · Line 3: cout &lt;&lt; "Fahrenheit temp is " &lt;&lt; f;</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2025 · Q2.4">Line 3 (missing quotes) is the only compile-time error; for <code>c = 40</code>, <code>f = 104</code> happens to be exact as an <code>int</code>. Changing <code>int f</code> (line 2) to <code>double</code>/<code>float</code> is the second fix expected for 2 marks, so non-multiples of 5 are not truncated.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.5</span><div><p>Correct the errors — write the line number and correction [2 marks].</p><pre><code>/* This program counts down عد تنازلي numbers from 5 to 0 */
+1. int number = 5;
+2. while (number &lt; 0)
+3. {
+4.   cout &lt;&lt; number;
+5.   number -- ;
+6. }</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>number</code> starts at 5, so <code>number &lt; 0</code> is immediately false and the loop never runs at all.</li>
+          <li>To count down from 5 to 0 (including 0), keep looping while <code>number</code> is <b>greater than or equal to 0</b>.</li>
+          <li><b>Line 2 correction:</b> <code>while (number &gt;= 0)</code> (and optionally add <code>&lt;&lt; endl</code> or <code>&lt;&lt; " "</code> on line 4 so the numbers are separated instead of printing <code>543210</code>).</li>
+          <li><span class="ans">Line 2: while (number &gt;= 0)</span></li></ol></details></div></div></div>
+
+    <h3>Question 3 · Flowchart: write TRUE or FALSE (7 marks)</h3>
+    <figure class="qfig" style="max-width:360px">
+      <svg viewBox="0 0 360 320" role="img" aria-label="Flowchart: START, Prod = 1, Read num, decision num not equal to 0: True goes to Prod = Prod * num then Read num and loops back; False goes to Print prod then End">
+        <defs><marker id="arr-2025" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="currentColor"/></marker></defs>
+        <g stroke="currentColor" fill="none" stroke-width="1.5">
+          <rect x="110" y="8" width="90" height="28" rx="14"/>
+          <rect x="100" y="54" width="110" height="28"/>
+          <polygon points="108,100 218,100 202,128 92,128"/>
+          <polygon points="155,148 215,178 155,208 95,178"/>
+          <rect x="85" y="228" width="140" height="28"/>
+          <polygon points="108,274 218,274 202,302 92,302"/>
+          <polygon points="248,164 348,164 334,192 234,192"/>
+          <rect x="255" y="228" width="76" height="28" rx="14"/>
+          <path d="M155 36V52M155 82V98M155 128V146M155 208V226M155 256V272" marker-end="url(#arr-2025)"/>
+          <path d="M215 178H238" marker-end="url(#arr-2025)"/>
+          <path d="M293 192V226" marker-end="url(#arr-2025)"/>
+          <path d="M100 288H38V140H151" marker-end="url(#arr-2025)"/>
+        </g>
+        <g fill="currentColor" font-size="11.5" font-family="var(--mono)" text-anchor="middle">
+          <text x="155" y="26">START</text>
+          <text x="155" y="72">Prod = 1</text>
+          <text x="155" y="118">Read num</text>
+          <text x="155" y="182">num &lt;&gt; 0</text>
+          <text x="155" y="246">Prod = Prod * num</text>
+          <text x="155" y="292">Read num</text>
+          <text x="291" y="182">Print prod</text>
+          <text x="293" y="246">End</text>
+        </g>
+        <g fill="#E7776F" font-size="11" font-family="var(--sans)" font-weight="700">
+          <text x="163" y="220">True</text>
+          <text x="218" y="170">False</text>
+        </g>
+      </svg>
+      <figcaption>Redrawn from the January 2025 exam paper</figcaption>
+    </figure>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.1</span><div><p>This flowchart calculates the product of <b>only positive numbers</b> entered by the user.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The loop condition is <code>num &lt;&gt; 0</code> (not equal to 0), so negative numbers also pass the test and get multiplied into <code>Prod</code>.</li>
+          <li><span class="ans">FALSE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.2</span><div><p>If the first number entered is <code>0</code>, the final product will be <code>1</code>.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>Prod</code> starts at 1. Then <code>Read num</code> gets 0.</li>
+          <li><code>0 &lt;&gt; 0</code> is False, so it leaves the loop immediately and prints <code>Prod</code>, which is 1.</li>
+          <li><span class="ans">TRUE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.3</span><div><p>If we moved <code>Prod = 1</code> inside the loop body before <code>Prod = Prod * num</code>, the final product value will be only the last entered non-zero number.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>On every turn of the loop, <code>Prod</code> would reset to 1, then <code>Prod = 1 * num = num</code>, wiping out all earlier numbers.</li>
+          <li>When the user finally enters 0 to stop, <code>Prod</code> still holds only the last non-zero number entered (assuming at least one non-zero number was entered).</li>
+          <li><span class="ans">TRUE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.4</span><div><p>The process <code>Prod = Prod * num</code> will be executed at least once.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>num &lt;&gt; 0</code> is checked <b>before</b> the loop body (pre-test / <code>while</code> loop).</li>
+          <li>If the very first input is 0, the body runs 0 times.</li>
+          <li><span class="ans">FALSE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.5</span><div><p>This program represents a counter-controlled repetition structure.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>There is no counter; the loop stops when the special value <code>0</code> is typed.</li>
+          <li>That is a <b>sentinel-controlled</b> loop, not counter-controlled.</li>
+          <li><span class="ans">FALSE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.6</span><div><p>The final product value is displayed only after exiting the loop.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>Print prod</code> sits on the False exit of <code>num &lt;&gt; 0</code>, outside the loop.</li>
+          <li><span class="ans">TRUE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.7</span><div><p>If the user enters the sequence <code>2, 3, 0</code>, the final product will be <code>6</code>.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Start: <code>Prod = 1</code>.</li>
+          <li>Read 2 (<code>2 &lt;&gt; 0</code> True): <code>Prod = 1 * 2 = 2</code>.</li>
+          <li>Read 3 (<code>3 &lt;&gt; 0</code> True): <code>Prod = 2 * 3 = 6</code>.</li>
+          <li>Read 0 (<code>0 &lt;&gt; 0</code> False): prints <code>6</code> and ends.</li>
+          <li><span class="ans">TRUE</span></li></ol></details></div></div></div>
+
+    <h3>Question 4 · Write a C++ program (20 marks)</h3>
+    <div class="tq"><div class="tq-h"><span class="tq-n">4</span><div><p>A city taxi service charges a <b>base fare of 5 dollars</b> plus <b>2 dollars per km</b>, plus an extra <b>10% surcharge added to the total fare</b> if the trip is after midnight (<code>M</code>). Read the distance (km) and trip time (<code>D</code> for Day or <code>M</code> for midnight), display the total fare, and repeat until the user chooses to stop. Match every prompt and message in the sample run:</p>
+<pre><code>Enter distance traveled (in km): 30
+Enter time of trip (D for Day/ M for midnight): D
+Total Fare: 65
+Do you want to calculate more? y
+
+Enter distance traveled (in km): 50
+Enter time of trip (D for Day/ M for midnight): M
+Total Fare: 115.5
+Do you want to calculate more? n
+
+Thank you for using our application. Have a good day!</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Use a <code>do … while</code> loop because the program always calculates at least one trip, then asks if the user wants more.</li>
+          <li>Base calculation: <code>fare = 5 + 2 * distance</code>. If time is <code>'M'</code> (or <code>'m'</code>), add 10%: <code>fare = fare + 0.10 * fare</code> (same as <code>fare *= 1.10</code>).</li>
+          <li>Complete C++ program:
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+  double distance, fare;
+  char timeOfTrip, choice;
+
+  do
+  {
+    cout &lt;&lt; "Enter distance traveled (in km): ";
+    cin &gt;&gt; distance;
+
+    cout &lt;&lt; "Enter time of trip (D for Day/ M for midnight): ";
+    cin &gt;&gt; timeOfTrip;
+
+    fare = 5 + 2 * distance;
+    if (timeOfTrip == 'M' || timeOfTrip == 'm')
+      fare = fare + 0.10 * fare;
+
+    cout &lt;&lt; "Total Fare: " &lt;&lt; fare &lt;&lt; endl;
+    cout &lt;&lt; "Do you want to calculate more? ";
+    cin &gt;&gt; choice;
+    cout &lt;&lt; endl;
+  } while (choice == 'y' || choice == 'Y');
+
+  cout &lt;&lt; "Thank you for using our application. Have a good day!" &lt;&lt; endl;
+  return 0;
+}</code></pre></li>
+          <li><b>Hand trace on the sample run:</b><br>
+              • Trip 1: <code>distance = 30</code>, <code>timeOfTrip = 'D'</code> → <code>fare = 5 + 60 = 65</code>. Prints <code>Total Fare: 65</code>. <code>choice = 'y'</code> repeats.<br>
+              • Trip 2: <code>distance = 50</code>, <code>timeOfTrip = 'M'</code> → <code>fare = 5 + 100 = 105</code> → <code>105 + 10.5 = 115.5</code>. Prints <code>Total Fare: 115.5</code>. <code>choice = 'n'</code> exits and prints the thank-you line.</li>
+          <li><span class="ans">Verified against both sample trips (65 and 115.5)</span></li></ol></details></div></div></div>
+  </section>
+
+  <!-- Jan 2024 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="e-2024">
+    <h2><span class="tn">02</span>Final · January 2024</h2>
+    <span class="src">Exam date 4/1/2024 · 2023–2024 (CIS 160) · 50 marks · <a href="https://drive.google.com/file/d/1-qr7MpnMjEVTSRsGkwXrvUqEWkvvtKCz/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · January 2024.</b> No official answers.</div>
+    <p class="exam-about">The scan has a student’s markings on it. They were <b>not</b> used.</p>
+
+    <h3>Question 1 · Choose the correct answer (20 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.1</span><div><p>A program written in a high-level language (e.g., C++) is called…</p><p class="opts"><span><b>a)</b> source code</span><span><b>b)</b> object code</span><span><b>c)</b> executable code</span><span><b>d)</b> assembly code</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The human-readable code you write in C++ (saved in a <code>.cpp</code> file) is called <b>source code</b>. The compiler turns it into object code, and the linker builds executable code.</li>
+          <li><span class="ans">a) source code</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.2</span><div><p>What is the output of this code?</p><pre><code>int number = 10;
+cout &lt;&lt; NUMBER++;</code></pre><p class="opts"><span><b>a)</b> syntax error</span><span><b>b)</b> garbage</span><span><b>c)</b> 11</span><span><b>d)</b> 10</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>C++ is <b>case-sensitive</b>: <code>number</code> and <code>NUMBER</code> are different names.</li>
+          <li><code>NUMBER</code> was never declared, so the compiler rejects the code.</li>
+          <li><span class="ans">a) syntax error</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.3</span><div><p>A <code>switch</code> statement can be used to compare the value of a variable against…</p><p class="opts"><span><b>a)</b> range of values</span><span><b>b)</b> another variable</span><span><b>c)</b> constants</span><span><b>d)</b> more than one value using <code>||</code>, <code>&amp;&amp;</code></span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Every <code>case</code> label in a C++ <code>switch</code> must be an integer or character <b>constant</b> (like <code>1</code> or <code>'A'</code>), never a variable or range condition.</li>
+          <li><span class="ans">c) constants</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.4</span><div><p>The conditional operator (<code>?</code>) is the only …… operator in C++.</p><p class="opts"><span><b>a)</b> unary</span><span><b>b)</b> binary</span><span><b>c)</b> ternary</span><span><b>d)</b> logical</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>condition ? valueIfTrue : valueIfFalse</code> takes <b>three</b> operands, so it is the only <b>ternary</b> operator in C++.</li>
+          <li><span class="ans">c) ternary</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.5</span><div><p>Assume <code>c = true</code>, <code>z = false</code>. What is the output of this code?</p><pre><code>if (c || d &amp;&amp; z)
+  cout &lt;&lt; "Valid";
+else
+  cout &lt;&lt; "Invalid";</code></pre><p class="opts"><span><b>a)</b> Valid</span><span><b>b)</b> Invalid</span><span><b>c)</b> error</span><span><b>d)</b> no output</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>&amp;&amp;</code> has higher precedence than <code>||</code>, so C++ groups the condition as <code>c || (d &amp;&amp; z)</code>.</li>
+          <li>Because <code>c</code> is <code>true</code>, <code>||</code> <b>short-circuits</b> immediately to <b>true</b> without needing the value of <code>d</code> (and even if evaluated, <code>d &amp;&amp; false</code> is false and <code>true || false</code> is still true).</li>
+          <li>Assuming <code>d</code> is an already-declared boolean variable whose value was left unspecified on purpose, the code prints <code>Valid</code>. (If <code>d</code> was never declared at all, the compiler gives an undeclared-identifier error: option <b>c</b>.)</li>
+          <li><span class="ans">a) Valid (but c) error if d was never declared)</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2024 · Q1.5">The question gives values only for <code>c</code> and <code>z</code>, not <code>d</code>. If <code>d</code> is assumed declared with an unknown value, precedence + short-circuiting give <b>a) Valid</b>. If <code>d</code> is literally undeclared, the code will not compile (<b>c) error</b>). Ask your doctor which was intended.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.6</span><div><p>What is the output of this code?</p><pre><code>for (int n = 0; n &lt; 50; n++) ;
+  cout &lt;&lt; n;</code></pre><p class="opts"><span><b>a)</b> 50</span><span><b>b)</b> 0</span><span><b>c)</b> 49</span><span><b>d)</b> syntax error</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The semicolon <code>;</code> at the end of the <code>for</code> line closes the loop with an empty body.</li>
+          <li>Because <code>int n</code> was declared <b>inside</b> the <code>for</code> header, <code>n</code> only exists inside that loop (Lecture 9, slide 28).</li>
+          <li>On the next line, <code>cout &lt;&lt; n;</code> is outside the loop, so <code>n</code> is out of scope → compile-time <b>syntax error</b>.</li>
+          <li><span class="ans">d) syntax error</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.7</span><div><p>Which loop type checks the condition at the END of the loop?</p><p class="opts"><span><b>a)</b> For</span><span><b>b)</b> Do While</span><span><b>c)</b> While</span><span><b>d)</b> all of them</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>for</code> and <code>while</code> test the condition before each iteration; <code>do … while</code> runs the body first and checks the condition at the end.</li>
+          <li><span class="ans">b) Do While</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.8</span><div><p>The <code>continue</code> statement causes execution to go to:</p><p class="opts"><span><b>a)</b> the first statement after loop</span><span><b>b)</b> the following loop iteration</span><span><b>c)</b> the following statement</span><span><b>d)</b> <code>return 0;</code></span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>continue;</code> skips the rest of the current iteration and moves to the next iteration (test in <code>while</code>/<code>do…while</code>, update then test in <code>for</code>).</li>
+          <li><span class="ans">b) the following loop iteration</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.9</span><div><pre><code>int score = 42;
+if (score = 20)
+  cout &lt;&lt; "bad";
+else
+  cout &lt;&lt; "good";</code></pre><p>The above code displays:</p><p class="opts"><span><b>a)</b> bad</span><span><b>b)</b> good</span><span><b>c)</b> runtime error</span><span><b>d)</b> none of these</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>score = 20</code> uses a single <code>=</code> (assignment), not <code>==</code>.</li>
+          <li>It stores <code>20</code> in <code>score</code>, and the expression evaluates to <code>20</code>.</li>
+          <li>Any non-zero number is <b>true</b> in C++, so the <code>if</code> branch runs and prints <code>bad</code>.</li>
+          <li><span class="ans">a) bad</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.10</span><div><p>Rules of operator precedence (highest to lowest) are:</p><p class="opts"><span><b>a)</b> <code>+</code>, <code>*</code>, <code>()</code></span><span><b>b)</b> <code>*</code>, <code>%</code>, <code>()</code></span><span><b>c)</b> <code>()</code>, <code>+</code>, <code>/</code></span><span><b>d)</b> <code>()</code>, <code>/</code>, <code>-</code></span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Parentheses <code>()</code> are evaluated first, then multiplication/division/modulus (<code>*</code>, <code>/</code>, <code>%</code>), then addition/subtraction (<code>+</code>, <code>-</code>).</li>
+          <li>Only option <b>d</b> lists them in correct highest-to-lowest order: <code>()</code> → <code>/</code> → <code>-</code>.</li>
+          <li><span class="ans">d) (), /, -</span></li></ol></details></div></div></div>
+
+    <h3>Question 2 · Code fragments (8 marks)</h3>
+    <div class="note rev" data-kind="Possible error in source" data-where="Jan 2024 · Q2.1–2.2">The paper misspells “OUTPUT” as “OUTUPUT” in the headings of 2.1 and 2.2.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.1</span><div><p>Display the output [3 marks].</p><pre><code>int a = 2, b = 5, c = 3;
+a *= --b + c--;
+cout &lt;&lt; a &lt;&lt; '\t' &lt;&lt; b &lt;&lt; '\t' &lt;&lt; c;</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>a *= --b + c--;</code> means <code>a = a * (--b + c--);</code> (compound assignment evaluates the entire right-hand side first).</li>
+          <li><code>--b</code> (prefix): <code>b</code> drops from 5 to <b>4</b>, and uses <b>4</b>.</li>
+          <li><code>c--</code> (postfix): uses <b>3</b> first, then <code>c</code> drops to <b>2</b>.</li>
+          <li>Right-hand side: <code>4 + 3 = 7</code>. Then <code>a = 2 * 7 = 14</code>.</li>
+          <li><code>cout</code> prints <code>a</code>, <code>b</code>, <code>c</code> separated by tabs: <code>14	4	2</code>.</li>
+          <li><span class="ans">14   4   2</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.2</span><div><p>Display the output [3 marks].</p><pre><code>for (int line = 1; line &lt; 4; line++)
+{
+  for (int h = line; h &gt;= 1; h--)
+    cout &lt;&lt; '#';
+  cout &lt;&lt; endl;
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>line = 1</code>: <code>h = 1</code> (1 time) → prints <code>#</code> then newline.</li>
+          <li><code>line = 2</code>: <code>h = 2, 1</code> (2 times) → prints <code>##</code> then newline.</li>
+          <li><code>line = 3</code>: <code>h = 3, 2, 1</code> (3 times) → prints <code>###</code> then newline.</li>
+          <li><code>line = 4</code>: <code>4 &lt; 4</code> is false → loop ends.</li>
+          <li>Output:<pre><code>#
+##
+###</code></pre><span class="ans"># / ## / ### (3 lines)</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.3</span><div><p>Correct the errors [2 marks].</p><pre><code>/*This program calculates the sum of integers entered
+by the user until the sum is an even number.*/
+1. int sum ;
+2. int number;
+3. while (true)
+4. {
+5.   cin &gt;&gt; number;
+6.   sum += number;
+7.   if (sum % 2 != 0)
+8.     break;
+9. }
+10. cout &lt;&lt; sum &lt;&lt; endl;</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>Line 1:</b> <code>sum</code> is never initialized, so <code>sum += number</code> adds to garbage.<br>Correction: <code>int sum = 0;</code></li>
+          <li><b>Line 7:</b> <code>sum % 2 != 0</code> breaks when the sum is <b>odd</b>, not even. The comment says to stop when the sum is <b>even</b>.<br>Correction: <code>if (sum % 2 == 0)</code></li>
+          <li><span class="ans">Line 1: int sum = 0; · Line 7: if (sum % 2 == 0)</span></li></ol></details></div></div></div>
+
+    <h3>Question 3 · Flowchart: write TRUE or FALSE (7 marks)</h3>
+    <figure class="qfig" style="max-width:360px">
+      <svg viewBox="0 0 360 350" role="img" aria-label="Flowchart: Start, p=0 f=0 count=0, connector 1, count less than 10: No prints p, f then End; Yes reads grade, grade greater than 60: Yes p=p+1, No f=f+1, merge to count=count+1 then connector 1">
+        <defs><marker id="arr-2024" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="currentColor"/></marker></defs>
+        <g stroke="currentColor" fill="none" stroke-width="1.5">
+          <rect x="115" y="6" width="80" height="24" rx="12"/>
+          <rect x="75" y="42" width="160" height="24"/>
+          <circle cx="155" cy="84" r="10"/>
+          <polygon points="155,104 212,128 155,152 98,128"/>
+          <polygon points="246,116 346,116 334,140 234,140"/>
+          <rect x="255" y="162" width="70" height="24" rx="12"/>
+          <polygon points="108,168 214,168 202,192 96,192"/>
+          <polygon points="155,204 212,228 155,252 98,228"/>
+          <rect x="24" y="256" width="84" height="24"/>
+          <rect x="202" y="256" width="84" height="24"/>
+          <rect x="95" y="294" width="120" height="24"/>
+          <circle cx="155" cy="336" r="10"/>
+          <path d="M155 30V40M155 66V73M155 94V102M155 152V166M155 192V202M155 318V325" marker-end="url(#arr-2024)"/>
+          <path d="M212 128H238" marker-end="url(#arr-2024)"/>
+          <path d="M290 140V160" marker-end="url(#arr-2024)"/>
+          <path d="M98 228H66V254" marker-end="url(#arr-2024)"/>
+          <path d="M212 228H244V254" marker-end="url(#arr-2024)"/>
+          <path d="M66 280V287H155V292" marker-end="url(#arr-2024)"/>
+          <path d="M244 280V287H155"/>
+        </g>
+        <g fill="currentColor" font-size="11" font-family="var(--mono)" text-anchor="middle">
+          <text x="155" y="22">Start</text>
+          <text x="155" y="58">p=0, f=0, count=0</text>
+          <text x="155" y="88">1</text>
+          <text x="155" y="132">count &lt; 10</text>
+          <text x="290" y="132">Print p, f</text>
+          <text x="290" y="178">End</text>
+          <text x="155" y="184">Read grade</text>
+          <text x="155" y="232">grade &gt; 60</text>
+          <text x="66" y="272">p = p + 1</text>
+          <text x="244" y="272">f = f + 1</text>
+          <text x="155" y="310">count = count + 1</text>
+          <text x="155" y="340">1</text>
+        </g>
+        <g fill="#E7776F" font-size="10.5" font-family="var(--sans)" font-weight="700">
+          <text x="162" y="163">Yes</text>
+          <text x="215" y="122">No</text>
+          <text x="72" y="223">Yes</text>
+          <text x="220" y="223">No</text>
+        </g>
+      </svg>
+      <figcaption>Redrawn from the January 2024 exam paper</figcaption>
+    </figure>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.1</span><div><p>This program reads 9 grades then counts the number of grades above or below 60.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>count</code> runs through 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 (all values with <code>count &lt; 10</code>): that is <b>10 grades</b>, not 9.</li>
+          <li><span class="ans">FALSE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.2</span><div><p>If <code>count</code> is initialized to 10, the program will display <code>0 0</code>, then it ends.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>10 &lt; 10</code> is False on the very first check, so it takes the No branch immediately.</li>
+          <li>It prints <code>p</code> and <code>f</code> (both still 0) and reaches <code>End</code>.</li>
+          <li><span class="ans">TRUE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.3</span><div><p>Circles with numbers inside represent terminals for beginning/ending the flowchart.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Small circles with numbers are <b>connectors</b> (they jump flow from one point to another). Terminals (Start / End) are <b>ovals</b>.</li>
+          <li><span class="ans">FALSE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.4</span><div><p>If the input grade is 60, the value of <code>f</code> will be incremented by 1.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The test is strictly greater: <code>grade &gt; 60</code>. For 60, <code>60 &gt; 60</code> is False (No branch), so <code>f = f + 1</code> runs.</li>
+          <li><span class="ans">TRUE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.5</span><div><p>Values of <code>p</code> and <code>f</code> will be displayed only once at the end of the program.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>Print p, f</code> is outside the loop on the No exit of <code>count &lt; 10</code>, so it runs once right before <code>End</code>.</li>
+          <li><span class="ans">TRUE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.6</span><div><p>This program represents a Do While loop.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The condition <code>count &lt; 10</code> is tested <b>before</b> the body, so it is a pre-test loop (<code>while</code> / <code>for</code>), not <code>do … while</code>.</li>
+          <li><span class="ans">FALSE</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.7</span><div><p>The condition of the loop is sentinel controlled.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The loop repeats a fixed 10 times using the counter <code>count</code>, so it is <b>counter-controlled</b>.</li>
+          <li><span class="ans">FALSE</span></li></ol></details></div></div></div>
+
+    <h3>Question 4 · Write a C++ program (15 marks)</h3>
+    <div class="note fix" data-kind="Possible error in source" data-where="Jan 2024 · Page 3 heading">The exam paper prints “Question 3” a second time for this fourth question (the header says “FOUR questions”).</div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">4</span><div><p>Write a C++ program that reads the temperature unit (<code>C</code> or <code>F</code>) and value for <code>N</code> cities. If the unit is Fahrenheit, convert it to Celsius using $^\circ\text{C} = (^\circ\text{F} - 32) \times 5/9$, then print the predicted weather status:</p>
+      <div class="tablewrap"><table class="cmp grid"><tr><th>Temperature in Celsius</th><th>Predicted Weather Status</th></tr><tr><td>Between 1 and 12</td><td>Cold</td></tr><tr><td>Between 13 and 25</td><td>Warm</td></tr><tr><td>Above 25</td><td>Hot</td></tr></table></div>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Use a <code>for</code> loop from <code>1</code> to <code>N</code> (counter-controlled because the user enters <code>N</code>).</li>
+          <li>Watch the integer-division trap: write <code>5.0 / 9.0</code>, <b>not</b> <code>5 / 9</code> (because <code>5 / 9</code> in C++ equals <code>0</code>!).</li>
+          <li>Complete C++ program:
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+  int N;
+  char unit;
+  double temp;
+
+  cout &lt;&lt; "Enter N: ";
+  cin &gt;&gt; N;
+
+  for (int i = 1; i &lt;= N; i++)
+  {
+    cout &lt;&lt; "\nEnter Temperature unit: ";
+    cin &gt;&gt; unit;
+    cout &lt;&lt; "Enter Temperature value: ";
+    cin &gt;&gt; temp;
+
+    if (unit == 'F' || unit == 'f')
+      temp = (temp - 32) * 5.0 / 9.0;
+
+    if (temp &gt;= 1 &amp;&amp; temp &lt;= 12)
+      cout &lt;&lt; "Weather Status: Cold" &lt;&lt; endl;
+    else if (temp &gt; 12 &amp;&amp; temp &lt;= 25)
+      cout &lt;&lt; "Weather Status: Warm" &lt;&lt; endl;
+    else if (temp &gt; 25)
+      cout &lt;&lt; "Weather Status: Hot" &lt;&lt; endl;
+    else
+      cout &lt;&lt; "Weather Status: Very Cold (below 1 C)" &lt;&lt; endl;
+  }
+
+  return 0;
+}</code></pre></li>
+          <li><b>Hand trace on the sample run (<code>N = 3</code>):</b><br>
+              • City 1: <code>C</code>, <code>8</code> → between 1 and 12 → <code>Weather Status: Cold</code>.<br>
+              • City 2: <code>F</code>, <code>68</code> → <code>(68 - 32) * 5.0 / 9.0 = 20</code> → between 12 and 25 → <code>Weather Status: Warm</code>.<br>
+              • City 3: <code>C</code>, <code>50</code> → above 25 → <code>Weather Status: Hot</code>.</li>
+          <li><span class="ans">Verified against all 3 sample cities (Cold, Warm, Hot)</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2024 · Q4">The table does not define temperatures below 1°C or decimals between 12 and 13°C (possible after Fahrenheit conversion). Using <code>temp &gt; 12 &amp;&amp; temp &lt;= 25</code> plus a fallback <code>else</code> avoids silent missing outputs.</div>
+  </section>
+
+  <!-- Jan 2023 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="e-2023">
+    <h2><span class="tn">03</span>Final · January 2023</h2>
+    <span class="src">Exam date 16/1/2023 · 2022–2023 (CHW 160) · 50 marks · <a href="https://drive.google.com/file/d/1XGFPJLaUKTEyw5EkNLeDQsviHRDgfJbj/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · January 2023.</b> No official answers.</div>
+    <p class="exam-about">The scan has a student’s markings on it. They were <b>not</b> used.</p>
+
+    <h3>Question 1 · Choose the correct answer (10 marks)</h3>
+    <div class="note rev" data-kind="Possible error in source" data-where="Jan 2023 · Q1 heading">The paper prints “(20 marks)” for Q1 and corrects it by pen to 10 so the four questions sum to 50 (10 + 15 + 10 + 15).</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.1</span><div><p>A component inside the system unit is:</p><p class="opts"><span><b>a)</b> Mouse</span><span><b>b)</b> Keyboard</span><span><b>c)</b> Motherboard</span><span><b>d)</b> Scanner</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Mouse, keyboard, and scanner are external input devices. The <b>motherboard</b> sits inside the system unit case.</li>
+          <li><span class="ans">c) Motherboard</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.2</span><div><p>An integrated circuit (chip) is composed of millions of:</p><p class="opts"><span><b>a)</b> CPUs</span><span><b>b)</b> Transistors</span><span><b>c)</b> Instructions</span><span><b>d)</b> All of them</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Electronic chips (including CPUs) are built from millions (or billions) of microscopic electronic switches called <b>transistors</b>.</li>
+          <li><span class="ans">b) Transistors</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.3</span><div><p>Computers for organizations include:</p><p class="opts"><span><b>a)</b> Minicomputers</span><span><b>b)</b> Mainframes</span><span><b>c)</b> Supercomputers</span><span><b>d)</b> All of them</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Lecture 1 groups all three — minicomputers, mainframes, and supercomputers — under computers for organizations (multi-user systems).</li>
+          <li><span class="ans">d) All of them</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.4</span><div><p>Which of the following is a syntax error?</p><p class="opts"><span><b>a)</b> Missing a semicolon</span><span><b>b)</b> Testing using <code>=</code> instead of <code>==</code></span><span><b>c)</b> Dividing by zero</span><span><b>d)</b> Infinite Loop</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Missing a semicolon breaks C++ grammar rules, so the compiler stops with a <b>syntax error</b>.</li>
+          <li>(<code>=</code> instead of <code>==</code> and infinite loops are logical errors; dividing by zero is a runtime error.)</li>
+          <li><span class="ans">a) Missing a semicolon</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.5</span><div><p>Which of the following is a valid identifier?</p><p class="opts"><span><b>a)</b> <code>2morrow</code></span><span><b>b)</b> <code>Final Grade</code></span><span><b>c)</b> <code>_name</code></span><span><b>d)</b> <code>student'sName</code></span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>2morrow</code> starts with a digit; <code>Final Grade</code> has a space; <code>student'sName</code> has an apostrophe.</li>
+          <li><code>_name</code> starts with an underscore and contains only letters and underscores.</li>
+          <li><span class="ans">c) <code>_name</code></span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.6</span><div><p>The …… translates source code into object code and stores it on disk.</p><p class="opts"><span><b>a)</b> Linker</span><span><b>b)</b> Compiler</span><span><b>c)</b> Preprocessor directive</span><span><b>d)</b> Loader</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>In the C++ build pipeline (Lecture 6), the <b>compiler</b> translates source code (<code>.cpp</code>) into object code (<code>.obj</code>).</li>
+          <li><span class="ans">b) Compiler</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.7</span><div><pre><code>int x = 12;
+if (5 &lt; x &lt; 10)
+  cout &lt;&lt; "In range";
+else
+  cout &lt;&lt; "Out of range";</code></pre><p>The output is:</p><p class="opts"><span><b>a)</b> In range</span><span><b>b)</b> Out of range</span><span><b>c)</b> No output</span><span><b>d)</b> Error</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>5 &lt; x &lt; 10</code> is evaluated left to right as <code>(5 &lt; x) &lt; 10</code>.</li>
+          <li><code>5 &lt; 12</code> is <b>true</b>, which becomes <b>1</b>.</li>
+          <li><code>1 &lt; 10</code> is <b>true</b>, so the <code>if</code> branch runs and prints <code>In range</code>.</li>
+          <li><span class="ans">a) In range</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.8</span><div><pre><code>int n = (5 + 12 % 5 &gt; 10) ? 30 : 60;</code></pre><p>The value of <code>n</code> is:</p><p class="opts"><span><b>a)</b> 2</span><span><b>b)</b> 60</span><span><b>c)</b> 7</span><span><b>d)</b> 30</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Precedence: <code>%</code> first, then <code>+</code>, then <code>&gt;</code>.</li>
+          <li><code>12 % 5 = 2</code>, then <code>5 + 2 = 7</code>.</li>
+          <li><code>7 &gt; 10</code> is <b>false</b>, so <code>? :</code> picks the second value, <code>60</code>.</li>
+          <li><span class="ans">b) 60</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.9</span><div><pre><code>cout &lt;&lt; rand () % 5 ;</code></pre><p>The output is a random number from:</p><p class="opts"><span><b>a)</b> 1 to 5</span><span><b>b)</b> 1 to 4</span><span><b>c)</b> 0 to 5</span><span><b>d)</b> 0 to 4</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The remainder when dividing any non-negative integer by 5 is always one of <code>0, 1, 2, 3, 4</code>.</li>
+          <li><span class="ans">d) 0 to 4</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.10</span><div><pre><code>int x = 4;
+if (x &gt;= 10);
+  cout &lt;&lt; x ;</code></pre><p>This code contains:</p><p class="opts"><span><b>a)</b> Syntax error</span><span><b>b)</b> Logical error</span><span><b>c)</b> Runtime error</span><span><b>d)</b> No error</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The stray semicolon <code>;</code> after <code>if (x &gt;= 10)</code> ends the <code>if</code> with an empty body.</li>
+          <li>So <code>cout &lt;&lt; x;</code> always runs and prints <code>4</code> even though <code>4 &gt;= 10</code> is false. It compiles and runs, making it a <b>logical error</b> (Lecture 8, slide 23).</li>
+          <li><span class="ans">b) Logical error</span></li></ol></details></div></div></div>
+
+    <h3>Question 2 · Numbering systems &amp; flowchart (15 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2A.1</span><div><p>Solve in binary: $21 - 11$ using 2’s complement [2 marks].</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>$21$ needs 5 magnitude bits ($10101_2$), so use <b>6 bits</b> (1 sign bit + 5 magnitude bits):<br>
+              $+21 = (010101)_2$ and $+11 = (001011)_2$.</li>
+          <li>Find $-11$ by taking the 2’s complement of $(001011)_2$: flip all bits to <code>110100</code>, then add 1 → $(110101)_2$.</li>
+          <li>Add $+21$ and $-11$:<pre><code>   010101   (+21)
++  110101   (-11)
+---------
+ 1 001010   (extra carry out = 1)</code></pre></li>
+          <li>Discard the extra carry bit <code>1</code> (in 2’s complement, a carry out means the result is positive): $(001010)_2 = (1010)_2$.</li>
+          <li>Check in decimal: $8 + 2 = 10 = 21 - 11$ ✓.</li>
+          <li><span class="ans">(001010)₂ = (1010)₂ (= +10)</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2A.2</span><div><p>Convert $(2680)_{10}$ to hexadecimal [2 marks].</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Divide repeatedly by 16 and keep the remainders:</li>
+          <li>$2680 \div 16 = 167$ remainder <b>8</b></li>
+          <li>$167 \div 16 = 10$ remainder <b>7</b></li>
+          <li>$10 \div 16 = 0$ remainder <b>10</b> = <b>A</b></li>
+          <li>Read remainders bottom to top: $(A78)_{16}$. Check: $10(256) + 7(16) + 8 = 2680$ ✓.</li>
+          <li><span class="ans">(A78)₁₆</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2A.3</span><div><p>Convert $(0011111101011010)_2$ to hexadecimal [2 marks].</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Split into 4-bit groups from right to left: <code>0011 | 1111 | 0101 | 1010</code>.</li>
+          <li>Convert each 4-bit group (weights 8-4-2-1):<br>
+              <code>0011</code> = <b>3</b> · <code>1111</code> = 15 = <b>F</b> · <code>0101</code> = <b>5</b> · <code>1010</code> = 10 = <b>A</b>.</li>
+          <li><span class="ans">(3F5A)₁₆</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2B</span><div><p>Draw a <b>flowchart</b> that calculates the average age of all students in a class. The algorithm should stop when <code>age = 0</code> is entered [9 marks].</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>This is a <b>sentinel-controlled</b> loop (sentinel = <code>0</code>). Keep both a running <code>sum</code> and a student <code>count</code>, initialized to 0.</li>
+          <li>Read the first <code>age</code> before the loop, loop while <code>age != 0</code>, add to <code>sum</code>, add 1 to <code>count</code>, and read the next <code>age</code>.</li>
+          <li>After exiting, check <code>count &gt; 0</code> to avoid dividing by zero, then compute <code>avg = sum / count</code> and print it.</li>
+          <li>
+            <svg viewBox="0 0 360 365" style="width:100%;max-width:360px;display:block;margin:8px 0" role="img" aria-label="Flowchart for average age stopping at age = 0">
+              <defs><marker id="arr-2023" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="currentColor"/></marker></defs>
+              <g stroke="currentColor" fill="none" stroke-width="1.5">
+                <rect x="105" y="6" width="84" height="24" rx="12"/>
+                <rect x="75" y="44" width="144" height="24"/>
+                <polygon points="100,82 206,82 194,106 88,106"/>
+                <polygon points="147,122 204,148 147,174 90,148"/>
+                <rect x="75" y="192" width="144" height="24"/>
+                <rect x="75" y="230" width="144" height="24"/>
+                <polygon points="100,268 206,268 194,292 88,292"/>
+                <polygon points="286,122 344,148 286,174 228,148"/>
+                <rect x="226" y="192" width="120" height="24"/>
+                <polygon points="242,232 342,232 330,256 230,256"/>
+                <rect x="248" y="280" width="76" height="24" rx="12"/>
+                <path d="M147 30V42M147 68V80M147 106V120M147 174V190M147 216V228M147 254V266" marker-end="url(#arr-2023)"/>
+                <path d="M204 148H226" marker-end="url(#arr-2023)"/>
+                <path d="M286 174V190M286 216V230M286 256V278" marker-end="url(#arr-2023)"/>
+                <path d="M344 148H354V292H326" marker-end="url(#arr-2023)"/>
+                <path d="M94 280H32V114H143" marker-end="url(#arr-2023)"/>
+              </g>
+              <g fill="currentColor" font-size="11" font-family="var(--mono)" text-anchor="middle">
+                <text x="147" y="22">START</text>
+                <text x="147" y="60">sum = 0, count = 0</text>
+                <text x="147" y="98">Read age</text>
+                <text x="147" y="152">age != 0</text>
+                <text x="147" y="208">sum = sum + age</text>
+                <text x="147" y="246">count = count + 1</text>
+                <text x="147" y="284">Read age</text>
+                <text x="286" y="152">count &gt; 0</text>
+                <text x="286" y="208">avg = sum / count</text>
+                <text x="286" y="248">Print avg</text>
+                <text x="286" y="296">END</text>
+              </g>
+              <g fill="#E7776F" font-size="10.5" font-family="var(--sans)" font-weight="700">
+                <text x="154" y="186">Yes</text>
+                <text x="206" y="142">No</text>
+                <text x="292" y="186">Yes</text>
+                <text x="336" y="142">No</text>
+              </g>
+            </svg>
+          </li>
+          <li><span class="ans">Sentinel loop (age != 0) tracking sum &amp; count, then avg = sum / count</span></li></ol></details></div></div></div>
+
+    <h3>Question 3 · Trace and display the output (10 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.1</span><div><pre><code>int x=15;
+int y = 3 + x/2;
+switch (y)
+{
+  case 5: cout&lt;&lt;"Great";
+  case 10:
+  case 15: cout &lt;&lt; y;
+  case 20: cout &lt;&lt;"!!"; break;
+  default: cout&lt;&lt;"Done";
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>x / 2</code> is integer division: <code>15 / 2 = 7</code> (fractional part dropped).</li>
+          <li><code>y = 3 + 7 = 10</code>.</li>
+          <li><code>switch (10)</code> enters <code>case 10:</code>. With no <code>break;</code>, it falls into <code>case 15:</code> and prints <code>10</code>.</li>
+          <li>Still no <code>break;</code>, so it falls into <code>case 20:</code>, prints <code>!!</code>, and then <code>break;</code> leaves the <code>switch</code>.</li>
+          <li><span class="ans">10!!</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.2</span><div><pre><code>int sum = 0, i=1;
+while (true)
+{
+  sum += pow(i, 2);
+  cout &lt;&lt; sum &lt;&lt; endl;
+  i++;
+  if (i &gt; 3)
+    break;
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>i = 1</code>: <code>sum = 0 + 1² = 1</code> → prints <code>1</code>. <code>i</code> becomes 2 (<code>2 &gt; 3</code> false).</li>
+          <li><code>i = 2</code>: <code>sum = 1 + 2² = 5</code> → prints <code>5</code>. <code>i</code> becomes 3 (<code>3 &gt; 3</code> false).</li>
+          <li><code>i = 3</code>: <code>sum = 5 + 3² = 14</code> → prints <code>14</code>. <code>i</code> becomes 4 (<code>4 &gt; 3</code> true → <code>break</code>).</li>
+          <li>Output:<pre><code>1
+5
+14</code></pre><span class="ans">1 / 5 / 14 (on separate lines)</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.3</span><div><pre><code>int a = 2;
+int b;
+for (b = 3; b &lt; 7; b = b + 2)
+  a += b;
+a = a * 2;
+cout &lt;&lt; "a=" &lt;&lt; a &lt;&lt; " b= " &lt;&lt; b;</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>b = 3</code> (<code>3 &lt; 7</code> true): <code>a = 2 + 3 = 5</code>. Update: <code>b = 5</code>.</li>
+          <li><code>b = 5</code> (<code>5 &lt; 7</code> true): <code>a = 5 + 5 = 10</code>. Update: <code>b = 7</code>.</li>
+          <li><code>b = 7</code> (<code>7 &lt; 7</code> false): loop stops, leaving <code>b = 7</code>.</li>
+          <li><code>a = 10 * 2 = 20</code>.</li>
+          <li>Prints with exact spaces in the strings: <code>a=20 b= 7</code>.</li>
+          <li><span class="ans">a=20 b= 7</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.4</span><div><pre><code>for (int line = 1; line &lt; 4; line++)
+{
+  for (int s = 1; s &lt;= line; s++)
+    cout &lt;&lt; '*';
+  cout &lt;&lt; endl;
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>line = 1</code> → 1 star: <code>*</code></li>
+          <li><code>line = 2</code> → 2 stars: <code>**</code></li>
+          <li><code>line = 3</code> → 3 stars: <code>***</code></li>
+          <li>Output:<pre><code>*
+**
+***</code></pre><span class="ans">* / ** / *** (3 lines)</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.5</span><div><pre><code>int x, y, z;
+y = 19; z = 6;
+x = --y - z--;
+cout &lt;&lt; x &lt;&lt; "\n" &lt;&lt; y &lt;&lt; "\n" &lt;&lt; z;</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>--y</code> (prefix): <code>y</code> becomes <b>18</b>, and <b>18</b> is used.</li>
+          <li><code>z--</code> (postfix): <b>6</b> is used first, then <code>z</code> becomes <b>5</b>.</li>
+          <li><code>x = 18 - 6 = 12</code>.</li>
+          <li>Output:<pre><code>12
+18
+5</code></pre><span class="ans">12 / 18 / 5 (on separate lines)</span></li></ol></details></div></div></div>
+
+    <h3>Question 4 · Write a C++ program (15 marks)</h3>
+    <div class="tq"><div class="tq-h"><span class="tq-n">4</span><div><p>Read the price of items and display the price after discount using the table below, or print that the item has no discount if outside the ranges. Repeat until the user stops.</p>
+      <div class="tablewrap"><table class="cmp grid"><tr><th>Item Price</th><th>Discount %</th></tr><tr><td>5,000 – 9,999</td><td>5%</td></tr><tr><td>10,000 – 14,999</td><td>10%</td></tr><tr><td>15,000 – 25,000</td><td>15%</td></tr></table></div>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Use a <code>do … while</code> loop to repeat while the user enters <code>'y'</code> or <code>'Y'</code>.</li>
+          <li>After a $d\%$ discount, the price is <code>price * (1 - d/100)</code> (i.e. <code>0.95</code>, <code>0.90</code>, or <code>0.85</code>).</li>
+          <li>Complete C++ program:
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+  double price;
+  char more;
+
+  do
+  {
+    cout &lt;&lt; "Enter price:\n";
+    cin &gt;&gt; price;
+
+    if (price &gt;= 5000 &amp;&amp; price &lt;= 9999)
+      cout &lt;&lt; "The item price after discount is : " &lt;&lt; price * 0.95 &lt;&lt; endl;
+    else if (price &gt;= 10000 &amp;&amp; price &lt;= 14999)
+      cout &lt;&lt; "The item price after discount is : " &lt;&lt; price * 0.90 &lt;&lt; endl;
+    else if (price &gt;= 15000 &amp;&amp; price &lt;= 25000)
+      cout &lt;&lt; "The item price after discount is : " &lt;&lt; price * 0.85 &lt;&lt; endl;
+    else
+      cout &lt;&lt; "This item has no Discount" &lt;&lt; endl;
+
+    cout &lt;&lt; "Do you want to enter more items? ";
+    cin &gt;&gt; more;
+  } while (more == 'y' || more == 'Y');
+
+  return 0;
+}</code></pre></li>
+          <li><b>Hand trace on the sample run:</b><br>
+              • <code>7000</code> → <code>7000 * 0.95 = 6650</code> ✓<br>
+              • <code>300</code> → outside table → <code>This item has no Discount</code> ✓<br>
+              • <code>19000</code> → <code>19000 * 0.85 = 16150</code> ✓</li>
+          <li><span class="ans">Verified against all 3 sample items (6650, no discount, 16150)</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2023 · Q4">The prompt text says to print “No discount”, while the sample run prints “This item has no Discount”. Our solution matches the sample run.</div>
+  </section>
+
+  <!-- Jan 2022 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="e-2022">
+    <h2><span class="tn">04</span>Final · January 2022</h2>
+    <span class="src">Exam date 29/1/2022 · 2021–2022 · 50 marks · <a href="https://drive.google.com/file/d/1a5D1D9bBoXa_ItYLKhvXa_pm0ogAR-bH/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · January 2022.</b> No official answers.</div>
+    <p class="exam-about">The scan has a student’s handwritten answers on it. They were <b>not</b> used (some are wrong, e.g. Q1.4).</p>
+
+    <h3>Question 1 · True (T) or False (F) (10 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.1</span><div><p>The control unit manages three operations: Fetch, Decode and Execute.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>In this course (Lecture 1, slide 38), the CPU instruction (machine) cycle has <b>four</b> operations: <b>Fetch, Decode, Execute, and Store</b> — not three.</li>
+          <li><span class="ans">False</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2022 · Q1.1">Some simplified books list a 3-step Fetch–Decode–Execute cycle, while this course and its textbook teach a 4-step machine cycle (Fetch, Decode, Execute, Store). We answer False to match the course.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.2</span><div><p>ROM is a nonvolatile type of memory that contains prerecorded computer start-up instructions.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>ROM keeps its data when power is off (non-volatile) and holds the BIOS start-up instructions.</li>
+          <li><span class="ans">True</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.3</span><div><p>A program may or may not have a <code>main</code> function.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Every C++ program must have exactly one <code>main()</code> function because execution always starts there.</li>
+          <li><span class="ans">False</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.4</span><div><p>Parallel processing is a method in which exact one processor performs operation, resulting in faster processing.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Parallel processing uses <b>two or more processors (or cores)</b> working at the same time, not one processor.</li>
+          <li><span class="ans">False</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.5</span><div><p>A bit is the smallest piece of data a computer can work with.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>A bit (binary digit, 0 or 1) is the smallest unit of data in a computer.</li>
+          <li><span class="ans">True</span></li></ol></details></div></div></div>
+
+    <h3>Question 2 · Complete the following statements (10 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.1</span><div><p>…… bits equal a byte.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>1 byte = 8 bits.</li>
+          <li><span class="ans">8</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.2</span><div><p>The output in the following code is: ……</p><pre><code>void main ()
+{ int x = 76;
+  cout&lt;&lt; 1 + x++;
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>x++</code> is <b>postfix</b>: it uses the current value <b>76</b> first, then increments <code>x</code> to 77 afterwards.</li>
+          <li><code>1 + 76 = 77</code> is printed.</li>
+          <li><span class="ans">77</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Possible error in source" data-where="Jan 2022 · Q2.2">The exam snippet uses <code>void main()</code> without <code>#include &lt;iostream&gt;</code>; modern standard C++ requires <code>int main()</code>.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.3</span><div><p>…… loop executes at least once before testing the condition.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>do … while</code> checks its condition at the end of the body.</li>
+          <li><span class="ans">do … while</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.4</span><div><p>…… is made up of the physical parts of the computer, and includes such components as the system unit, monitor, keyboard, and printer.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The physical components of a computer system are its <b>hardware</b>.</li>
+          <li><span class="ans">Hardware</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.5</span><div><p>…… come in different styles and have varying footprints—the amount of space that the unit uses.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>This is the textbook description of <b>system units</b> (tower, desktop, all-in-one, etc.).</li>
+          <li><span class="ans">System units</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.6</span><div><p>…… is a volatile memory that connects directly with the CPU.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>RAM</b> (Random Access Memory) is primary memory directly accessed by the CPU and loses its contents when power turns off.</li>
+          <li><span class="ans">RAM</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.7</span><div><p>…… is the main character code that converts (letters, numbers, and symbols) into numbers the computer understands.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>ASCII</b> maps English letters, digits, and symbols to numeric codes.</li>
+          <li><span class="ans">ASCII</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.8</span><div><p>…… connects two or more computers to share input/output devices and other resources.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>By definition (Lecture 1), a <b>network</b> connects two or more computers so users can share hardware, software, and data.</li>
+          <li><span class="ans">A network (computer network)</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2022 · Q2.8">“A network” matches the textbook definition word-for-word; some students write NIC (network interface card), which is the hardware card inside one computer that connects it to a network.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.9</span><div><p>…… includes the programs that assist with the proper functioning of the computer.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>System software</b> (OS, drivers, utilities) runs and maintains the computer itself.</li>
+          <li><span class="ans">System software</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.10</span><div><p>A …… is a device that performs the information-processing cycle.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>A <b>computer</b> performs Input → Processing → Output → Storage.</li>
+          <li><span class="ans">computer</span></li></ol></details></div></div></div>
+
+    <h3>Question 3 · Numbering systems (10 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3A</span><div><p>Assume $X = (1010)_2$. Find $2X = (\dots)_2$.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Multiplying a binary number by 2 shifts every bit one place to the left (adds a <code>0</code> at the right), or simply add $1010_2 + 1010_2$.</li>
+          <li>Check in decimal: $X = 8 + 2 = 10$, so $2X = 20 = 16 + 4 = (10100)_2$.</li>
+          <li><span class="ans">(10100)₂</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3B</span><div><p>Add the two unsigned binary numbers: <code>1010101</code> and <code>1101100</code>.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Add bit by bit from right to left (remember $1+1 = 10_2$, $1+1+1 = 11_2$):
+<pre><code>  11111    (carries)
+   1010101   (85)
++  1101100   (108)
+----------
+  11000001   (193)</code></pre></li>
+          <li>Decimal check: $85 + 108 = 193 = 128 + 64 + 1$ ✓.</li>
+          <li><span class="ans">(11000001)₂</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3C</span><div><p>Add the two hexadecimal numbers: $(3A45)_{16}$ and $(2E71)_{16}$.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Add column by column from right to left (carry 1 whenever a column reaches 16):</li>
+          <li>$5 + 1 = 6$ (carry 0)</li>
+          <li>$4 + 7 = 11 = \text{B}$ (carry 0)</li>
+          <li>$\text{A} + \text{E} = 10 + 14 = 24 = 16 + 8$ → write <b>8</b>, carry <b>1</b></li>
+          <li>$3 + 2 + 1 = 6$</li>
+          <li><span class="ans">(68B6)₁₆</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3D</span><div><p>Suppose you use 6 bits to represent signed binary numbers in sign-magnitude. What is the largest (most-positive) number you can represent?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>1 bit is reserved for the sign (<code>0</code> for positive), leaving $6 - 1 = 5$ magnitude bits.</li>
+          <li>Set all 5 magnitude bits to <code>1</code>: <code>011111</code> $= 2^5 - 1 = 16 + 8 + 4 + 2 + 1 = 31$.</li>
+          <li><span class="ans">+31 (binary 011111)</span></li></ol></details></div></div></div>
+
+    <h3>Question 4 · Flowchart, debugging &amp; C++ program (20 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4A</span><div><p>Draw a flowchart that calculates the multiplication of numbers $\{1, 2, \dots, 10\}$ [10 marks].</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Initialize <code>prod = 1</code> (never 0, or the product stays 0!) and counter <code>i = 1</code>.</li>
+          <li>Loop while <code>i &lt;= 10</code>: multiply <code>prod = prod * i</code> and increment <code>i = i + 1</code>.</li>
+          <li>When <code>i &gt; 10</code>, print <code>prod</code> ($10! = 3628800$) and end.</li>
+          <li>
+            <svg viewBox="0 0 340 285" style="width:100%;max-width:340px;display:block;margin:8px 0" role="img" aria-label="Flowchart multiplying 1 to 10">
+              <defs><marker id="arr-2022" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="currentColor"/></marker></defs>
+              <g stroke="currentColor" fill="none" stroke-width="1.5">
+                <rect x="105" y="6" width="84" height="24" rx="12"/>
+                <rect x="85" y="44" width="124" height="24"/>
+                <polygon points="147,86 202,112 147,138 92,112"/>
+                <rect x="82" y="158" width="130" height="24"/>
+                <rect x="95" y="198" width="104" height="24"/>
+                <polygon points="232,100 328,100 316,124 220,124"/>
+                <rect x="236" y="158" width="76" height="24" rx="12"/>
+                <path d="M147 30V42M147 68V84M147 138V156M147 182V196" marker-end="url(#arr-2022)"/>
+                <path d="M202 112H224" marker-end="url(#arr-2022)"/>
+                <path d="M274 124V156" marker-end="url(#arr-2022)"/>
+                <path d="M147 222V242H36V76H143" marker-end="url(#arr-2022)"/>
+              </g>
+              <g fill="currentColor" font-size="11" font-family="var(--mono)" text-anchor="middle">
+                <text x="147" y="22">START</text>
+                <text x="147" y="60">prod = 1, i = 1</text>
+                <text x="147" y="116">i &lt;= 10</text>
+                <text x="147" y="174">prod = prod * i</text>
+                <text x="147" y="214">i = i + 1</text>
+                <text x="274" y="116">Print prod</text>
+                <text x="274" y="174">END</text>
+              </g>
+              <g fill="#E7776F" font-size="10.5" font-family="var(--sans)" font-weight="700">
+                <text x="154" y="151">Yes</text>
+                <text x="204" y="106">No</text>
+              </g>
+            </svg>
+          </li>
+          <li><span class="ans">Counter loop from i = 1 to 10 with prod = 1</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4B</span><div><p>The following program has many syntax errors. Enumerate the errors then rewrite the program after correction [5 marks].</p>
+<pre><code>Void Main(
+{ float w
+cout "Enter your weight in pounds ";
+cin[weight];
+cout('Your weight in kilograms is , weight * 0.45359237);
+}</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>Errors found:</b><br>
+              1. Missing <code>#include &lt;iostream&gt;</code> and <code>using namespace std;</code>.<br>
+              2. <code>Void Main(</code> — C++ is case-sensitive: should be <code>int main()</code> (with lowercase and a closing <code>)</code>).<br>
+              3. <code>float w</code> — missing semicolon <code>;</code>, and the variable name does not match <code>weight</code> used later (should be <code>float weight;</code>).<br>
+              4. <code>cout "Enter ...";</code> — missing insertion operator <code>&lt;&lt;</code>.<br>
+              5. <code>cin[weight];</code> — wrong brackets and missing extraction operator <code>&gt;&gt;</code> (should be <code>cin &gt;&gt; weight;</code>).<br>
+              6. <code>cout('Your ... , weight * ...);</code> — uses parentheses instead of <code>&lt;&lt;</code>, uses a single quote <code>'</code> instead of double quotes <code>"..."</code> (and never closes the quote), and uses a comma <code>,</code> instead of <code>&lt;&lt;</code>.</li>
+          <li><b>Corrected program:</b>
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+  float weight;
+  cout &lt;&lt; "Enter your weight in pounds ";
+  cin &gt;&gt; weight;
+  cout &lt;&lt; "Your weight in kilograms is " &lt;&lt; weight * 0.45359237 &lt;&lt; endl;
+  return 0;
+}</code></pre></li>
+          <li><span class="ans">6 error groups listed and full corrected program above</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4C</span><div><p>A thief chooses 3 antiques. Generate each item’s weight randomly between 2 and 10 kg and its price randomly between 1 and 1000 pounds, then display each item and the sums matching the sample output [5 marks]:</p>
+<pre><code>item 1 : weight= 5   price= 887
+item 2 : weight= 9   price= 916
+item 3 : weight= 5   price= 336
+
+the sum of weights for the three items are = 19  Kilograms
+the sum of prices for the three items are = 2139  Pounds</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>To generate a random integer in $[a, b]$ inclusive, use <code>a + rand() % (b - a + 1)</code>:</li>
+          <li>Weight in $[2, 10]$: <code>2 + rand() % 9</code> (since <code>rand() % 9</code> gives 0–8, plus 2 gives 2–10).</li>
+          <li>Price in $[1, 1000]$: <code>1 + rand() % 1000</code> (gives 1–1000).</li>
+          <li>Complete C++ program:
+<pre><code>#include &lt;iostream&gt;
+#include &lt;cstdlib&gt;
+#include &lt;ctime&gt;
+using namespace std;
+
+int main()
+{
+  srand(time(0));
+  int weight, price;
+  int sumWeight = 0, sumPrice = 0;
+
+  for (int i = 1; i &lt;= 3; i++)
+  {
+    weight = 2 + rand() % 9;
+    price = 1 + rand() % 1000;
+    sumWeight += weight;
+    sumPrice += price;
+    cout &lt;&lt; "item " &lt;&lt; i &lt;&lt; " : weight= " &lt;&lt; weight &lt;&lt; "   price= " &lt;&lt; price &lt;&lt; endl;
+  }
+
+  cout &lt;&lt; "\nthe sum of weights for the three items are = " &lt;&lt; sumWeight &lt;&lt; "  Kilograms\n";
+  cout &lt;&lt; "the sum of prices for the three items are = " &lt;&lt; sumPrice &lt;&lt; "  Pounds\n";
+  return 0;
+}</code></pre></li>
+          <li><span class="ans">Loop 1..3 · weight = 2 + rand() % 9 · price = 1 + rand() % 1000</span></li></ol></details></div></div></div>
+  </section>
+
+  <!-- Mar 2021 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="e-2021">
+    <h2><span class="tn">05</span>Final · March 2021</h2>
+    <span class="src">Exam date 14/3/2021 · 2020–2021 · 50 marks · <a href="https://drive.google.com/file/d/1n6eaYx0vPxnjY22WcZ3rtn9iJD-eUygc/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · March 2021.</b> No official answers.</div>
+    <p class="exam-about">This older exam draws a few terminology questions from the earlier textbook (<i>Computers Are Your Future</i>) that are not in the 2026 Lecture 1 slides.</p>
+
+    <h3>Question 1 · Choose the right answer (20 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.1</span><div><p>The use of computers and computer programs to replace teachers and the time-place limitations of learning is called e-education.</p><p class="opts"><span><b>A)</b> True</span><span><b>B)</b> False</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>In the course textbook (<i>Computers Are Your Future</i>), that definition belongs to <b>e-learning</b> (not “e-education”).</li>
+          <li><span class="ans">B) False</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Mar 2021 · Q1.1">This exact T/F item comes from the old textbook test bank swapping “e-learning” with “e-education”. It is not in the current Lecture 1 slides.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.2</span><div><p>The programs that enable a computer to work properly are known as windows software.</p><p class="opts"><span><b>A)</b> True</span><span><b>B)</b> False</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Those programs are called <b>system software</b>. Windows is just one example of an operating system.</li>
+          <li><span class="ans">B) False</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.3</span><div><p>The CPU:</p><p class="opts"><span><b>A)</b> plays a minimal role in processing data.</span><span><b>B)</b> is a fairly simple device.</span><span><b>C)</b> is different from a microprocessor.</span><span><b>D)</b> is an integrated chip capable of processing signals.</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>A, B, and C are all false: the CPU is the main, complex processor and is also called the microprocessor.</li>
+          <li>D correctly describes the CPU as an integrated chip that processes signals/instructions.</li>
+          <li><span class="ans">D) is an integrated chip capable of processing signals.</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.4</span><div><p>$(11101000111010001)_2$ equals…</p><p class="opts"><span><b>A)</b> $(1D1D1)_{16}$</span><span><b>B)</b> $(1E8E)_{16}$</span><span><b>C)</b> $(E8E1)_{16}$</span><span><b>D)</b> $(D1D11)_{16}$</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Group the 17 bits in 4s from <b>right to left</b>, padding the left with zeros: <code>0001 | 1101 | 0001 | 1101 | 0001</code>.</li>
+          <li>Convert each group: <code>0001</code> = <b>1</b>, <code>1101</code> = 13 = <b>D</b>, <code>0001</code> = <b>1</b>, <code>1101</code> = <b>D</b>, <code>0001</code> = <b>1</b>.</li>
+          <li><span class="ans">A) (1D1D1)₁₆</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.5</span><div><p>$(0111.101)_2 = (\dots)_{10}$</p><p class="opts"><span><b>A)</b> 7.14</span><span><b>B)</b> 7.75</span><span><b>C)</b> 7.875</span><span><b>D)</b> 7.625</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Integer part <code>0111</code> $= 4 + 2 + 1 = 7$.</li>
+          <li>Fraction part <code>.101</code> $= 1(2^{-1}) + 0(2^{-2}) + 1(2^{-3}) = 0.5 + 0 + 0.125 = 0.625$.</li>
+          <li>Total $= 7 + 0.625 = 7.625$.</li>
+          <li><span class="ans">D) 7.625</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.6</span><div><p>Result of $DD_{16} + 7_{10}$:</p><p class="opts"><span><b>A)</b> $(11100100)_2$</span><span><b>B)</b> $(4E)_{16}$</span><span><b>C)</b> $(B1)_{16}$</span><span><b>D)</b> $(225)_{10}$</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Convert $DD_{16}$ to decimal: $13 \times 16 + 13 = 208 + 13 = 221$.</li>
+          <li>Add 7: $221 + 7 = 228_{10}$.</li>
+          <li>Convert $228$ to binary: $228 = 128 + 64 + 32 + 4 = (11100100)_2$ (which is $E4_{16}$).</li>
+          <li><span class="ans">A) (11100100)₂</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.7</span><div><p>Using sign-magnitude, <code>1001</code> represents:</p><p class="opts"><span><b>A)</b> 1</span><span><b>B)</b> −1</span><span><b>C)</b> 9</span><span><b>D)</b> −9</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Leftmost bit <code>1</code> = negative sign (<code>−</code>).</li>
+          <li>Remaining 3 bits <code>001</code> = magnitude 1. Together: $-1$.</li>
+          <li><span class="ans">B) −1</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.8</span><div><p>In a 4-bit computer, the 2’s complement representation of $(\dots)$ is <code>(1011)</code>:</p><p class="opts"><span><b>A)</b> 10</span><span><b>B)</b> −5</span><span><b>C)</b> −3</span><span><b>D)</b> −11</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The leading bit is <code>1</code>, so the number is negative.</li>
+          <li>Take 2’s complement to find the magnitude: flip <code>0100</code>, add 1 → <code>0101</code> $= 5$.</li>
+          <li>Check by signed weights: $-8 + 0 + 2 + 1 = -5$.</li>
+          <li><span class="ans">B) −5</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.9</span><div><p>$(50)_{10} = (\dots)$</p><p class="opts"><span><b>A)</b> $(21)_7$</span><span><b>B)</b> $(26)_8$</span><span><b>C)</b> $(12)_7$</span><span><b>D)</b> $(62)_8$</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Convert 50 to octal (base 8): $50 \div 8 = 6$ remainder <b>2</b>; $6 \div 8 = 0$ remainder <b>6</b> → $(62)_8$.</li>
+          <li>Check: $6 \times 8 + 2 = 50$ ✓.</li>
+          <li><span class="ans">D) (62)₈</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.10</span><div><p>$(584)_{16} + (917)_{16} = (\dots)_{16}$</p><p class="opts"><span><b>A)</b> 9EB</span><span><b>B)</b> E9B</span><span><b>C)</b> B9E</span><span><b>D)</b> EB9</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Add right to left: $4 + 7 = 11 = \text{B}$, $8 + 1 = 9$, $5 + 9 = 14 = \text{E}$ (no carries).</li>
+          <li><span class="ans">B) E9B</span></li></ol></details></div></div></div>
+
+    <h3>Question 2 · Complete the following (5 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.1</span><div><p>A CPU’s word size is important because it determines which …… the CPU can use.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>From the course textbook (<i>Computers Are Your Future</i>): word size (e.g. 32-bit vs 64-bit) determines which <b>operating systems</b> (and software) the CPU can use.</li>
+          <li><span class="ans">operating systems (or software)</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Mar 2021 · Q2.1">Old textbook fill-in-the-blank (<i>Computers Are Your Future</i>); not covered in the current 2026 slides.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.2</span><div><p>…… is an example of a volatile memory that directly receives data from user through input devices.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>RAM</b> (Random Access Memory / main memory) is volatile primary memory where input data is held for processing.</li>
+          <li><span class="ans">RAM</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.3</span><div><p>The expression <code>11%4</code> evaluates to ……</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>$11 = 2 \times 4 + 3$, so the remainder is 3.</li>
+          <li><span class="ans">3</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.4</span><div><p>Convert the mathematical formula $\dfrac{3x + y}{z + 2}$ to a C++ expression.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Write <code>*</code> explicitly for $3x$, and wrap both numerator and denominator in parentheses so <code>/</code> divides the whole top by the whole bottom.</li>
+          <li><span class="ans">(3 * x + y) / (z + 2)</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.5</span><div><p>In C++, when <code>x = 17</code>, the expression <code>(4&lt;x&lt;15)</code> evaluates to ……</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Grouped left to right: <code>(4 &lt; 17) &lt; 15</code>.</li>
+          <li><code>4 &lt; 17</code> is <code>true</code> (= <code>1</code>), and <code>1 &lt; 15</code> is <b>true</b> (printed as <code>1</code>).</li>
+          <li><span class="ans">true (1)</span></li></ol></details></div></div></div>
+
+    <h3>Question 3 · Flowchart (5 marks)</h3>
+    <div class="tq"><div class="tq-h"><span class="tq-n">3</span><div><p>Assuming there are $7.481$ gallons in a cubic foot, draw a flowchart that asks the user for a number of gallons and displays the equivalent in cubic feet. Repeat 10 times per day; when run times exceed 10, output <code>"daily conversion exceeds limit"</code>.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Since $1\text{ cubic foot} = 7.481\text{ gallons}$, divide: <code>cubicFeet = gallons / 7.481</code>.</li>
+          <li>Use a counter <code>count = 1</code> with condition <code>count &lt;= 10</code>; once false (exceeds 10), print the limit message and stop.</li>
+          <li>
+            <svg viewBox="0 0 360 325" style="width:100%;max-width:360px;display:block;margin:8px 0" role="img" aria-label="Flowchart converting gallons to cubic feet 10 times">
+              <defs><marker id="arr-2021" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="currentColor"/></marker></defs>
+              <g stroke="currentColor" fill="none" stroke-width="1.5">
+                <rect x="92" y="6" width="84" height="24" rx="12"/>
+                <rect x="86" y="42" width="96" height="24"/>
+                <polygon points="134,82 190,108 134,134 78,108"/>
+                <polygon points="82,152 198,152 186,176 70,176"/>
+                <rect x="46" y="192" width="176" height="24"/>
+                <polygon points="82,232 198,232 186,256 70,256"/>
+                <rect x="76" y="272" width="116" height="24"/>
+                <polygon points="222,92 356,92 344,126 210,126"/>
+                <rect x="246" y="152" width="76" height="24" rx="12"/>
+                <path d="M134 30V40M134 66V80M134 134V150M134 176V190M134 216V230M134 256V270" marker-end="url(#arr-2021)"/>
+                <path d="M190 108H214" marker-end="url(#arr-2021)"/>
+                <path d="M284 126V150" marker-end="url(#arr-2021)"/>
+                <path d="M134 296V312H24V74H130" marker-end="url(#arr-2021)"/>
+              </g>
+              <g fill="currentColor" font-size="10.5" font-family="var(--mono)" text-anchor="middle">
+                <text x="134" y="22">START</text>
+                <text x="134" y="58">count = 1</text>
+                <text x="134" y="112">count &lt;= 10</text>
+                <text x="134" y="168">Read gallons</text>
+                <text x="134" y="208">cf = gallons / 7.481</text>
+                <text x="134" y="248">Print cf</text>
+                <text x="134" y="288">count = count + 1</text>
+                <text x="284" y="106">Print "daily conversion</text>
+                <text x="284" y="119">exceeds limit"</text>
+                <text x="284" y="168">END</text>
+              </g>
+              <g fill="#E7776F" font-size="10.5" font-family="var(--sans)" font-weight="700">
+                <text x="141" y="146">Yes</text>
+                <text x="192" y="102">No</text>
+              </g>
+            </svg>
+          </li>
+          <li><span class="ans">Counter loop 1..10 converting gallons / 7.481, then limit message</span></li></ol></details></div></div></div>
+
+    <h3>Question 4 · Write C++ programs (20 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.1</span><div><p>Write a program that checks student attendance. The user enters <code>numAttend</code>, total lectures <code>numLecture = 13</code>, and required attendance is <b>75% or more</b>. If below 75%, tell the student they are not permitted to enter the final exam and must withdraw; otherwise, they can enter the exam.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Watch out for integer division: cast to <code>double</code> (or multiply by <code>100.0</code> first) so <code>numAttend / 13</code> does not truncate to 0.</li>
+          <li>Check: $75\%$ of 13 is $9.75$, so 10 or more lectures passes and 9 or fewer fails.</li>
+          <li>Complete C++ program:
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+  int numAttend;
+  const int numLecture = 13;
+
+  cout &lt;&lt; "Enter number of lectures attended: ";
+  cin &gt;&gt; numAttend;
+
+  double percentage = (double)numAttend / numLecture * 100.0;
+
+  if (percentage &lt; 75.0)
+    cout &lt;&lt; "Not permitted to enter the final exam. Withdraw the course." &lt;&lt; endl;
+  else
+    cout &lt;&lt; "Permitted to enter the final exam." &lt;&lt; endl;
+
+  return 0;
+}</code></pre></li>
+          <li><b>Hand trace:</b> <code>numAttend = 9</code> → <code>69.23% &lt; 75%</code> (withdraw). <code>numAttend = 10</code> → <code>76.92% &gt;= 75%</code> (permitted).</li>
+          <li><span class="ans">Uses floating-point percentage = (double)numAttend / 13 * 100.0</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.2</span><div><p>Write a program that generates the following table using <b>a single <code>cout</code></b> statement for all output:</p>
+<pre><code>2000  135
+2001  7290
+2002  1130
+2003  1620</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Use <code>\t</code> (tab) or spaces between columns and <code>\n</code> for each new line, all inside one <code>cout</code> statement:
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+  cout &lt;&lt; "2000\t135\n"
+       &lt;&lt; "2001\t7290\n"
+       &lt;&lt; "2002\t1130\n"
+       &lt;&lt; "2003\t1620\n";
+  return 0;
+}</code></pre></li>
+          <li><span class="ans">Single cout statement with \t and \n</span></li></ol></details></div></div></div>
+  </section>
+
+  <!-- Jan 2020 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="e-2020">
+    <h2><span class="tn">06</span>Final · January 2020</h2>
+    <span class="src">Exam date 5/1/2020 · 2019–2020 (CIS160) · 50 marks · <a href="https://drive.google.com/file/d/1ARe6gzPdxBhDkfY2qesq9OitTQbjSdhV/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · January 2020.</b> No official answers.</div>
+
+    <h3>Question 1 · True or False, and correct the wrong statements (10 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.1</span><div><p>Because the CPU needs to manage multiple requests, it uses memory chips to store program instructions and data.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The CPU keeps active instructions and data in memory chips (RAM / cache) so it can fetch them quickly.</li>
+          <li><span class="ans">True</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.2</span><div><p>The most commonly used output devices are monitors and keyboards.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>A keyboard is an <b>input</b> device, not an output device.</li>
+          <li><b>Correction:</b> The most commonly used output devices are <b>monitors and printers</b> (or speakers).</li>
+          <li><span class="ans">False · Correction: monitors and printers</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.3</span><div><p>A speaker is one example of an input device.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Speakers play sound out to the user, so they are <b>output</b> devices.</li>
+          <li><b>Correction:</b> A speaker is an <b>output</b> device (or: a <b>microphone</b> is an audio input device).</li>
+          <li><span class="ans">False · Correction: output device</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.4</span><div><p>Network is a group of two or more computer systems that are connected.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Matches the definition of a computer network (Lecture 1).</li>
+          <li><span class="ans">True</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.5</span><div><p>Automation is the replacement of human workers by machines.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Standard definition of automation in the course textbook.</li>
+          <li><span class="ans">True</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.6</span><div><p>A hardware element of the system unit, which houses the electronic components used to connect a computer to a network, is known as a network interface card.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>A Network Interface Card (NIC) connects a computer to a network (Lecture 1).</li>
+          <li><span class="ans">True</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.7</span><div><p>The motherboard contains the CPU.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The CPU plugs into the CPU socket on the motherboard (Lecture 1).</li>
+          <li><span class="ans">True</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.8</span><div><p>There is no difference between RAM and HardDisk.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>Correction:</b> RAM is fast, <b>volatile primary memory</b> directly accessed by the CPU (erased at power-off); a hard disk is slower, <b>non-volatile secondary storage</b> that keeps data permanently.</li>
+          <li><span class="ans">False · Correction: RAM is volatile primary memory; HardDisk is non-volatile secondary storage</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.9</span><div><p>ASCII is the character code that represents most of the world’s languages.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>ASCII only represents English letters, digits, and basic symbols (128 or 256 characters).</li>
+          <li><b>Correction:</b> <b>Unicode</b> is the character code that represents most of the world’s languages.</li>
+          <li><span class="ans">False · Correction: Unicode</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">1.10</span><div><p>Decode phase executes a specific operation such as adding two.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Decode translates/interprets the instruction; the <b>Execute</b> phase actually performs the operation.</li>
+          <li><b>Correction:</b> The <b>Execute</b> phase executes a specific operation such as adding two numbers.</li>
+          <li><span class="ans">False · Correction: Execute phase</span></li></ol></details></div></div></div>
+
+    <h3>Question 2 · Numbering systems &amp; data representation (15 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.1</span><div><p>$(1101.1011)_2 = (\dots)_{10}$?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Integer part <code>1101</code> $= 8 + 4 + 0 + 1 = 13$.</li>
+          <li>Fraction part <code>.1011</code> $= 1(2^{-1}) + 0(2^{-2}) + 1(2^{-3}) + 1(2^{-4}) = 0.5 + 0 + 0.125 + 0.0625 = 0.6875$.</li>
+          <li>Total $= 13.6875$.</li>
+          <li><span class="ans">13.6875</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.2</span><div><p>Add the two unsigned binary numbers: <code>1010101</code> and <code>1101100</code>.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Same addition as Final 2022 Q3B:
+<pre><code>  11111    (carries)
+   1010101   (85)
++  1101100   (108)
+----------
+  11000001   (193)</code></pre></li>
+          <li><span class="ans">(11000001)₂</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.3</span><div><p>Add the two hexadecimal numbers: $(3A45)_{16}$ and $(2E71)_{16}$.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Right to left: $5+1=6$, $4+7=11=\text{B}$, $\text{A}+\text{E}=24=16+8$ (write 8, carry 1), $3+2+1=6$.</li>
+          <li><span class="ans">(68B6)₁₆</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.4</span><div><p>How many bytes are needed to store the word <code>"Hello"</code> in ASCII and in Unicode?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>"Hello"</code> has <b>5 characters</b>.</li>
+          <li><b>ASCII:</b> 1 byte per character → $5 \times 1 = 5$ bytes.</li>
+          <li><b>Unicode</b> (classic 16-bit / UTF-16 course rule): 2 bytes per character → $5 \times 2 = 10$ bytes.</li>
+          <li><span class="ans">ASCII: 5 bytes · Unicode: 10 bytes</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2020 · Q2.4">In modern UTF-8, English letters take 1 byte each (5 bytes), while UTF-16 (the 2-byte Unicode definition taught in introductory CS textbooks) takes 10 bytes.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">2.5</span><div><p>A 4-bit computer stores <code>1011</code>. Find its decimal value as: $X$ (unsigned), $Y$ (sign-magnitude), and $Z$ (2’s complement).</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><b>Unsigned ($X$):</b> $8 + 0 + 2 + 1 = 11$.</li>
+          <li><b>Sign-magnitude ($Y$):</b> sign bit <code>1</code> (−), magnitude <code>011</code> ($3$) → $-3$.</li>
+          <li><b>2’s complement ($Z$):</b> leading bit <code>1</code> (negative); flip <code>0100</code> + 1 = <code>0101</code> ($5$) → $-5$ (check: $-8 + 2 + 1 = -5$).</li>
+          <li><span class="ans">X = 11 · Y = −3 · Z = −5</span></li></ol></details></div></div></div>
+
+    <h3>Question 3 · Flowchart &amp; C++ program (15 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.1</span><div><p>Design a <b>flowchart</b> for a program that calculates and prints the product of the odd positive integers smaller than 100.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Start with <code>prod = 1</code> and the first odd positive integer <code>i = 1</code>.</li>
+          <li>While <code>i &lt; 100</code>, multiply <code>prod = prod * i</code> and step by 2 (<code>i = i + 2</code>) so <code>i</code> takes 1, 3, 5, …, 99.</li>
+          <li>When <code>i &gt;= 100</code>, print <code>prod</code> and end.</li>
+          <li>
+            <svg viewBox="0 0 340 285" style="width:100%;max-width:340px;display:block;margin:8px 0" role="img" aria-label="Flowchart for product of odd positive integers less than 100">
+              <defs><marker id="arr-2020" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L10 5L0 9Z" fill="currentColor"/></marker></defs>
+              <g stroke="currentColor" fill="none" stroke-width="1.5">
+                <rect x="105" y="6" width="84" height="24" rx="12"/>
+                <rect x="85" y="44" width="124" height="24"/>
+                <polygon points="147,86 202,112 147,138 92,112"/>
+                <rect x="82" y="158" width="130" height="24"/>
+                <rect x="95" y="198" width="104" height="24"/>
+                <polygon points="232,100 328,100 316,124 220,124"/>
+                <rect x="236" y="158" width="76" height="24" rx="12"/>
+                <path d="M147 30V42M147 68V84M147 138V156M147 182V196" marker-end="url(#arr-2020)"/>
+                <path d="M202 112H224" marker-end="url(#arr-2020)"/>
+                <path d="M274 124V156" marker-end="url(#arr-2020)"/>
+                <path d="M147 222V242H36V76H143" marker-end="url(#arr-2020)"/>
+              </g>
+              <g fill="currentColor" font-size="11" font-family="var(--mono)" text-anchor="middle">
+                <text x="147" y="22">START</text>
+                <text x="147" y="60">prod = 1, i = 1</text>
+                <text x="147" y="116">i &lt; 100</text>
+                <text x="147" y="174">prod = prod * i</text>
+                <text x="147" y="214">i = i + 2</text>
+                <text x="274" y="116">Print prod</text>
+                <text x="274" y="174">END</text>
+              </g>
+              <g fill="#E7776F" font-size="10.5" font-family="var(--sans)" font-weight="700">
+                <text x="154" y="151">Yes</text>
+                <text x="204" y="106">No</text>
+              </g>
+            </svg>
+          </li>
+          <li><span class="ans">Loop i = 1 to 99 stepping by +2, multiplying into prod</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">3.2</span><div><p>Write a C++ program that reads a positive integer and prints all factorial numbers smaller than it. Sample run:</p>
+<pre><code>Enter a positive integer: 1000
+Factorial numbers &lt; 1000:
+1, 2, 6, 24, 120, 720</code></pre>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Generate factorials one by one: $1! = 1$, $2! = 2$, $3! = 6$, $4! = 24$, … using <code>fact *= i</code>.</li>
+          <li>Keep looping while <code>fact &lt; limit</code>. Print <code>", "</code> before every number after the first so there is no trailing comma.</li>
+          <li>Complete C++ program:
+<pre><code>#include &lt;iostream&gt;
+using namespace std;
+
+int main()
+{
+  int limit;
+  cout &lt;&lt; "Enter a positive integer: ";
+  cin &gt;&gt; limit;
+
+  cout &lt;&lt; "Factorial numbers &lt; " &lt;&lt; limit &lt;&lt; ":\n";
+  long long fact = 1;
+  int i = 1;
+  while (fact &lt; limit)
+  {
+    if (i &gt; 1)
+      cout &lt;&lt; ", ";
+    cout &lt;&lt; fact;
+    i++;
+    fact *= i;
+  }
+  cout &lt;&lt; endl;
+  return 0;
+}</code></pre></li>
+          <li><b>Hand trace for <code>limit = 1000</code>:</b> <code>i=1</code> prints <code>1</code> (next <code>fact=2</code>) → <code>, 2</code> (next 6) → <code>, 6</code> (next 24) → <code>, 24</code> (next 120) → <code>, 120</code> (next 720) → <code>, 720</code> (next 5040, stops because <code>5040 &lt; 1000</code> is false).</li>
+          <li><span class="ans">Verified: 1, 2, 6, 24, 120, 720</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Jan 2020 · Q3.2">The prompt says “up to the input integer”, while the sample run prints <code>Factorial numbers &lt; 1000:</code> (strictly less). Our loop uses <code>fact &lt; limit</code> to match the sample run.</div>
+
+    <h3>Question 4 · Choose the correct answer (10 marks)</h3>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.1</span><div><p>Which of the following can be used as an identifier?</p><p class="opts"><span><b>a)</b> <code>4scores</code></span><span><b>b)</b> <code>"xYz"</code></span><span><b>c)</b> <code>Price-Products</code></span><span><b>d)</b> <code>_myValue</code></span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>4scores</code> starts with a digit; <code>"xYz"</code> has quotes; <code>Price-Products</code> has a hyphen. Only <code>_myValue</code> is valid.</li>
+          <li><span class="ans">d) <code>_myValue</code></span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.2</span><div><p>Based on the …… of a variable, the operating system allocates memory.</p><p class="opts"><span><b>a)</b> identifier</span><span><b>b)</b> type</span><span><b>c)</b> scope</span><span><b>d)</b> All of the above</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>The <b>data type</b> (e.g. <code>char</code> = 1 byte, <code>int</code> = 4 bytes, <code>double</code> = 8 bytes) determines how much memory is reserved.</li>
+          <li><span class="ans">b) type</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.3</span><div><p>Which of the following is a syntax error?</p><p class="opts"><span><b>a)</b> Infinite loop</span><span><b>b)</b> Missing braces</span><span><b>c)</b> Integer division</span><span><b>d)</b> Division by zero</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Missing braces breaks C++ syntax and stops compilation. (Infinite loop and integer division are logic errors; division by zero is a runtime error.)</li>
+          <li><span class="ans">b) Missing braces</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.4</span><div><pre><code>int x=7, y=10;
+cout&lt;&lt; (x&gt;y);</code></pre><p>The output will be:</p><p class="opts"><span><b>a)</b> (x&gt;y)</span><span><b>b)</b> 7&gt;10</span><span><b>c)</b> 1</span><span><b>d)</b> 0</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>7 &gt; 10</code> is <code>false</code>, and <code>cout</code> prints <code>false</code> as <code>0</code>.</li>
+          <li><span class="ans">d) 0</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.5</span><div><pre><code>int x=2, y=3, z=4;
+x *= z ++ + ++ y;</code></pre><p>What are the values of <code>x</code>, <code>y</code> and <code>z</code> after executing these statements?</p><p class="opts"><span><b>a)</b> x = 16, y = 4, z = 5</span><span><b>b)</b> x = 16, y = 4, z = 4</span><span><b>c)</b> x = 14, y = 3, z = 4</span><span><b>d)</b> x = 18, y = 4, z = 5</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>z++</code> (postfix): uses <b>4</b>, then <code>z</code> becomes <b>5</b>.</li>
+          <li><code>++y</code> (prefix): <code>y</code> becomes <b>4</b>, then uses <b>4</b>.</li>
+          <li>Right side: <code>4 + 4 = 8</code>. Then <code>x = 2 * 8 = 16</code>.</li>
+          <li><span class="ans">a) x = 16, y = 4, z = 5</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.6</span><div><pre><code>int n=15;
+if (n%5 !=0);
+  cout&lt;&lt; n &lt;&lt; "is not divisible by 5";</code></pre><p>The output is:</p><p class="opts"><span><b>a)</b> 15 is not divisible by 5.</span><span><b>b)</b> n is not divisible by 5.</span><span><b>c)</b> No output.</span><span><b>d)</b> Syntax error</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Look at the semicolon <code>;</code> right after <code>if (n%5 != 0)</code>: it ends the <code>if</code> with an empty body!</li>
+          <li>So the <code>cout</code> line is <b>not</b> inside the <code>if</code> and always runs, printing <code>15is not divisible by 5</code>.</li>
+          <li><span class="ans">a) 15 is not divisible by 5.</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Possible error in source" data-where="Jan 2020 · Q4.6">The string literal has no leading space and no full stop, so the literal output is <code>15is not divisible by 5</code>; option (a) is clearly the intended choice.</div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.7</span><div><pre><code>bool s = 37 % 50 &lt;= 0;
+int x= 2;
+if (s)
+if (x&gt;0)
+cout &lt;&lt; "Great";
+else
+cout &lt;&lt; "News";</code></pre><p>This code displays:</p><p class="opts"><span><b>a)</b> Great News</span><span><b>b)</b> News</span><span><b>c)</b> Great</span><span><b>d)</b> No output</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>37 % 50 = 37</code> (since 37 is smaller than 50). Then <code>37 &lt;= 0</code> is <b>false</b>, so <code>s = false</code>.</li>
+          <li><b>Dangling-else rule</b> (Lecture 8, slide 23): <code>else</code> always pairs with the <b>nearest</b> <code>if</code> before it (<code>if (x &gt; 0)</code>), not the outer <code>if (s)</code>.</li>
+          <li>Because <code>s</code> is <code>false</code>, the entire inner <code>if … else</code> is skipped and nothing is printed.</li>
+          <li><span class="ans">d) No output</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.8</span><div><pre><code>int x= 5+18%8;
+switch (x){
+case 0: cout&lt;&lt;x;
+case 7:
+case 10: cout&lt;&lt;"x";
+case 15: cout&lt;&lt;"\?"; break;
+default: cout&lt;&lt;"Done";
+}</code></pre><p>This code displays:</p><p class="opts"><span><b>a)</b> Done</span><span><b>b)</b> 0</span><span><b>c)</b> x?</span><span><b>d)</b> None of the above</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>18 % 8 = 2</code>, so <code>x = 5 + 2 = 7</code>.</li>
+          <li><code>switch (7)</code> jumps to <code>case 7:</code>, which has no code and no <code>break</code>, so it falls into <code>case 10:</code> and prints the literal character <code>x</code> (it is in quotes!).</li>
+          <li>Still no <code>break</code>, so it falls into <code>case 15:</code>, prints <code>\?</code> (which outputs <code>?</code>), and hits <code>break;</code>.</li>
+          <li><span class="ans">c) x?</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.9</span><div><pre><code>int x = 11;
+cout &lt;&lt; (2&lt;x&lt;10 ? x-- : x /= 2) ;</code></pre><p>This code displays:</p><p class="opts"><span><b>a)</b> 10</span><span><b>b)</b> 11</span><span><b>c)</b> 5.5</span><span><b>d)</b> 5</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>2 &lt; x &lt; 10</code> groups as <code>(2 &lt; 11) &lt; 10</code> → <code>1 &lt; 10</code> → <b>true</b>.</li>
+          <li>So the ternary operator runs the true branch <code>x--</code> (and never runs <code>x /= 2</code>).</li>
+          <li><code>x--</code> is <b>postfix</b>: it returns the old value <b>11</b> (which <code>cout</code> prints) and decrements <code>x</code> to 10 afterwards.</li>
+          <li><span class="ans">b) 11</span></li></ol></details></div></div></div>
+
+    <div class="tq"><div class="tq-h"><span class="tq-n">4.10</span><div><pre><code>int x = 1/2;
+if (x = 1)
+cout &lt;&lt;"Well ";
+cout &lt;&lt;"Done ";</code></pre><p>This code displays:</p><p class="opts"><span><b>a)</b> Well</span><span><b>b)</b> Done</span><span><b>c)</b> Well Done</span><span><b>d)</b> Syntax error</span></p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li><code>1 / 2</code> is integer division = <code>0</code>, so <code>x</code> starts at 0.</li>
+          <li><code>if (x = 1)</code> is an assignment (single <code>=</code>): it sets <code>x</code> to 1, and 1 is <b>true</b>, so <code>Well </code> is printed.</li>
+          <li>The next line <code>cout &lt;&lt; "Done ";</code> is outside the <code>if</code> and always runs.</li>
+          <li><span class="ans">c) Well Done</span></li></ol></details></div></div></div>
+  </section>
+
+</main>
+</div>
+</body>
+</html>

@@ -58,6 +58,15 @@ window.COURSE = {
       page: "ics/lecture-10/",
       topics: [ ["t-break", "break"], ["t-continue", "continue"], ["t-prime", "Prime numbers"], ["t-lcm", "Least common multiple"], ["t-nested", "Nested loops"], ["t-tutorial", "Slide exercises · step by step"] ] }
   ],
+  /* past finals solved step by step (by AI): [section id on the solutions page, label, exam paper on Drive] */
+  solved: { page: "ics/past-exams/", items: [
+      ["e-2025", "Final · Jan 2025", "1gHRMndTvXMboryn1WGdKykGHAnqt_f9e"],
+      ["e-2024", "Final · Jan 2024", "1-qr7MpnMjEVTSRsGkwXrvUqEWkvvtKCz"],
+      ["e-2023", "Final · Jan 2023", "1XGFPJLaUKTEyw5EkNLeDQsviHRDgfJbj"],
+      ["e-2022", "Final · Jan 2022", "1a5D1D9bBoXa_ItYLKhvXa_pm0ogAR-bH"],
+      ["e-2021", "Final · Mar 2021", "1n6eaYx0vPxnjY22WcZ3rtn9iJD-eUygc"],
+      ["e-2020", "Final · Jan 2020", "1ARe6gzPdxBhDkfY2qesq9OitTQbjSdhV"]
+  ] },
   pastExams: [
     ["1gHRMndTvXMboryn1WGdKykGHAnqt_f9e", "Final · Jan 2025"],
     ["1ygjKrZb53KcYRDo4PircdeeDgfdQd3Gv", "Midterm · Nov 2024 (no answers)"],

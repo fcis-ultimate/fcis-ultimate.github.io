@@ -60,7 +60,11 @@ window.COURSE = {
       ["e-2022",  "Final · Jan 2022",          "112d-wKHVHxooPzsceqiQcvoWORjXXTdD"],
       ["e-2021",  "Final · Mar 2021 · credit", "1RKJwbt5RFXn7jddDQrwkIIEsnWBGW1cX"],
       ["e-2020a", "Final · Jan 2020 (exam 1)", "1kFVZkDGGEZDLt6d83imzSMmbxIpThv2s"],
-      ["e-2020b", "Final · Jan 2020 (exam 2)", "1Dywer6aaztZHGHy7BjCgSTe7G1YmE5TG"]
+      ["e-2020b", "Final · Jan 2020 (exam 2)", "1Dywer6aaztZHGHy7BjCgSTe7G1YmE5TG"],
+      ["m-2025",  "Midterm · Nov 2025",        "1nP_DHHicTPzT0XumBaXlTqEXN1py7mH-"],
+      ["m-2024a", "Midterm · Nov 2024 (A)",    "1nuGeXH8NeUIoGYDdwDep5zcBA-UKwQFj"],
+      ["m-2024",  "Midterm · 2024",            "1Nvqw_tA9yHz90kCytLCd-f0cUTEeI5OP"],
+      ["m-2023",  "Midterm · 2023",            "1W2hIgqv7ON9HX9u4b-n0u0trkQXMDJ_K"]
   ] },
   pastExams: [
     ["1nP_DHHicTPzT0XumBaXlTqEXN1py7mH-", "Midterm · Nov 2025"],

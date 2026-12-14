@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Probability &amp; Statistics · Past finals, solved — FCIS Study Hub</title>
+<title>Probability &amp; Statistics · Past exams, solved — FCIS Study Hub</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="../../assets/lesson.css">
 <link rel="stylesheet" href="../../assets/course.css">
@@ -18,7 +18,7 @@
 
 <header class="top">
   <a class="brand" href="../../" style="text-decoration:none">FCIS <b>/</b> Study Hub</a>
-  <div class="crumbs">Year 1 · <span>Probability &amp; Statistics</span> · Past finals</div>
+  <div class="crumbs">Year 1 · <span>Probability &amp; Statistics</span> · Past exams</div>
   <div class="ctools" style="margin-left:auto;display:flex;gap:8px"></div>
 </header>
 
@@ -28,10 +28,10 @@
 <main class="cmain">
 
   <div class="lhead">
-    <div><div class="kicker">Probability &amp; Statistics · finals 2020–2025</div><h1>Past finals, solved step by step</h1></div>
+    <div><div class="kicker">Probability &amp; Statistics · finals &amp; midterms 2020–2025</div><h1>Past exams, solved step by step</h1></div>
   </div>
 
-  <div class="byai-note"><b>🤖 Solved by AI.</b> We have no official answer sheet for these finals, so AI worked out every solution here and re-checked the numbers by computer. Students’ handwritten answers were not used. Try each question first, and tell us if you find a mistake.</div>
+  <div class="byai-note"><b>🤖 Solved by AI.</b> We have no official answer sheet for these exams, so AI worked out every solution here and re-checked the numbers. Students’ handwritten answers were not used. Try each question first, and tell us if you find a mistake.</div>
 
   <div class="stage" id="stage"></div>
 
@@ -729,6 +729,121 @@
       <details class="sol"><summary>Solution</summary><ol class="steps">
           <li>$f(x \mid y) = \dfrac{f(x,y)}{h(y)} = \dfrac{(2x + y)/210}{(32 + 4y)/210}$</li>
           <li><span class="ans">f(x | y) = (2x + y)/(32 + 4y), 2 &lt; x &lt; 6</span></li></ol></details></div></div></div>
+  </section>
+
+  <!-- Midterm Nov 2025 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="m-2025">
+    <h2><span class="tn">09</span>Midterm · November 2025</h2>
+    <span class="src">Exam date 2/11/2025 · BSC-123 · 15 marks · <a href="https://drive.google.com/file/d/1nP_DHHicTPzT0XumBaXlTqEXN1py7mH-/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · Midterm November 2025.</b> No official answers.</div>
+    <div class="note rev" data-kind="Possible error in source" data-where="Midterm Nov 2025 · header">The paper prints “Exam: (Mid-Term) 2/11/2025” alongside “Academic Year: 1st term 2024–2025” — either the date meant 2/11/2024 or the academic year meant 2025–2026.</div>
+    <h3>Question 1</h3>
+    <div class="tq"><div class="tq-h"><span class="tq-n">1a</span><div><p>A chess tournament has 10 competitors: 4 Russian, 3 from the United States, 2 from Great Britain, and 1 from Brazil. If the tournament result lists only the nationalities in order of placement, how many outcomes are possible?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>We are arranging $n = 10$ items where items of the same nationality look identical: $n_1 = 4$, $n_2 = 3$, $n_3 = 2$, $n_4 = 1$.</li>
+          <li>Permutations with repetition of kinds: $\dfrac{10!}{4!\,3!\,2!\,1!}$</li>
+          <li>Cancel $4!$ and $3! = 6$: $\dfrac{10 \times 9 \times 8 \times 7 \times 5}{2} = 10 \times 9 \times 4 \times 7 \times 5 = 12600$</li>
+          <li><span class="ans">12600</span></li></ol></details></div></div></div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">1b</span><div><p>Twenty workers are to be assigned to 20 different jobs, one to each job. How many different assignments are possible?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Job 1 has 20 choices, job 2 has 19, …, job 20 has 1.</li>
+          <li>This is a permutation of 20 distinct people: $20!$.</li>
+          <li><span class="ans">20! (≈ 2.43 × 10¹⁸)</span></li></ol></details></div></div></div>
+    <h3>Question 2</h3>
+    <p class="exam-about">Question 2 (drawing 2 marbles from 1 red, 1 green, 1 blue, with and without replacement) is already solved step by step in <a href="../lecture-01/#t-sample">Lecture 1 · Topic 1 ↗</a>.</p>
+    <h3>Question 3</h3>
+    <div class="tq"><div class="tq-h"><span class="tq-n">3</span><div><p>Three persons $A$, $E$, and $W$ have applied for a job in a private company. Their chances of selection are $\tfrac17$, $\tfrac27$, and $\tfrac47$, respectively. The probabilities that $A$, $E$, and $W$ can introduce changes to improve profits are $0.8$, $0.5$, and $0.3$, respectively. If the change does take place, find the probability that it is due to the appointment of $W$.</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Let $C$ be the event that the change takes place. Given: $P(A) = \tfrac17$, $P(E) = \tfrac27$, $P(W) = \tfrac47$, and $P(C \mid A) = 0.8$, $P(C \mid E) = 0.5$, $P(C \mid W) = 0.3$.</li>
+          <li>Total probability of a change: $P(C) = \tfrac17(0.8) + \tfrac27(0.5) + \tfrac47(0.3) = \dfrac{0.8 + 1.0 + 1.2}{7} = \dfrac{3}{7}$</li>
+          <li>Bayes’ rule: $P(W \mid C) = \dfrac{P(W)\,P(C \mid W)}{P(C)} = \dfrac{\frac47(0.3)}{\frac37} = \dfrac{1.2}{3} = \dfrac25$</li>
+          <li><span class="ans">2/5 = 0.4</span></li></ol></details></div></div></div>
+  </section>
+
+  <!-- Midterm Nov 2024 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="m-2024a">
+    <h2><span class="tn">10</span>Midterm · November 2024 (version A)</h2>
+    <span class="src">Exam date 12/11/2024 · 15 marks · <a href="https://drive.google.com/file/d/1nuGeXH8NeUIoGYDdwDep5zcBA-UKwQFj/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · Midterm November 2024.</b> No official answers.</div>
+    <div class="note rev" data-kind="Possible error in source" data-where="Midterm Nov 2024 · header">The paper prints the date 12/11/2024 but “Academic Year: 2023-2024”.</div>
+    <h3>Question 1</h3>
+    <div class="tq"><div class="tq-h"><span class="tq-n">1</span><div><p>Mr. Jones has 10 books to put on his bookshelf: 4 mathematics, 3 chemistry, 2 history and 1 language book. All books on the same subject must be together. How many different arrangements are possible?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Treat each subject as one block. The 4 blocks can be ordered in $4! = 24$ ways.</li>
+          <li>The books inside each block can also be reordered: $4!\,3!\,2!\,1! = 24 \times 6 \times 2 \times 1 = 288$ ways.</li>
+          <li>Multiply: $24 \times 288 = 6912$.</li>
+          <li><span class="ans">6912</span></li></ol></details></div></div></div>
+    <h3>Question 2</h3>
+    <div class="tq"><div class="tq-h"><span class="tq-n">2</span><div><p>At a plant, 20% of all produced parts get a special electronic inspection. An inspected part has no defects with probability 0.95. For a part that was not inspected this probability is only 0.7. A customer receives a part and finds defects in it. What is the probability that this part was inspected?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Let $I$ = inspected and $D$ = has defects. $P(I) = 0.2$ and $P(I') = 0.8$.</li>
+          <li>The paper gives “no defects”, so flip it: $P(D \mid I) = 1 - 0.95 = 0.05$ and $P(D \mid I') = 1 - 0.7 = 0.3$.</li>
+          <li>Total probability: $P(D) = 0.2 \times 0.05 + 0.8 \times 0.3 = 0.01 + 0.24 = 0.25$.</li>
+          <li>Bayes’ rule: $P(I \mid D) = \dfrac{0.01}{0.25} = 0.04$.</li>
+          <li><span class="ans">0.04</span></li></ol></details></div></div></div>
+  </section>
+
+  <!-- Midterm 2024 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="m-2024">
+    <h2><span class="tn">11</span>Midterm · 2024</h2>
+    <span class="src">Poker hands · 52-card deck · <a href="https://drive.google.com/file/d/1Nvqw_tA9yHz90kCytLCd-f0cUTEeI5OP/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · Midterm 2024.</b> No official answers.</div>
+    <p class="exam-about">No year is printed on the sheet; page 2 has a student’s handwritten solution, which was <b>not</b> used. A standard deck has 52 cards (4 suits × 13 denominations), and a poker hand is an unordered sample of 5 cards.</p>
+    <div class="tq"><div class="tq-h"><span class="tq-n">a</span><div><p>How many poker hands consist of 2 Aces and 3 Kings?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>There are 4 Aces and 4 Kings in the deck.</li>
+          <li>Choose 2 Aces: $\binom42 = 6$. Choose 3 Kings: $\binom43 = 4$.</li>
+          <li>Multiplication rule: $6 \times 4 = 24$.</li>
+          <li><span class="ans">24</span></li></ol></details></div></div></div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">b</span><div><p>How many poker hands consist of 2 Aces, 2 Kings, and a card of a different denomination?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Choose 2 Aces: $\binom42 = 6$. Choose 2 Kings: $\binom42 = 6$.</li>
+          <li>The 5th card cannot be an Ace or a King, leaving $52 - 8 = 44$ cards: $\binom{44}{1} = 44$.</li>
+          <li>Multiply: $6 \times 6 \times 44 = 36 \times 44 = 1584$.</li>
+          <li><span class="ans">1584</span></li></ol></details></div></div></div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">c</span><div><p>How many poker hands have three cards from one denomination and two from another (a full house)?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Choose the denomination for the three-of-a-kind: $\binom{13}{1} = 13$ ways, then choose 3 of its 4 cards: $\binom43 = 4$.</li>
+          <li>Choose a <b>different</b> denomination for the pair: $\binom{12}{1} = 12$ ways, then choose 2 of its 4 cards: $\binom42 = 6$.</li>
+          <li>Multiply: $13 \times 4 \times 12 \times 6 = 52 \times 72 = 3744$.</li>
+          <li><span class="ans">3744</span></li></ol></details></div></div></div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">d</span><div><p>A royal flush is a hand consisting of an Ace, King, Queen, Jack, and Ten, all from the same suit. How many royal flushes are possible?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>All 5 card ranks are fixed, so we only choose which of the 4 suits they come from: $\binom41 = 4$.</li>
+          <li><span class="ans">4</span></li></ol></details></div></div></div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">e</span><div><p>A flush is a hand consisting of five cards from the same suit. How many different flushes are possible?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Choose 1 of the 4 suits: $\binom41 = 4$.</li>
+          <li>Choose 5 of the 13 cards in that suit: $\binom{13}{5} = \dfrac{13 \times 12 \times 11 \times 10 \times 9}{5!} = 1287$.</li>
+          <li>Multiply: $4 \times 1287 = 5148$.</li>
+          <li><span class="ans">5148</span></li></ol></details></div></div></div>
+    <div class="note rev" data-kind="Question unclear" data-where="Midterm 2024 · (e)">Following the paper’s wording (“five cards from the same suit”), 5148 includes straight flushes and royal flushes. Excluding the 40 straight flushes gives 5108.</div>
+  </section>
+
+  <!-- Midterm 2023 ─────────────────────────────── -->
+  <section class="topic ai-solved" id="m-2023">
+    <h2><span class="tn">12</span>Midterm · 2023</h2>
+    <span class="src">Form A · counting · <a href="https://drive.google.com/file/d/1W2hIgqv7ON9HX9u4b-n0u0trkQXMDJ_K/view" target="_blank" rel="noopener">Exam paper ↗</a></span>
+    <div class="byai-note"><b>🤖 Solved by AI · Midterm 2023.</b> No official answers.</div>
+    <p class="exam-about">No year is printed on the sheet. A bag contains 15 marbles: 10 red and 5 white, and 4 marbles are selected.</p>
+    <div class="tq"><div class="tq-h"><span class="tq-n">1</span><div><p>How many different samples of size 4 are possible?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Order does not matter, so use combinations: $\binom{15}{4} = \dfrac{15 \times 14 \times 13 \times 12}{4 \times 3 \times 2 \times 1}$</li>
+          <li>$= 15 \times 7 \times 13 = 1365$.</li>
+          <li><span class="ans">1365</span></li></ol></details></div></div></div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">2</span><div><p>How many samples have 2 red and 2 white marbles?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>Choose 2 of the 10 red: $\binom{10}{2} = \dfrac{10 \times 9}{2} = 45$.</li>
+          <li>Choose 2 of the 5 white: $\binom52 = \dfrac{5 \times 4}{2} = 10$.</li>
+          <li>Multiply: $45 \times 10 = 450$.</li>
+          <li><span class="ans">450</span></li></ol></details></div></div></div>
+    <div class="tq"><div class="tq-h"><span class="tq-n">3</span><div><p>How many samples of size 4 have at least 3 red marbles?</p>
+      <details class="sol"><summary>Solution</summary><ol class="steps">
+          <li>“At least 3 red” means <b>3 red and 1 white</b> OR <b>4 red and 0 white</b>.</li>
+          <li>3 red, 1 white: $\binom{10}{3}\binom51 = 120 \times 5 = 600$.</li>
+          <li>4 red, 0 white: $\binom{10}{4}\binom50 = 210 \times 1 = 210$.</li>
+          <li>Add the two disjoint cases: $600 + 210 = 810$.</li>
+          <li><span class="ans">810</span></li></ol></details></div></div></div>
   </section>
 
 </main>
